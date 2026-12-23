@@ -34,6 +34,7 @@
   <a class="mark" href="#home">Manojith</a>
   <nav aria-label="Main">
     <a href="#work">Work</a>
+    <a href="#projects">Projects</a>
     <a href="#experience">Experience</a>
     <a href="#toolkit">Toolkit</a>
     <a href="#recognition">Recognition</a>
@@ -67,12 +68,12 @@
 <section class="work" id="work">
   <div class="wrap">
     <h2>Selected work</h2>
-    <p class="intro">Three systems I built for clients and our own hiring team. Each demo is a simplified version running in your browser on made-up data.</p>
+    <p class="intro">Three systems I built at EFutures between 2024 and 2026, for clients and its own hiring team. Each demo is a simplified version running in your browser on made-up data.</p>
   </div>
 
   <article class="case case-pack">
     <div class="wrap pack-head">
-      <h3>Fitting more into every shipping container</h3>
+      <div><p class="year">Nov 2024 to Feb 2025</p><h3>Fitting more into every shipping container</h3><p class="won">Won Silver at the National ICT Awards 2025, as a team</p></div>
       <div class="prose">
         <p>A logistics client in the USA needed to load containers with less wasted space. I designed the optimisation service around bin packing and knapsack methods, then added a 3D view so teams could see each layout before loading.</p>
         <p class="stack">Python, FastAPI, Matplotlib, React, Docker, AWS EC2</p>
@@ -96,10 +97,12 @@
 
   <article class="case case-agent wrap">
     <div class="prose">
+      <p class="year">Feb to Aug 2025</p>
       <h3>An AI agent that doesn’t pay twice for the same question</h3>
       <p>A parcel delivery client in the UK wanted staff to ask questions of their MongoDB data in plain English. I built the conversational agent with retrieval, so answers come from their own records.</p>
       <p>Then I added semantic caching. When a new question means the same as an earlier one, the stored answer comes back without calling the model.</p>
       <p class="result"><strong>40%</strong> lower LLM API costs, with faster replies</p>
+      <p class="won">Won Gold at the SLASSCOM National Ingenuity Awards 2025, as a team</p>
       <p class="stack">Python, FastAPI, MongoDB, Pinecone, Claude Sonnet 3.7, Llama 3.2, LangChain, React, AWS Bedrock</p>
     </div>
     <div class="stage" id="agent">
@@ -138,8 +141,9 @@
       </div>
     </div>
     <div class="prose">
+      <p class="year">Aug 2025 to Jan 2026</p>
       <h3>Shortlisting candidates in parallel</h3>
-      <p>Our in-house hiring team had stacks of résumés in PDF and Word. I built a workflow that reads them, falls back to OCR when a file is only a scan, and stores them for similarity search.</p>
+      <p>EFutures’ own hiring team had stacks of résumés in PDF and Word. I built a workflow that reads them, falls back to OCR when a file is only a scan, and stores them for similarity search.</p>
       <p>A language model then ranks candidates against the job description, scoring them in parallel instead of one after another. It also estimates salary from how each person’s skills match the role.</p>
       <p>Access runs through Google sign-in and is limited to the company’s own domain.</p>
       <p class="stack">Python, FastAPI, PostgreSQL, PGVector, Qwen 7B, LangChain, Tesseract, Google OAuth2, AWS Bedrock, EC2</p>
@@ -147,14 +151,25 @@
   </article>
 
   <div class="wrap more">
-    <h3>Other projects</h3>
+    <h3>Also for a client</h3>
     <ul class="rows">
-      <li><a href="https://github.com/manojitht/arivom" target="_blank" rel="noopener"><b>Arivom</b><span>Office resources and IT tickets for multiple organisations, from request to completion. Django, PostgreSQL, AWS.</span><i>Source code</i></a></li>
-      <li><a href="https://github.com/manojitht/power-fuel" target="_blank" rel="noopener"><b>Power Fuel System</b><span>Fuel station management on web and mobile, with QR checks and live quota sync. Django, Flutter, MongoDB, Firebase.</span><i>Source code</i></a></li>
-      <li><a href="https://github.com/manojitht/MediApp--EFOSEYOUYES" target="_blank" rel="noopener"><b>Medi-App</b><span>Medical shopping on Android, with an admin panel and analytics. Java, Firebase, React, AWS Amplify.</span><i>Source code</i></a></li>
-      <li><div><b>Group therapy chat</b><span>Prototype for a therapist in Sweden: live couples’ sessions with an LLM taking part, guided by prompts the therapist controls. FastAPI, GPT-4, LangChain, Streamlit.</span><i>Client prototype</i></div></li>
+      <li><div><em>Jan to Feb 2026</em><b>Group therapy chat</b><span>Prototype for a therapist in Sweden: live couples’ sessions with an LLM taking part, guided by prompts the therapist controls. FastAPI, GPT-4, LangChain, Streamlit.</span><i>Client prototype</i></div></li>
     </ul>
   </div>
+</section>
+
+<section class="wrap" id="projects">
+  <h2>Personal projects</h2>
+  <p class="intro">Built on my own time, at university or as a take-home exercise.</p>
+  <ul class="rows">
+    <li><a href="https://github.com/manojitht/conex-pallet-optimization" target="_blank" rel="noopener"><em>2026</em><b>3D pallet loading</b><span>Loads a container for the most profit while respecting weight, fragility and stacking limits. MSc coursework. Python, PuLP, genetic algorithms.</span><i>Source code</i></a></li>
+    <li><a href="https://github.com/manojitht/fraud-transactions-ml" target="_blank" rel="noopener"><em>2026</em><b>Fraud detection</b><span>Flags fraudulent mobile money transfers. A random forest reached 0.985 PR-AUC on the test set. Take-home exercise. Python, scikit-learn, XGBoost, FastAPI.</span><i>Source code</i></a></li>
+    <li><a href="https://github.com/manojitht/arivom" target="_blank" rel="noopener"><em>2022 to 2026</em><b>Arivom</b><span>Office resources and IT tickets for many companies, each with its own isolated data. Django, PostgreSQL, Docker, AWS.</span><i>Source code</i></a></li>
+    <li><a href="https://github.com/manojitht/Vast-Eats" target="_blank" rel="noopener"><em>2023</em><b>Vast Eats</b><span>Food ordering on Android, with separate sides for customers and merchants. Team project. Java, Firebase.</span><i>Source code</i></a></li>
+    <li><a href="https://github.com/manojitht/Powerfuel-consumer-mobileapp" target="_blank" rel="noopener"><em>2022 to 2023</em><b>Power Fuel</b><span>Fuel station management on web and mobile, with QR checks and live quota sync. Django, Flutter, MongoDB, Firebase.</span><i>Mobile app code</i></a></li>
+    <li><a href="https://github.com/manojitht/Contacts-Buddy" target="_blank" rel="noopener"><em>2022</em><b>Contacts Buddy</b><span>Saves, searches and edits contacts on the phone. University coursework. Java, Android, SQLite.</span><i>Source code</i></a></li>
+    <li><a href="https://github.com/manojitht/MediApp--EFOSEYOUYES" target="_blank" rel="noopener"><em>2021</em><b>Medi-App</b><span>Medical shopping on Android, with an admin panel and analytics. Java, Firebase, React, AWS Amplify.</span><i>Source code</i></a></li>
+  </ul>
 </section>
 
 <section class="wrap" id="experience">
@@ -168,7 +183,7 @@
     <li>
       <p class="when">November 2024 to March 2026</p>
       <div><h3>EFutures</h3><p class="title">Senior Software Engineer</p></div>
-      <p>Built the three systems shown above for clients in the USA and UK and for our own hiring team, plus a therapy chat prototype for a client in Sweden.</p>
+      <p>Built the three systems shown above for clients in the USA and UK and for its own hiring team, plus a therapy chat prototype for a client in Sweden.</p>
     </li>
     <li>
       <p class="when">September 2023 to September 2024</p>
@@ -187,9 +202,9 @@
   <h2>Toolkit</h2>
   <dl class="tools">
     <div><dt>Agents and retrieval</dt><dd>LangChain, LangGraph, CrewAI, Pinecone, PGVector, Chroma</dd></div>
-    <div><dt>Models and machine learning</dt><dd>GPT-4 and 5, Llama 3, Qwen 7B, TensorFlow, Keras, scikit-learn</dd></div>
+    <div><dt>Models and machine learning</dt><dd>GPT-4 and 5, Llama 3, Qwen 7B, deep learning, TensorFlow, Keras, scikit-learn</dd></div>
     <div><dt>Backend</dt><dd>Python, FastAPI, Django, Java, Laravel, REST, WebSockets</dd></div>
-    <div><dt>Cloud and delivery</dt><dd>AWS Bedrock, SageMaker, EC2, Docker, Kubernetes, GitHub Actions, SonarQube</dd></div>
+    <div><dt>Cloud and delivery</dt><dd>AWS Bedrock, SageMaker, EC2, Docker, Kubernetes, GitHub Actions, Datadog, SonarQube</dd></div>
     <div><dt>Data</dt><dd>PostgreSQL, MongoDB, MySQL, Redis, Firebase</dd></div>
     <div><dt>Interfaces</dt><dd>React, Streamlit, JavaScript, HTML, CSS</dd></div>
   </dl>
@@ -216,7 +231,7 @@
       <h3>Education</h3>
       <ul class="edu">
         <li><b>MSc in Artificial Intelligence</b><span>Sri Lanka Institute of Information Technology, 2025 to 2027, in progress</span></li>
-        <li><b>BSc (Hons) Computer Science and Software Engineering</b><span>Kingston University London, completed 2023, GPA 3.5 out of 4.0</span></li>
+        <li><b>BSc (Hons) Computer Science and Software Engineering</b><span>Kingston University London, 2018 to 2023, GPA 3.5 out of 4.0</span></li>
       </ul>
     </div>
   </div>
