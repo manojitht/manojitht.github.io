@@ -1,575 +1,278 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Manojith | AI/ML Engineer</title>
-    <link rel="icon" type="image/png" href="assets/favicon.png">
-    <link rel="apple-touch-icon" href="assets/favicon.png">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    <link rel="stylesheet" href="style.css">
-    <script>
-        (function () {
-            var saved = localStorage.getItem('theme');
-            var theme = saved || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
-            document.documentElement.setAttribute('data-theme', theme);
-        })();
-    </script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manojith Thiyageswarakumar, AI Engineer</title>
+<meta name="description" content="Manojith Thiyageswarakumar is an AI Engineer in Colombo working on applied generative AI. See interactive case studies on agents, retrieval and optimisation.">
+<link rel="canonical" href="https://manojitht.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://manojitht.github.io/">
+<meta property="og:title" content="Manojith Thiyageswarakumar, AI Engineer">
+<meta property="og:description" content="Applied generative AI, agents and backend systems, with case studies you can try.">
+<meta property="og:image" content="https://manojitht.github.io/assets/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="preload" href="assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/img/portrait.webp" as="image">
+<link rel="stylesheet" href="style.css">
+<script>
+(function () {
+  var r = document.documentElement, t = null;
+  try { t = localStorage.getItem('theme'); } catch (e) {}
+  r.dataset.theme = t || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  r.classList.add('js');
+})();
+</script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
-    <!-- THEME TOGGLE -->
-    <button id="themeToggle" class="theme-toggle" aria-label="Toggle dark mode">
-        <i class="fas fa-moon"></i>
-    </button>
+<header class="top">
+  <a class="mark" href="#home">Manojith</a>
+  <nav aria-label="Main">
+    <a href="#work">Work</a>
+    <a href="#experience">Experience</a>
+    <a href="#toolkit">Toolkit</a>
+    <a href="#recognition">Recognition</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <button class="theme" type="button" id="theme" aria-label="Switch colour theme">
+    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg>
+  </button>
+</header>
 
-    <!-- SIDE NAV DOTS -->
-    <nav class="side-nav" id="sideNav">
-        <div class="side-dot" data-target="hero"><span class="dot-label">Home</span></div>
-        <div class="side-dot" data-target="skills"><span class="dot-label">Skills</span></div>
-        <div class="side-dot" data-target="experience"><span class="dot-label">Experience</span></div>
-        <div class="side-dot" data-target="projects"><span class="dot-label">Projects</span></div>
-        <div class="side-dot" data-target="achievements"><span class="dot-label">Trophy Case</span></div>
-        <div class="side-dot" data-target="education"><span class="dot-label">Education</span></div>
-        <div class="side-dot" data-target="testimonials"><span class="dot-label">Testimonials</span></div>
-    </nav>
+<main id="main">
 
-    <!-- TOP NAV -->
-    <nav class="hud-nav">
-        <div class="logo">MANOJITH</div>
-        <ul class="nav-links">
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#experience">Experience</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#achievements">Trophy Case</a></li>
-        </ul>
-    </nav>
-
-    <!-- HERO -->
-    <header class="hero" id="hero">
-
-        <div class="hero-left">
-            <p class="system-msg">Hey, I'm</p>
-            <h1 class="hero-title">MANOJITH THIYAGESWARAKUMAR</h1>
-            <h2 class="role">AI Engineer (Applied Generative AI) @ LSEG</h2>
-            <p class="tagline">"I live in imagination, and bring it to existence." by Manojith</p>
-            <p class="mission-text">I build scalable AI agents and robust backend systems.</p>
-            <div class="cta-group">
-                <a href="javascript:void(0)" class="btn btn-primary" onclick="openContactModal()">Say Hello</a>
-                <a href="javascript:void(0)" class="btn btn-secondary" onclick="openClassifiedModal()">Fun Facts</a>
-            </div>
-            <div class="awards-ticker">
-                <span><b>Team wins:</b> SLASSCOM Ingenuity Gold 2025 · NBQSA Silver 2025</span>
-            </div>
-        </div>
-
-        <div class="hero-center">
-            <div class="profile-hud">
-                <div class="hud-corner tl"></div>
-                <div class="hud-corner tr"></div>
-                <div class="hud-corner bl"></div>
-                <div class="hud-corner br"></div>
-                <img src="assets/profile.png" alt="Manojith Thiyageswarakumar" class="profile-img">
-                <img src="assets/ai_engineer.png" alt="AI Core" class="ai-core-img">
-            </div>
-        </div>
-
-    </header>
-
-    <!-- STATS STRIP -->
-    <div class="stats-strip" id="statsStrip"></div>
-
-    <!-- SKILLS -->
-    <section id="skills" class="section section-alt">
-        <span class="issue-tag">Issue #01</span>
-        <h2 class="section-title">Skills</h2>
-        <div class="skills-grid">
-
-            <div class="skill-cluster" style="--cc: var(--cyan)">
-                <div class="skill-cluster-header">
-                    <i class="fas fa-brain"></i>
-                    <span class="skill-cluster-name">AI &amp; ML Engineering</span>
-                </div>
-                <div class="skill-tags">
-                    <span class="skill-tag tag-c">OpenAI GPT-4/5</span>
-                    <span class="skill-tag tag-c">Llama 3</span>
-                    <span class="skill-tag tag-c">Qwen 7B</span>
-                    <span class="skill-tag tag-c">LangChain</span>
-                    <span class="skill-tag tag-c">LangGraph</span>
-                    <span class="skill-tag tag-c">CrewAI</span>
-                    <span class="skill-tag tag-c">TensorFlow</span>
-                    <span class="skill-tag tag-c">Scikit-learn</span>
-                    <span class="skill-tag tag-c">Keras</span>
-                </div>
-            </div>
-
-            <div class="skill-cluster" style="--cc: var(--purple)">
-                <div class="skill-cluster-header">
-                    <i class="fas fa-server"></i>
-                    <span class="skill-cluster-name">Backend Engineering</span>
-                </div>
-                <div class="skill-tags">
-                    <span class="skill-tag tag-p">Python</span>
-                    <span class="skill-tag tag-p">FastAPI</span>
-                    <span class="skill-tag tag-p">Django</span>
-                    <span class="skill-tag tag-p">Java</span>
-                    <span class="skill-tag tag-p">Laravel</span>
-                    <span class="skill-tag tag-p">REST APIs</span>
-                    <span class="skill-tag tag-p">WebSockets</span>
-                </div>
-            </div>
-
-            <div class="skill-cluster" style="--cc: var(--neon-green)">
-                <div class="skill-cluster-header">
-                    <i class="fas fa-cloud"></i>
-                    <span class="skill-cluster-name">Cloud &amp; DevOps</span>
-                </div>
-                <div class="skill-tags">
-                    <span class="skill-tag tag-g">AWS Bedrock</span>
-                    <span class="skill-tag tag-g">AWS SageMaker</span>
-                    <span class="skill-tag tag-g">EC2</span>
-                    <span class="skill-tag tag-g">Docker</span>
-                    <span class="skill-tag tag-g">Kubernetes</span>
-                    <span class="skill-tag tag-g">GitHub Actions</span>
-                    <span class="skill-tag tag-g">SonarQube</span>
-                </div>
-            </div>
-
-            <div class="skill-cluster" style="--cc: var(--magenta)">
-                <div class="skill-cluster-header">
-                    <i class="fas fa-database"></i>
-                    <span class="skill-cluster-name">Database Systems</span>
-                </div>
-                <div class="skill-tags">
-                    <span class="skill-tag tag-m">PostgreSQL</span>
-                    <span class="skill-tag tag-m">PG Vector</span>
-                    <span class="skill-tag tag-m">MongoDB</span>
-                    <span class="skill-tag tag-m">MySQL</span>
-                    <span class="skill-tag tag-m">Redis</span>
-                    <span class="skill-tag tag-m">Pinecone</span>
-                    <span class="skill-tag tag-m">Chroma DB</span>
-                    <span class="skill-tag tag-m">Firebase</span>
-                </div>
-            </div>
-
-            <div class="skill-cluster" style="--cc: var(--yellow)">
-                <div class="skill-cluster-header">
-                    <i class="fas fa-laptop-code"></i>
-                    <span class="skill-cluster-name">Frontend &amp; Interface</span>
-                </div>
-                <div class="skill-tags">
-                    <span class="skill-tag tag-y">React.js</span>
-                    <span class="skill-tag tag-y">Streamlit</span>
-                    <span class="skill-tag tag-y">HTML5</span>
-                    <span class="skill-tag tag-y">CSS3</span>
-                    <span class="skill-tag tag-y">JavaScript ES6+</span>
-                </div>
-            </div>
-
-        </div>
-    </section>
-
-    <!-- EXPERIENCE -->
-    <section id="experience" class="section">
-        <span class="issue-tag">Issue #02</span>
-        <h2 class="section-title">Experience</h2>
-        <div class="timeline">
-
-            <!-- EFutures -->
-            <div class="timeline-item" data-tl="0">
-                <div class="tl-node"></div>
-                <div class="tl-card">
-                    <div class="tl-header">
-                        <div class="tl-meta">
-                            <span class="tl-date">NOV 2024 — MAR 2026</span>
-                            <h3 class="tl-role">Sr. Software Engineer</h3>
-                            <span class="tl-company">EFutures &nbsp;<span class="tl-badge current">Current</span></span>
-                        </div>
-                        <i class="fas fa-chevron-down tl-chevron"></i>
-                    </div>
-                    <div class="tl-body">
-                        <div class="tl-body-inner">
-                            <div class="job-project">
-                                <h5 class="project-name">Resume Screening &amp; Shortlisting (In-House)</h5>
-                                <ul>
-                                    <li><span class="bullet">·</span> Implemented Parallelization design pattern for LLM model to rank candidates by job relevance.</li>
-                                    <li><span class="bullet">·</span> Built RAG-based workflow storing unstructured PDF/DOCX resume data in vector store for similarity search.</li>
-                                    <li><span class="bullet">·</span> Integrated OCR fallback layers with Tesseract and optimized tasks with Python asyncio.</li>
-                                    <li><span class="bullet">·</span> Built secure Google OAuth2 auth with G-Drive upload and organization domain-restricted access.</li>
-                                    <li><span class="bullet">·</span> Implemented a salary estimator by analysing candidate skills relative to JD.</li>
-                                    <li><span class="bullet">·</span> <span class="tech-inline">Python · FastAPI · PostgreSQL · PG Vector · Qwen 7B · LangChain · Google OAuth2 · AWS Bedrock · EC2</span></li>
-                                </ul>
-                            </div>
-                            <div class="job-project">
-                                <h5 class="project-name">USA-Based Logistics Client</h5>
-                                <ul>
-                                    <li><span class="bullet">·</span> Designed container space optimization algorithm using Bin Packing / Knapsack approach.</li>
-                                    <li><span class="bullet">·</span> Integrated 3D visualization module for optimized layouts, improving load efficiency.</li>
-                                    <li><span class="bullet">·</span> <span class="tech-inline">Python · FastAPI · Matplotlib · React.js · Docker · AWS EC2</span></li>
-                                </ul>
-                            </div>
-                            <div class="job-project">
-                                <h5 class="project-name">UK-Based Parcel Delivery Client</h5>
-                                <ul>
-                                    <li><span class="bullet">·</span> Built conversational AI Agent with MongoDB integration, reducing LLM API costs by 40%.</li>
-                                    <li><span class="bullet">·</span> Enhanced performance through RAG and semantic caching, reducing query latency.</li>
-                                    <li><span class="bullet">·</span> <span class="tech-inline">Python · FastAPI · MongoDB · Pinecone · Sonnet 3.7 · Llama 3.2B · LangChain · React.js · AWS Bedrock</span></li>
-                                </ul>
-                            </div>
-                            <div class="job-project">
-                                <h5 class="project-name">Sweden-Based Therapist Client (Prototype)</h5>
-                                <ul>
-                                    <li><span class="bullet">·</span> Developed real-time group chat therapy prototype with LLM integration for couples.</li>
-                                    <li><span class="bullet">·</span> Implemented customizable session prompt feature for therapist control.</li>
-                                    <li><span class="bullet">·</span> <span class="tech-inline">Python · FastAPI · MongoDB · GPT-4 · LangChain · Streamlit · Docker · AWS EC2</span></li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Innodata -->
-            <div class="timeline-item" data-tl="1">
-                <div class="tl-node"></div>
-                <div class="tl-card">
-                    <div class="tl-header">
-                        <div class="tl-meta">
-                            <span class="tl-date">SEP 2023 — SEP 2024</span>
-                            <h3 class="tl-role">Software Engineer</h3>
-                            <span class="tl-company">Innodata &nbsp;<span class="tl-badge past">Completed</span></span>
-                        </div>
-                        <i class="fas fa-chevron-down tl-chevron"></i>
-                    </div>
-                    <div class="tl-body">
-                        <div class="tl-body-inner">
-                            <div class="job-project">
-                                <h5 class="project-name">Intelligent Automated Publishing Platform (Product)</h5>
-                                <ul>
-                                    <li><span class="bullet">·</span> Built NLP text summarization for German XML datasets (10K–30K words).</li>
-                                    <li><span class="bullet">·</span> Reduced frontend bug density by 32%.</li>
-                                    <li><span class="bullet">·</span> Optimized the Intelligent Automated Publishing Platform performance end-to-end.</li>
-                                    <li><span class="bullet">·</span> <span class="tech-inline">Python · FastAPI · PHP · Laravel · JavaScript · React.js · MySQL · GPT-3 · SonarQube</span></li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Virtusa -->
-            <div class="timeline-item" data-tl="2">
-                <div class="tl-node"></div>
-                <div class="tl-card">
-                    <div class="tl-header">
-                        <div class="tl-meta">
-                            <span class="tl-date">JUN 2022 — SEP 2023</span>
-                            <h3 class="tl-role">Associate Software Engineer</h3>
-                            <span class="tl-company">Virtusa &nbsp;<span class="tl-badge past">Completed</span></span>
-                        </div>
-                        <i class="fas fa-chevron-down tl-chevron"></i>
-                    </div>
-                    <div class="tl-body">
-                        <div class="tl-body-inner">
-                            <div class="job-project">
-                                <h5 class="project-name">USA-Based Warehouse Client</h5>
-                                <ul>
-                                    <li><span class="bullet">·</span> Implemented automated email flagging system for warehouse logistics.</li>
-                                    <li><span class="bullet">·</span> Optimized case management workflows for the client.</li>
-                                    <li><span class="bullet">·</span> <span class="tech-inline">SalesForce · Apex · Sales Cloud · CPQ · Python · JavaScript · SOQL · Lightning Web Component</span></li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-        </div>
-    </section>
-
-    <!-- PROJECTS -->
-    <section id="projects" class="section section-alt">
-        <span class="issue-tag">Issue #03</span>
-        <h2 class="section-title">Projects</h2>
-        <div class="project-grid">
-
-            <div class="dossier-card">
-                <h3 class="dossier-title"><i class="fas fa-user"></i> Arivom</h3>
-                <p class="dossier-brief">A Multi-tenant office resource & IT ticket management platform with a complete workflow, managing requests from creation to completion.</p>
-                <div class="tags">
-                    <span>Python</span><span>Django</span><span>PostgreSQL</span><span>JavaScript</span>
-                    <span>AWS ElasticBeanstalk</span><span>AWS CodePipeline</span><span>HTML</span><span>CSS</span><span>JQuery</span>
-                </div>
-                <div class="card-links">
-                    <a href="https://github.com/manojitht/arivom" target="_blank"><i class="fab fa-github"></i> Source Code</a>
-                </div>
-            </div>
-
-            <div class="dossier-card">
-                <h3 class="dossier-title"><i class="fas fa-gas-pump"></i> Power Fuel System</h3>
-                <p class="dossier-brief">Multi-platform fuel management system (Web &amp; Mobile) with QR verification and real-time quota synchronization.</p>
-                <div class="tags">
-                    <span>Python</span><span>Django</span><span>HTML</span><span>CSS</span><span>Bootstrap</span>
-                    <span>Dart</span><span>Flutter</span><span>MongoDB</span><span>Firebase</span><span>AWS ElasticBeanstalk</span>
-                </div>
-                <div class="card-links">
-                    <a href="https://github.com/manojitht/power-fuel" target="_blank"><i class="fab fa-github"></i> Source Code</a>
-                </div>
-            </div>
-
-            <div class="dossier-card">
-                <h3 class="dossier-title"><i class="fas fa-heartbeat"></i> Medi-App</h3>
-                <p class="dossier-brief">Android mobile-based medical e-commerce management system with admin panel, real-time data sync and analytics.</p>
-                <div class="tags">
-                    <span>Java</span><span>Android Studio</span><span>Firebase</span><span>Firestore</span>
-                    <span>XML</span><span>React.js</span><span>AWS Amplify</span><span>Firebase Analytics</span>
-                </div>
-                <div class="card-links">
-                    <a href="https://github.com/manojitht/MediApp--EFOSEYOUYES" target="_blank"><i class="fab fa-github"></i> Source Code</a>
-                </div>
-            </div>
-
-        </div>
-    </section>
-
-    <!-- ACHIEVEMENTS (certifications + awards, merged) -->
-    <section id="achievements" class="section section-alt">
-        <span class="issue-tag">Issue #04</span>
-        <h2 class="section-title">Trophy Case</h2>
-        <div class="achievements-grid">
-
-            <div class="achievement-card" onclick="openModal('assets/certs/oci_generative_ai_professional_2025.png')">
-                <div class="achievement-icon cyan-cert"><i class="fas fa-certificate"></i></div>
-                <span class="achievement-year">2025</span>
-                <span class="achievement-org">Oracle Cloud Infrastructure</span>
-                <h3 class="achievement-name">OCI Gen AI Professional</h3>
-                <span class="achievement-action">Tap to view →</span>
-            </div>
-
-            <div class="achievement-card" onclick="openModal('assets/certs/oci_ai_foundations_associate_2025.png')">
-                <div class="achievement-icon magenta-cert"><i class="fas fa-certificate"></i></div>
-                <span class="achievement-year">2025</span>
-                <span class="achievement-org">Oracle Cloud Infrastructure</span>
-                <h3 class="achievement-name">OCI AI Foundations Associate</h3>
-                <span class="achievement-action">Tap to view →</span>
-            </div>
-
-            <div class="achievement-card" onclick="openModal('assets/certs/advanced_python.png')">
-                <div class="achievement-icon purple-cert"><i class="fas fa-code"></i></div>
-                <span class="achievement-year">2022</span>
-                <span class="achievement-org">Programming Certification</span>
-                <h3 class="achievement-name">Advanced Python</h3>
-                <span class="achievement-action">Tap to view →</span>
-            </div>
-
-            <div class="achievement-card" onclick="openModal('assets/certs/software_architecture_from_developer_to_architect.png')">
-                <div class="achievement-icon green-cert"><i class="fas fa-layer-group"></i></div>
-                <span class="achievement-year">2022</span>
-                <span class="achievement-org">Architecture Certification</span>
-                <h3 class="achievement-name">Software Architecture</h3>
-                <span class="achievement-action">Tap to view →</span>
-            </div>
-
-            <div class="achievement-card">
-                <div class="achievement-icon silver-award"><i class="fas fa-medal"></i></div>
-                <span class="achievement-year">2025</span>
-                <span class="achievement-org">National ICT Awards (NBQSA)</span>
-                <h3 class="achievement-name">Silver Winner</h3>
-                <p class="achievement-desc">Recognized for excellence in Industrial Transport solutions. Competed against top national engineering teams.</p>
-                <div class="tags"><span>National Level</span><span>Innovation</span></div>
-            </div>
-
-            <div class="achievement-card" onclick="openModal('assets/certs/adaptiq_judge.jpeg')">
-                <div class="achievement-icon cyan-award"><i class="fas fa-gavel"></i></div>
-                <span class="achievement-year">2025</span>
-                <span class="achievement-org">ADAPTIQ Hackathon — IEEE IIT</span>
-                <h3 class="achievement-name">Technical Judge</h3>
-                <p class="achievement-desc">Invited as technical evaluator for the ADAPTIQ Innovation Competition (IEEE Student Branch at IIT). Assessed algorithmic efficiency, creative problem solving, and system adaptability.</p>
-                <div class="tags"><span>IEEE</span><span>System Evaluator</span></div>
-                <span class="achievement-action">Tap to view appreciation →</span>
-            </div>
-
-        </div>
-    </section>
-
-    <!-- EDUCATION -->
-    <section id="education" class="section">
-        <span class="issue-tag">Issue #05</span>
-        <h2 class="section-title">Education</h2>
-        <div class="education-grid">
-            <div class="edu-card">
-                <span class="edu-status-badge in-progress">In Progress</span>
-                <div class="edu-icon"><i class="fas fa-graduation-cap"></i></div>
-                <h3>MSc in Artificial Intelligence</h3>
-                <span class="edu-place">SriLanka Institute of Information Technology</span>
-                <p>2025 → 2027</p>
-            </div>
-            <div class="edu-card">
-                <span class="edu-status-badge completed">Completed</span>
-                <div class="edu-icon"><i class="fas fa-university"></i></div>
-                <h3>BSc (Hons) Computer Science &amp; Software Engineering</h3>
-                <span class="edu-place">Kingston University London &nbsp;·&nbsp; GPA: 3.5 / 4.0</span>
-                <p>Completed: 2023</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- TESTIMONIALS -->
-    <section id="testimonials" class="section">
-        <span class="issue-tag">Issue #06</span>
-        <h2 class="section-title">What People Say</h2>
-        <div class="comms-carousel">
-            <div class="comms-track" id="commsTrack">
-
-                <div class="comms-card">
-                    <div class="comms-header">
-                        <div class="comms-meta-left">
-                            <div class="comms-meta-row"><span class="comms-key">Name:</span> <span class="comms-val">Chinthaka Fernando</span></div>
-                            <div class="comms-meta-row"><span class="comms-key">Role:</span> <span class="comms-val">Senior Manager - Process Improvement @ EFutures</span></div>
-                        </div>
-                    </div>
-                    <p class="comms-message">
-                        "I had the pleasure of directly managing Manojith during our OMS project, and he was one of those team members who consistently exceeded expectations.
-                        Manojith played a key role in driving the AI/ML development on the project, bringing both technical depth and a genuine passion for the work.
-                        What stood out to me most was his enthusiasm for learning — he never shied away from stepping into unfamiliar domains or picking up new technologies,
-                        and he did so with a speed and confidence that made a real impact on the team.
-                        He's the kind of engineer who makes every project better, not just through his technical contributions, but through the energy and curiosity he brings.
-                        I'd highly recommend Manojith to any team looking for a driven, adaptable AI/ML engineer."
-                    </p>
-                </div>
-
-                <div class="comms-card">
-                    <div class="comms-header">
-                        <div class="comms-meta-left">
-                            <div class="comms-meta-row"><span class="comms-key">Name:</span> <span class="comms-val">Ganesh Nayanajith Lokugamage</span></div>
-                            <div class="comms-meta-row"><span class="comms-key">Role:</span> <span class="comms-val">Senior Software Engineer @ Amused Group</span></div>
-                        </div>
-                    </div>
-                    <p class="comms-message">
-                        "I've had the pleasure of working with Manojith on multiple projects involving LLMs, Generative AI, Machine Learning, and Deep Learning.
-                        Manojith brings a rare combination of curiosity, dedication, and technical skill that makes him stand out, even early in his career.
-                        He's a fast learner with a genuine passion for AI and emerging technologies. I've seen him dive into complex topics, ask insightful questions,
-                        and apply new knowledge quickly and effectively. Beyond his technical abilities, Manojith is a trustworthy teammate, a strong collaborator, and a great friend.
-                        I'm excited to see how far he'll go, because he's already moving fast and in the right direction. Any team would be lucky to have him."
-                    </p>
-                </div>
-
-                <div class="comms-card">
-                    <div class="comms-header">
-                        <div class="comms-meta-left">
-                            <div class="comms-meta-row"><span class="comms-key">Name:</span> <span class="comms-val">Sanali Kaushalya</span></div>
-                            <div class="comms-meta-row"><span class="comms-key">Role:</span> <span class="comms-val">Country Director - Women in Tech Global (Sri Lanka)</span></div>
-                        </div>
-                    </div>
-                    <p class="comms-message">
-                        "I had the pleasure of working with Manojith, and I can confidently say he is a highly disciplined and ethical professional who consistently brings a strong sense of responsibility to his work. 
-                        He approaches every task with focus and integrity, ensuring high standards are maintained at all times. What truly sets Manojith apart is his eagerness to learn and his willingness to experiment 
-                        with new ideas. He is not someone who settles for the usual approach - instead, he actively looks for better, more efficient ways to get things done, which adds real value to the team.
-                        He also has a great attitude and is a supportive team player. During the time we worked together, he was always open to sharing his knowledge and insights, which made collaboration both productive 
-                        and enjoyable. Manojith would be a valuable asset to any team, and I highly recommend him to anyone looking for a dedicated, curious, and dependable professional."
-                    </p>
-                </div>
-
-                <div class="comms-card">
-                    <div class="comms-header">
-                        <div class="comms-meta-left">
-                            <div class="comms-meta-row"><span class="comms-key">Name:</span> <span class="comms-val">Adeesha Anjana</span></div>
-                            <div class="comms-meta-row"><span class="comms-key">Role:</span> <span class="comms-val">Senior R&D Engineer @ Frontwalker Sri Lanka</span></div>
-                        </div>
-                    </div>
-                    <p class="comms-message">
-                        "I had the pleasure of working closely with Manojith on the same team at EFUTURES, and he is an exceptional engineer. What immediately stands out about Manojith is his deep curiosity and technical 
-                        capability, particularly when it comes to cutting-edge technologies like Generative AI and Machine Learning. He is a remarkably fast learner who doesn't just adapt to new concepts he masters them 
-                        quickly and looks for ways to apply them practically to add real value to the project. He is always willing to experiment and push the boundaries to find the most efficient solution.
-                        Beyond his sharp technical skills, Manojith is a reliable, supportive, and highly collaborative teammate with a fantastic attitude. He brings great energy to the team and is always ready to share 
-                        knowledge or jump in to solve complex challenges. He would be a massive asset to any forward-thinking engineering team, and I highly recommend him."
-                    </p>
-                </div>
-
-            </div>
-            <div class="comms-controls">
-                <button class="comms-btn" id="commsPrev" aria-label="Previous"><i class="fas fa-chevron-left"></i></button>
-                <div class="comms-dots" id="commsDots"></div>
-                <button class="comms-btn" id="commsNext" aria-label="Next"><i class="fas fa-chevron-right"></i></button>
-            </div>
-        </div>
-    </section>
-
-    <!-- REACH OUT -->
-    <section class="reach-out-section">
-        <div class="reach-out-inner">
-            <h2 class="reach-out-title">Let's Team Up!</h2>
-            <p class="reach-out-sub">Available 6AM – 11PM IST &nbsp;·&nbsp; Colombo, Sri Lanka</p>
-            <div class="contact-cards">
-                <a href="tel:+94777210098" class="contact-card">
-                    <div class="contact-card-icon"><i class="fas fa-phone-alt"></i></div>
-                    <div class="contact-card-body">
-                        <span class="contact-card-label">Phone</span>
-                        <span class="contact-card-value">+94 777 210 098</span>
-                    </div>
-                </a>
-                <a href="mailto:manojithtjmkm@gmail.com" class="contact-card">
-                    <div class="contact-card-icon"><i class="fas fa-envelope"></i></div>
-                    <div class="contact-card-body">
-                        <span class="contact-card-label">Email</span>
-                        <span class="contact-card-value">manojithtjmkm@gmail.com</span>
-                    </div>
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <!-- MODALS -->
-    <div id="classified-modal" class="modal">
-        <div class="modal-content dossier-box">
-            <span class="close-modal" onclick="closeClassifiedModal()">&times;</span>
-            <div id="dossier-content">
-                <h2 class="dossier-title">A Few Fun Facts</h2>
-                <div class="dossier-grid">
-                    <div class="fact-card"><i class="fas fa-coffee"></i><h3>Daily Fuel</h3><p>1–2 Cups of Coffee</p></div>
-                    <div class="fact-card"><i class="fas fa-gamepad"></i><h3>Downtime</h3><p>Day Dreaming</p></div>
-                    <div class="fact-card"><i class="fas fa-user"></i><h3>Age</h3><p id="humanoid-age">-- YRS</p></div>
-                    <div class="fact-card"><i class="fas fa-globe-asia"></i><h3>Based In</h3><p>Colombo, Sri Lanka</p></div>
-                </div>
-            </div>
-        </div>
+<section class="hero" id="home">
+  <canvas id="hero-noise" aria-hidden="true"></canvas>
+  <div class="portrait" id="portrait"><img src="assets/img/portrait.webp" width="800" height="658" alt="Portrait of Manojith Thiyageswarakumar"></div>
+  <div class="hero-text">
+    <h1 aria-label="Manojith Thiyageswarakumar"><span class="first" data-resolve data-wdth="125" data-wght="800" aria-hidden="true">Manojith</span><span class="last" data-resolve data-wdth="68" data-wght="640" aria-hidden="true">Thiyageswarakumar</span></h1>
+    <p class="role">AI Engineer, Applied Generative AI at LSEG</p>
+    <p class="lede">I build scalable AI agents and the backend systems that keep them fast and dependable.</p>
+    <div class="actions">
+      <a class="btn" href="#work">See my work</a>
+      <a class="btn quiet" href="#contact">Get in touch</a>
     </div>
-
-    <div id="cert-modal" class="modal">
-        <span class="close-modal" onclick="closeModal()">&times;</span>
-        <img class="modal-content" id="modal-img">
+    <div class="noise-control" id="noise-control" hidden>
+      <label for="noise">Add noise</label>
+      <input type="range" id="noise" min="0" max="100" value="0">
     </div>
+  </div>
+</section>
 
-    <div id="contact-modal" class="modal">
-        <div class="modal-content contact-box">
-            <span class="close-modal" onclick="closeContactModal()">&times;</span>
-            <h2 class="comms-title">Get In Touch</h2>
-            <div class="contact-grid">
-                <a href="tel:+94777210098" class="contact-option">
-                    <i class="fas fa-phone-alt"></i><span>+94 777210098</span>
-                </a>
-                <a href="mailto:manojithtjmkm@gmail.com" class="contact-option">
-                    <i class="fas fa-envelope"></i><span>manojithtjmkm@gmail.com</span>
-                </a>
-            </div>
-            <p class="comms-status">Available 6:00 AM – 11:00 PM IST</p>
-        </div>
+<section class="work" id="work">
+  <div class="wrap">
+    <h2>Selected work</h2>
+    <p class="intro">Three systems I built for clients and our own hiring team. Each demo is a simplified version running in your browser on made-up data.</p>
+  </div>
+
+  <article class="case case-pack">
+    <div class="wrap pack-head">
+      <h3>Fitting more into every shipping container</h3>
+      <div class="prose">
+        <p>A logistics client in the USA needed to load containers with less wasted space. I designed the optimisation service around bin packing and knapsack methods, then added a 3D view so teams could see each layout before loading.</p>
+        <p class="stack">Python, FastAPI, Matplotlib, React, Docker, AWS EC2</p>
+      </div>
     </div>
-
-    <!-- FOOTER -->
-    <footer>
-        <div class="footer-inner">
-            <p class="copyright">© MANOJITH THIYAGESWARAKUMAR &nbsp;·&nbsp; 2026</p>
-            <div class="footer-socials">
-                <a href="https://github.com/manojitht" target="_blank" class="footer-social-link"><i class="fab fa-github"></i><span>GitHub</span></a>
-                <a href="https://linkedin.com/in/manojith-thiyageswarakumar-25125b170" target="_blank" class="footer-social-link"><i class="fab fa-linkedin"></i><span>LinkedIn</span></a>
-            </div>
+    <div class="stage" id="pack">
+      <canvas id="pack-canvas" tabindex="0" role="img" aria-label="3D view of boxes loaded in a shipping container. Use the left and right arrow keys to rotate."></canvas>
+      <div class="pack-panel">
+        <p class="big"><span id="pack-fill">0</span>%</p>
+        <p class="big-label">of the container filled</p>
+        <p id="pack-note" class="note" aria-live="polite"></p>
+        <div class="seg" role="group" aria-label="Loading method">
+          <button type="button" data-mode="arrival" aria-pressed="false">Arrival order</button>
+          <button type="button" data-mode="best" aria-pressed="true">Optimised</button>
         </div>
-    </footer>
+        <button type="button" class="btn quiet" id="pack-new">New shipment</button>
+        <p class="hint">Drag the container to rotate it.</p>
+      </div>
+    </div>
+  </article>
 
-    <script src="script.js"></script>
+  <article class="case case-agent wrap">
+    <div class="prose">
+      <h3>An AI agent that doesn’t pay twice for the same question</h3>
+      <p>A parcel delivery client in the UK wanted staff to ask questions of their MongoDB data in plain English. I built the conversational agent with retrieval, so answers come from their own records.</p>
+      <p>Then I added semantic caching. When a new question means the same as an earlier one, the stored answer comes back without calling the model.</p>
+      <p class="result"><strong>40%</strong> lower LLM API costs, with faster replies</p>
+      <p class="stack">Python, FastAPI, MongoDB, Pinecone, Claude Sonnet 3.7, Llama 3.2, LangChain, React, AWS Bedrock</p>
+    </div>
+    <div class="stage" id="agent">
+      <p class="stage-title">Ask something, then ask it another way</p>
+      <div class="chips" id="agent-chips"></div>
+      <svg class="flow" viewBox="0 0 440 216" aria-hidden="true">
+        <path class="wire" id="wire-in" d="M96 48H146"/>
+        <path class="wire" id="wire-hit" d="M214 48H350"/>
+        <path class="wire" id="wire-miss" d="M180 70V168H350Q384 168 384 134V70"/>
+        <g class="node" id="n-q"><rect x="8" y="26" width="88" height="44" rx="6"/><text x="52" y="53">Question</text></g>
+        <g class="node" id="n-c"><rect x="146" y="26" width="68" height="44" rx="6"/><text x="180" y="53">Cache</text></g>
+        <g class="node" id="n-r"><rect x="134" y="146" width="92" height="44" rx="6"/><text x="180" y="173">Retrieval</text></g>
+        <g class="node" id="n-m"><rect x="260" y="146" width="72" height="44" rx="6"/><text x="296" y="173">Model</text></g>
+        <g class="node" id="n-a"><rect x="350" y="26" width="76" height="44" rx="6"/><text x="388" y="53">Answer</text></g>
+        <circle id="packet" r="7" cx="52" cy="48"/>
+      </svg>
+      <div class="agent-out" aria-live="polite"><p id="agent-trace" class="note">Pick a question to send it through.</p><p id="agent-answer"></p></div>
+      <dl class="tally">
+        <div><dt>Questions asked</dt><dd id="t-asked">0</dd></div>
+        <div><dt>Answered from cache</dt><dd id="t-hit">0</dd></div>
+        <div><dt>Model calls</dt><dd id="t-call">0</dd></div>
+      </dl>
+      <p class="hint">Matching here uses a small word-overlap score. The real system compared embeddings.</p>
+    </div>
+  </article>
+
+  <article class="case case-screen wrap">
+    <div class="stage" id="screen">
+      <p class="stage-title">What matters most for this job?</p>
+      <div class="weights" id="weights"></div>
+      <ol class="ranks" id="ranks"></ol>
+      <div class="screen-actions">
+        <button type="button" class="btn" id="run-par">Score all at once</button>
+        <button type="button" class="btn quiet" id="run-seq">Score one by one</button>
+        <p id="screen-note" class="note" aria-live="polite"></p>
+      </div>
+    </div>
+    <div class="prose">
+      <h3>Shortlisting candidates in parallel</h3>
+      <p>Our in-house hiring team had stacks of résumés in PDF and Word. I built a workflow that reads them, falls back to OCR when a file is only a scan, and stores them for similarity search.</p>
+      <p>A language model then ranks candidates against the job description, scoring them in parallel instead of one after another. It also estimates salary from how each person’s skills match the role.</p>
+      <p>Access runs through Google sign-in and is limited to the company’s own domain.</p>
+      <p class="stack">Python, FastAPI, PostgreSQL, PGVector, Qwen 7B, LangChain, Tesseract, Google OAuth2, AWS Bedrock, EC2</p>
+    </div>
+  </article>
+
+  <div class="wrap more">
+    <h3>Other projects</h3>
+    <ul class="rows">
+      <li><a href="https://github.com/manojitht/arivom" target="_blank" rel="noopener"><b>Arivom</b><span>Office resources and IT tickets for multiple organisations, from request to completion. Django, PostgreSQL, AWS.</span><i>Source code</i></a></li>
+      <li><a href="https://github.com/manojitht/power-fuel" target="_blank" rel="noopener"><b>Power Fuel System</b><span>Fuel station management on web and mobile, with QR checks and live quota sync. Django, Flutter, MongoDB, Firebase.</span><i>Source code</i></a></li>
+      <li><a href="https://github.com/manojitht/MediApp--EFOSEYOUYES" target="_blank" rel="noopener"><b>Medi-App</b><span>Medical shopping on Android, with an admin panel and analytics. Java, Firebase, React, AWS Amplify.</span><i>Source code</i></a></li>
+      <li><div><b>Group therapy chat</b><span>Prototype for a therapist in Sweden: live couples’ sessions with an LLM taking part, guided by prompts the therapist controls. FastAPI, GPT-4, LangChain, Streamlit.</span><i>Client prototype</i></div></li>
+    </ul>
+  </div>
+</section>
+
+<section class="wrap" id="experience">
+  <h2>Experience</h2>
+  <ol class="jobs">
+    <li class="now">
+      <p class="when">July 2026 to present</p>
+      <div><h3>LSEG</h3><p class="title">AI Engineer, Applied Generative AI</p></div>
+      <p>My work here is confidential, so I keep the details off this page.</p>
+    </li>
+    <li>
+      <p class="when">November 2024 to March 2026</p>
+      <div><h3>EFutures</h3><p class="title">Senior Software Engineer</p></div>
+      <p>Built the three systems shown above for clients in the USA and UK and for our own hiring team, plus a therapy chat prototype for a client in Sweden.</p>
+    </li>
+    <li>
+      <p class="when">September 2023 to September 2024</p>
+      <div><h3>Innodata</h3><p class="title">Software Engineer</p></div>
+      <p>Built text summarisation for German XML documents of 10,000 to 30,000 words. Improved performance across an automated publishing platform and cut frontend bug density by 32%.</p>
+    </li>
+    <li>
+      <p class="when">June 2022 to September 2023</p>
+      <div><h3>Virtusa</h3><p class="title">Associate Software Engineer</p></div>
+      <p>Automated email flagging for a warehouse client in the USA and improved how their team handled cases, working mainly in Salesforce.</p>
+    </li>
+  </ol>
+</section>
+
+<section class="wrap" id="toolkit">
+  <h2>Toolkit</h2>
+  <dl class="tools">
+    <div><dt>Agents and retrieval</dt><dd>LangChain, LangGraph, CrewAI, Pinecone, PGVector, Chroma</dd></div>
+    <div><dt>Models and machine learning</dt><dd>GPT-4 and 5, Llama 3, Qwen 7B, TensorFlow, Keras, scikit-learn</dd></div>
+    <div><dt>Backend</dt><dd>Python, FastAPI, Django, Java, Laravel, REST, WebSockets</dd></div>
+    <div><dt>Cloud and delivery</dt><dd>AWS Bedrock, SageMaker, EC2, Docker, Kubernetes, GitHub Actions, SonarQube</dd></div>
+    <div><dt>Data</dt><dd>PostgreSQL, MongoDB, MySQL, Redis, Firebase</dd></div>
+    <div><dt>Interfaces</dt><dd>React, Streamlit, JavaScript, HTML, CSS</dd></div>
+  </dl>
+</section>
+
+<section class="wrap" id="recognition">
+  <h2>Recognition</h2>
+  <div class="awards">
+    <div><p class="medal">Gold</p><h3>SLASSCOM National Ingenuity Awards 2025</h3><p>Best project in transportation and logistics, won as a team.</p></div>
+    <div><p class="medal">Silver</p><h3>National ICT Awards (NBQSA) 2025</h3><p>Industrial transport category, won as a team.</p></div>
+  </div>
+  <div class="split">
+    <div>
+      <h3>Certificates and judging</h3>
+      <ul class="certs">
+        <li><button type="button" data-cert="adaptiq_judge">Technical judge, ADAPTIQ Hackathon <span>IEEE Student Branch at IIT, 2025</span></button></li>
+        <li><button type="button" data-cert="oci_generative_ai_professional_2025">OCI Generative AI Professional <span>Oracle, 2025</span></button></li>
+        <li><button type="button" data-cert="oci_ai_foundations_associate_2025">OCI AI Foundations Associate <span>Oracle, 2025</span></button></li>
+        <li><button type="button" data-cert="advanced_python">Advanced Python <span>2022</span></button></li>
+        <li><button type="button" data-cert="software_architecture_from_developer_to_architect">Software Architecture: From Developer to Architect <span>LinkedIn Learning, 2022</span></button></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Education</h3>
+      <ul class="edu">
+        <li><b>MSc in Artificial Intelligence</b><span>Sri Lanka Institute of Information Technology, 2025 to 2027, in progress</span></li>
+        <li><b>BSc (Hons) Computer Science and Software Engineering</b><span>Kingston University London, completed 2023, GPA 3.5 out of 4.0</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" id="words">
+  <h2>What colleagues say</h2>
+  <div class="quotes">
+    <figure class="lead">
+      <blockquote>He’s the kind of engineer who makes every project better, not just through his technical contributions, but through the energy and curiosity he brings.</blockquote>
+      <figcaption><b>Chinthaka Fernando</b><span>Senior Manager, Process Improvement at EFutures</span></figcaption>
+      <details><summary>Read the full recommendation</summary><p>I had the pleasure of directly managing Manojith during our OMS project, and he was one of those team members who consistently exceeded expectations. Manojith played a key role in driving the AI/ML development on the project, bringing both technical depth and a genuine passion for the work. What stood out to me most was his enthusiasm for learning — he never shied away from stepping into unfamiliar domains or picking up new technologies, and he did so with a speed and confidence that made a real impact on the team. He's the kind of engineer who makes every project better, not just through his technical contributions, but through the energy and curiosity he brings. I'd highly recommend Manojith to any team looking for a driven, adaptable AI/ML engineer.</p></details>
+    </figure>
+    <figure>
+      <blockquote>I’ve seen him dive into complex topics, ask insightful questions, and apply new knowledge quickly and effectively.</blockquote>
+      <figcaption><b>Ganesh Nayanajith Lokugamage</b><span>Senior Software Engineer at Amused Group</span></figcaption>
+      <details><summary>Read the full recommendation</summary><p>I've had the pleasure of working with Manojith on multiple projects involving LLMs, Generative AI, Machine Learning, and Deep Learning. Manojith brings a rare combination of curiosity, dedication, and technical skill that makes him stand out, even early in his career. He's a fast learner with a genuine passion for AI and emerging technologies. I've seen him dive into complex topics, ask insightful questions, and apply new knowledge quickly and effectively. Beyond his technical abilities, Manojith is a trustworthy teammate, a strong collaborator, and a great friend. I'm excited to see how far he'll go, because he's already moving fast and in the right direction. Any team would be lucky to have him.</p></details>
+    </figure>
+    <figure>
+      <blockquote>He approaches every task with focus and integrity, ensuring high standards are maintained at all times.</blockquote>
+      <figcaption><b>Sanali Kaushalya</b><span>Country Director, Women in Tech Global (Sri Lanka)</span></figcaption>
+      <details><summary>Read the full recommendation</summary><p>I had the pleasure of working with Manojith, and I can confidently say he is a highly disciplined and ethical professional who consistently brings a strong sense of responsibility to his work. He approaches every task with focus and integrity, ensuring high standards are maintained at all times. What truly sets Manojith apart is his eagerness to learn and his willingness to experiment with new ideas. He is not someone who settles for the usual approach - instead, he actively looks for better, more efficient ways to get things done, which adds real value to the team. He also has a great attitude and is a supportive team player. During the time we worked together, he was always open to sharing his knowledge and insights, which made collaboration both productive and enjoyable. Manojith would be a valuable asset to any team, and I highly recommend him to anyone looking for a dedicated, curious, and dependable professional.</p></details>
+    </figure>
+    <figure>
+      <blockquote>He is always willing to experiment and push the boundaries to find the most efficient solution.</blockquote>
+      <figcaption><b>Adeesha Anjana</b><span>Senior R&amp;D Engineer at Frontwalker Sri Lanka</span></figcaption>
+      <details><summary>Read the full recommendation</summary><p>I had the pleasure of working closely with Manojith on the same team at EFUTURES, and he is an exceptional engineer. What immediately stands out about Manojith is his deep curiosity and technical capability, particularly when it comes to cutting-edge technologies like Generative AI and Machine Learning. He is a remarkably fast learner who doesn't just adapt to new concepts he masters them quickly and looks for ways to apply them practically to add real value to the project. He is always willing to experiment and push the boundaries to find the most efficient solution. Beyond his sharp technical skills, Manojith is a reliable, supportive, and highly collaborative teammate with a fantastic attitude. He brings great energy to the team and is always ready to share knowledge or jump in to solve complex challenges. He would be a massive asset to any forward-thinking engineering team, and I highly recommend him.</p></details>
+    </figure>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <canvas id="contact-noise" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <h2>I live in imagination, and bring it to existence.</h2>
+    <p>Have something you want to bring into existence? Write to me.</p>
+    <a class="mail" href="mailto:manojithtjmkm@gmail.com">manojithtjmkm@gmail.com</a>
+    <div class="actions">
+      <button type="button" class="btn invert" id="copy" data-copy="manojithtjmkm@gmail.com">Copy email</button>
+      <a class="btn invert-quiet" href="https://linkedin.com/in/manojith-thiyageswarakumar-25125b170" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn invert-quiet" href="https://github.com/manojitht" target="_blank" rel="noopener">GitHub</a>
+    </div>
+    <footer><span>© 2026 Manojith Thiyageswarakumar</span><span>Colombo, Sri Lanka</span></footer>
+  </div>
+</section>
+</main>
+
+<dialog id="viewer" aria-label="Certificate">
+  <form method="dialog"><button class="btn" autofocus>Close</button></form>
+  <img id="viewer-img" alt="">
+</dialog>
+
+<script src="js/noise.js" defer></script>
+<script src="js/pack.js" defer></script>
+<script src="js/agent.js" defer></script>
+<script src="js/screen.js" defer></script>
+<script src="js/main.js" defer></script>
 </body>
 </html>

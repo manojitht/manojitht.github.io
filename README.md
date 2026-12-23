@@ -1,52 +1,29 @@
-# MANOJITH_THIYAGESWARAKUMAR // V2.0
+# manojitht.github.io
 
-![System Status](https://img.shields.io/badge/SYSTEM_STATUS-ONLINE-success?style=for-the-badge)
-![Role](https://img.shields.io/badge/ROLE-AI_ENGINEER-blueviolet?style=for-the-badge)
-![Security](https://img.shields.io/badge/SECURITY-CLEARED-red?style=for-the-badge)
+My portfolio: [manojitht.github.io](https://manojitht.github.io)
 
-> "I live in imagination, and bring it to existence."
+The page is built around one idea, noise becoming form. The hero starts as static and resolves into a portrait, the way a diffusion model works. Three case studies have small demos that run in the browser on made-up data.
 
-## 📡 UPLINK ESTABLISHED
-**ACCESS LIVE SYSTEM:** [https://manojitht.github.io](https://manojitht.github.io)
+## Structure
 
----
-
-## 📂 MISSION BRIEFING
-This repository contains the source code for my personal **AI Engineering Portfolio Landing Page**. 
-The interface is designed with a **Cyberpunk / Terminator-inspired aesthetic**, utilizing raw HTML5, CSS3 (Custom Properties), and Vanilla JavaScript to ensure maximum performance and zero dependencies.
-
-### ⚡ SYSTEM CAPABILITIES (Site Features)
-* **Responsive HUD Layout:** Adapts to mobile and desktop viewports using CSS Grid/Flexbox.
-* ** CRT Scanline Emulation:** CSS-based overlay for retro-terminal visuals.
-* **Secure Document Viewer:** Custom JS Modal system to view certifications and architecture diagrams without leaving the interface.
-* **Typewriter Effects:** JS-driven text rendering for "System Boot" feel.
-
----
-
-## 🛠️ OPERATOR PROFILE (Manojith T.)
-
-**Class:** Senior Software Engineer / AI Engineer  
-**Base of Operations:** Colombo, Sri Lanka  
-
-### CORE MODULES [Tech Stack]
-| Domain | Technologies |
+| File | What it does |
 | :--- | :--- |
-| **🧠 AI & ML** | OpenAI GPT-4, Gemini, Qwen, RAG (LangChain), Llama 3, Scikit-learn, CrewAI |
-| **⚙️ Backend** | Python (FastAPI, Django), Java, Microservices Architecture |
-| **☁️ Cloud & DevOps** | AWS (SageMaker, EC2, ECS), Docker, Kubernetes, CI/CD |
-| **🗄️ Database** | PostgreSQL (PostGIS), MongoDB, Vector DBs (Pinecone/Chroma) |
+| `index.html` | All page content |
+| `style.css` | Layout, type and both colour themes |
+| `js/noise.js` | WebGL2 noise effect used in the hero and contact sections |
+| `js/pack.js` | Container packing demo |
+| `js/agent.js` | Semantic cache demo |
+| `js/screen.js` | Résumé ranking demo |
+| `js/main.js` | Theme, navigation, certificates and the opening sequence |
 
-### 🏆 ACHIEVEMENTS DETECTED
-* **🥇 Gold Winner:** SLASSCOM National Ingenuity Awards 2025 (Team)
-* **🥈 Silver Award:** NBQSA National ICT Awards 2025 (Team)
+There is no build step and there are no dependencies. The noise effect is skipped for visitors who prefer reduced motion or whose browser lacks WebGL2.
 
----
+## Run it locally
 
-## 📬 ESTABLISH CONTACT
+```
+python -m http.server 8000
+```
 
-* **GitHub:** [@manojitht](https://github.com/manojitht)
-* **Email:** [manojithtjmkm@gmail.com](mailto:manojithtjmkm@gmail.com)
-* **LinkedIn:** [Manojith Thiyageswarakumar](https://linkedin.com/in/manojith-thiyageswarakumar-25125b170)
+Then open `http://localhost:8000`. Pushing to `main` deploys the site.
 
----
-*SYSTEM ID: MANOJITH // © 2025*
+The typeface is [Archivo](https://github.com/Omnibus-Type/Archivo), under the SIL Open Font License.
