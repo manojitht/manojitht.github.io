@@ -9,76 +9,201 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://manojitht.github.io/">
 <meta property="og:title" content="Manojith Thiyageswarakumar, AI Engineer">
-<meta property="og:description" content="Applied generative AI, agents and backend systems, with case studies you can try.">
+<meta property="og:description" content="A walk across a paper island: case studies in agents, retrieval and optimisation.">
 <meta property="og:image" content="https://manojitht.github.io/assets/img/share.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-<link rel="preload" href="assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/img/portrait.webp" as="image">
+<meta name="theme-color" content="#0d5666">
+<link rel="preload" href="assets/fonts/brygada.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 <script>
 (function () {
   var r = document.documentElement, t = null;
   try { t = localStorage.getItem('theme'); } catch (e) {}
   r.dataset.theme = t || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
-  r.classList.add('js');
 })();
 </script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
+<div class="scene" id="scene" aria-hidden="true"><canvas id="island"></canvas></div>
+<div class="labels" id="labels"></div>
 
 <header class="top">
-  <a class="mark" href="#home">Manojith</a>
+  <a class="mark" href="#top">Manojith</a>
   <nav aria-label="Main">
-    <a href="#work">Work</a>
-    <a href="#experience">Experience</a>
+    <a href="#harbour">Work</a>
+    <a href="#shore">Experience</a>
     <a href="#toolkit">Toolkit</a>
-    <a href="#recognition">Recognition</a>
     <a href="#contact">Contact</a>
   </nav>
-  <button class="theme" type="button" id="theme" aria-label="Switch colour theme">
-    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg>
-  </button>
+  <button class="theme" type="button" id="theme">Night</button>
 </header>
 
 <main id="main">
-
-<section class="hero" id="home">
-  <canvas id="hero-noise" aria-hidden="true"></canvas>
-  <div class="portrait" id="portrait"><img src="assets/img/portrait.webp" width="800" height="658" alt="Portrait of Manojith Thiyageswarakumar"></div>
-  <div class="hero-text">
-    <h1 aria-label="Manojith Thiyageswarakumar"><span class="first" data-resolve data-wdth="125" data-wght="800" aria-hidden="true">Manojith</span><span class="last" data-resolve data-wdth="68" data-wght="640" aria-hidden="true">Thiyageswarakumar</span></h1>
+<section class="stop hero" id="top">
+  <div class="intro">
+    <h1><span>Manojith</span> <span class="sur">Thiyageswarakumar</span></h1>
     <p class="role">AI Engineer, Applied Generative AI at LSEG</p>
-    <p class="lede">I build scalable AI agents and the backend systems that keep them fast and dependable.</p>
-    <div class="actions">
-      <a class="btn" href="#work">See my work</a>
-      <a class="btn quiet" href="#contact">Get in touch</a>
-    </div>
-    <div class="noise-control" id="noise-control" hidden>
-      <label for="noise">Add noise</label>
-      <input type="range" id="noise" min="0" max="100" value="0">
-    </div>
+    <p class="motto">“I live in imagination, and bring it to existence.”</p>
+    <p>So here is the place. Every landmark on this island is something I’ve worked on. Scroll to walk the trail, or pick a spot on the map.</p>
+    <div class="actions"><a class="btn" href="#shore">Start walking</a><a class="btn quiet" href="#harbour">Go to my work</a></div>
   </div>
 </section>
 
-<section class="work" id="work">
-  <div class="wrap">
-    <h2>Selected work</h2>
-    <p class="intro">Three systems I built for clients and our own hiring team. Each demo is a simplified version running in your browser on made-up data.</p>
-  </div>
+<section class="stop " id="shore">
+<div class="panel">
+<p class="when">June 2022 to September 2023</p>
+<h2>I came ashore at Virtusa</h2>
+<p class="title">Associate Software Engineer</p>
+<p>My first job in software. I automated email flagging for a warehouse client in the USA and improved how their team handled cases, working mainly in Salesforce.</p>
+<p class="stack">Salesforce, Apex, Lightning Web Components, Python, JavaScript</p>
+</div>
+</section>
 
-  <article class="case case-pack">
-    <div class="wrap pack-head">
-      <h3>Fitting more into every shipping container</h3>
-      <div class="prose">
-        <p>A logistics client in the USA needed to load containers with less wasted space. I designed the optimisation service around bin packing and knapsack methods, then added a 3D view so teams could see each layout before loading.</p>
-        <p class="stack">Python, FastAPI, Matplotlib, React, Docker, AWS EC2</p>
-      </div>
-    </div>
-    <div class="stage" id="pack">
+<section class="stop " id="press">
+<div class="panel">
+<p class="when">September 2023 to September 2024</p>
+<h2>Innodata, where the documents piled up</h2>
+<p class="title">Software Engineer</p>
+<p>I built text summarisation for German XML documents of 10,000 to 30,000 words. I also improved performance across an automated publishing platform and cut frontend bug density by 32%.</p>
+<p class="stack">Python, FastAPI, Laravel, React, MySQL, GPT-3, SonarQube</p>
+</div>
+</section>
+
+<section class="stop " id="harbour">
+<div class="panel">
+<p class="when">EFutures, November 2024 to March 2026</p>
+<h2>Fitting more into every container</h2>
+<p class="title">Senior Software Engineer</p>
+<p>A logistics client in the USA needed to load containers with less wasted space. I designed the optimisation service around bin packing and knapsack methods, then added a 3D view so teams could see each layout before loading.</p>
+<p class="stack">Python, FastAPI, Matplotlib, React, Docker, AWS EC2</p>
+<button type="button" class="btn" data-open="demo-pack">Load a container</button>
+</div>
+</section>
+
+<section class="stop " id="reservoir">
+<div class="panel">
+<p class="when">Also at EFutures</p>
+<h2>An AI agent that keeps its answers in reserve</h2>
+<p>A parcel delivery client in the UK wanted to question their MongoDB data in plain English. I built the conversational agent with retrieval, then added semantic caching. When a question means the same as an earlier one, the stored answer comes back without calling the model.</p>
+<p class="result"><strong>40%</strong> lower LLM API costs, with faster replies</p>
+<p class="stack">Python, FastAPI, MongoDB, Pinecone, Claude Sonnet 3.7, Llama 3.2, LangChain, React, AWS Bedrock</p>
+<button type="button" class="btn" data-open="demo-agent">Ask the agent</button>
+</div>
+</section>
+
+<section class="stop " id="village">
+<div class="panel">
+<p class="when">Also at EFutures</p>
+<h2>Ranking a whole village at once</h2>
+<p>Our hiring team had stacks of résumés in PDF and Word. I built a workflow that reads them, falls back to OCR for scans, and stores them for similarity search. A language model then scores candidates against the job in parallel, and estimates salary from how their skills match.</p>
+<p class="stack">Python, FastAPI, PostgreSQL, PGVector, Qwen 7B, LangChain, Tesseract, Google OAuth2, AWS Bedrock</p>
+<button type="button" class="btn" data-open="demo-screen">Rank the candidates</button>
+<p class="aside">I also prototyped a live group therapy chat for a therapist in Sweden, with an LLM taking part under prompts the therapist controls.</p>
+</div>
+</section>
+
+<section class="stop " id="flags">
+<div class="panel">
+<h2>Two flags on the ridge</h2>
+<ul class="awards">
+<li><b class="gold">Gold</b><span>SLASSCOM National Ingenuity Awards 2025. Best project in transportation and logistics, won as a team.</span></li>
+<li><b class="silver">Silver</b><span>National ICT Awards (NBQSA) 2025. Industrial transport category, won as a team.</span></li>
+</ul>
+<h3>Certificates and judging</h3>
+<ul class="certs">
+        <li><button type="button" data-cert="adaptiq_judge">Technical judge, ADAPTIQ Hackathon <span>IEEE Student Branch at IIT, 2025</span></button></li>
+        <li><button type="button" data-cert="oci_generative_ai_professional_2025">OCI Generative AI Professional <span>Oracle, 2025</span></button></li>
+        <li><button type="button" data-cert="oci_ai_foundations_associate_2025">OCI AI Foundations Associate <span>Oracle, 2025</span></button></li>
+        <li><button type="button" data-cert="advanced_python">Advanced Python <span>2022</span></button></li>
+        <li><button type="button" data-cert="software_architecture_from_developer_to_architect">Software Architecture: From Developer to Architect <span>LinkedIn Learning, 2022</span></button></li>
+      </ul>
+<h3>Education</h3>
+<ul class="edu">
+        <li><b>MSc in Artificial Intelligence</b><span>Sri Lanka Institute of Information Technology, 2025 to 2027, in progress</span></li>
+        <li><b>BSc (Hons) Computer Science and Software Engineering</b><span>Kingston University London, completed 2023, GPA 3.5 out of 4.0</span></li>
+      </ul>
+</div>
+</section>
+
+<section class="stop " id="camp">
+<div class="panel">
+<h2>Around the fire, people talk</h2>
+<div class="quotes">
+<figure>
+      <blockquote>He’s the kind of engineer who makes every project better, not just through his technical contributions, but through the energy and curiosity he brings.</blockquote>
+      <figcaption><b>Chinthaka Fernando</b><span>Senior Manager, Process Improvement at EFutures</span></figcaption>
+      <details><summary>Read the full recommendation</summary><p>I had the pleasure of directly managing Manojith during our OMS project, and he was one of those team members who consistently exceeded expectations. Manojith played a key role in driving the AI/ML development on the project, bringing both technical depth and a genuine passion for the work. What stood out to me most was his enthusiasm for learning — he never shied away from stepping into unfamiliar domains or picking up new technologies, and he did so with a speed and confidence that made a real impact on the team. He's the kind of engineer who makes every project better, not just through his technical contributions, but through the energy and curiosity he brings. I'd highly recommend Manojith to any team looking for a driven, adaptable AI/ML engineer.</p></details>
+    </figure>
+<figure>
+      <blockquote>I’ve seen him dive into complex topics, ask insightful questions, and apply new knowledge quickly and effectively.</blockquote>
+      <figcaption><b>Ganesh Nayanajith Lokugamage</b><span>Senior Software Engineer at Amused Group</span></figcaption>
+      <details><summary>Read the full recommendation</summary><p>I've had the pleasure of working with Manojith on multiple projects involving LLMs, Generative AI, Machine Learning, and Deep Learning. Manojith brings a rare combination of curiosity, dedication, and technical skill that makes him stand out, even early in his career. He's a fast learner with a genuine passion for AI and emerging technologies. I've seen him dive into complex topics, ask insightful questions, and apply new knowledge quickly and effectively. Beyond his technical abilities, Manojith is a trustworthy teammate, a strong collaborator, and a great friend. I'm excited to see how far he'll go, because he's already moving fast and in the right direction. Any team would be lucky to have him.</p></details>
+    </figure>
+<figure>
+      <blockquote>He approaches every task with focus and integrity, ensuring high standards are maintained at all times.</blockquote>
+      <figcaption><b>Sanali Kaushalya</b><span>Country Director, Women in Tech Global (Sri Lanka)</span></figcaption>
+      <details><summary>Read the full recommendation</summary><p>I had the pleasure of working with Manojith, and I can confidently say he is a highly disciplined and ethical professional who consistently brings a strong sense of responsibility to his work. He approaches every task with focus and integrity, ensuring high standards are maintained at all times. What truly sets Manojith apart is his eagerness to learn and his willingness to experiment with new ideas. He is not someone who settles for the usual approach - instead, he actively looks for better, more efficient ways to get things done, which adds real value to the team. He also has a great attitude and is a supportive team player. During the time we worked together, he was always open to sharing his knowledge and insights, which made collaboration both productive and enjoyable. Manojith would be a valuable asset to any team, and I highly recommend him to anyone looking for a dedicated, curious, and dependable professional.</p></details>
+    </figure>
+<figure>
+      <blockquote>He is always willing to experiment and push the boundaries to find the most efficient solution.</blockquote>
+      <figcaption><b>Adeesha Anjana</b><span>Senior R&amp;D Engineer at Frontwalker Sri Lanka</span></figcaption>
+      <details><summary>Read the full recommendation</summary><p>I had the pleasure of working closely with Manojith on the same team at EFUTURES, and he is an exceptional engineer. What immediately stands out about Manojith is his deep curiosity and technical capability, particularly when it comes to cutting-edge technologies like Generative AI and Machine Learning. He is a remarkably fast learner who doesn't just adapt to new concepts he masters them quickly and looks for ways to apply them practically to add real value to the project. He is always willing to experiment and push the boundaries to find the most efficient solution. Beyond his sharp technical skills, Manojith is a reliable, supportive, and highly collaborative teammate with a fantastic attitude. He brings great energy to the team and is always ready to share knowledge or jump in to solve complex challenges. He would be a massive asset to any forward-thinking engineering team, and I highly recommend him.</p></details>
+    </figure>
+</div>
+</div>
+</section>
+
+<section class="stop " id="summit">
+<div class="panel">
+<p class="when">July 2026 to present</p>
+<h2>LSEG, up in the clouds</h2>
+<p class="title">AI Engineer, Applied Generative AI</p>
+<p>This is where I am now. The work is confidential, so the summit stays under cloud.</p>
+</div>
+</section>
+
+<section class="stop " id="toolkit">
+<div class="panel">
+<h2>What I carry</h2>
+<p>Pick a tool to see where on the island I used it.</p>
+<div class="kit" id="kit"></div>
+<p id="kit-note" class="hint" aria-live="polite"></p>
+<p class="stack">Also in the bag: LangGraph, CrewAI, TensorFlow, Keras, scikit-learn, Chroma, Redis, SageMaker, Kubernetes, GitHub Actions, Streamlit and Java.</p>
+</div>
+</section>
+
+<section class="stop " id="islets">
+<div class="panel">
+<h2>Smaller islands offshore</h2>
+<p>Three projects of my own, with their source code.</p>
+<ul class="rows">
+<li><a href="https://github.com/manojitht/arivom" target="_blank" rel="noopener"><b>Arivom</b><span>Office resources and IT tickets for multiple organisations. Django, PostgreSQL, AWS.</span></a></li>
+<li><a href="https://github.com/manojitht/power-fuel" target="_blank" rel="noopener"><b>Power Fuel System</b><span>Fuel station management on web and mobile, with QR checks. Django, Flutter, MongoDB.</span></a></li>
+<li><a href="https://github.com/manojitht/MediApp--EFOSEYOUYES" target="_blank" rel="noopener"><b>Medi-App</b><span>Medical shopping on Android, with an admin panel. Java, Firebase, React.</span></a></li>
+</ul>
+</div>
+</section>
+
+<section class="stop " id="contact">
+<div class="panel">
+<img class="face" src="assets/img/portrait.webp" width="800" height="658" alt="Portrait of Manojith Thiyageswarakumar" loading="lazy">
+<h2>The light is on. Come and say hello.</h2>
+<p>If you have something you want to bring into existence, write to me.</p>
+<a class="mail" href="mailto:manojithtjmkm@gmail.com">manojithtjmkm@gmail.com</a>
+<div class="actions"><button type="button" class="btn" id="copy" data-copy="manojithtjmkm@gmail.com">Copy email</button><a class="btn quiet" href="https://linkedin.com/in/manojith-thiyageswarakumar-25125b170" target="_blank" rel="noopener">LinkedIn</a><a class="btn quiet" href="https://github.com/manojitht" target="_blank" rel="noopener">GitHub</a></div>
+<p class="hint">© 2026 Manojith Thiyageswarakumar. Colombo, Sri Lanka.</p>
+</div>
+</section>
+</main>
+
+<dialog class="demo" id="demo-pack" aria-labelledby="demo-pack-t">
+<form method="dialog"><h2 id="demo-pack-t">Load a container</h2><button class="btn small">Close</button></form>
+<p class="hint">A simplified version of the system, running in your browser on made-up data.</p>
+<div class="stage" id="pack">
       <canvas id="pack-canvas" tabindex="0" role="img" aria-label="3D view of boxes loaded in a shipping container. Use the left and right arrow keys to rotate."></canvas>
       <div class="pack-panel">
         <p class="big"><span id="pack-fill">0</span>%</p>
@@ -92,17 +217,12 @@
         <p class="hint">Drag the container to rotate it.</p>
       </div>
     </div>
-  </article>
+</dialog>
 
-  <article class="case case-agent wrap">
-    <div class="prose">
-      <h3>An AI agent that doesn’t pay twice for the same question</h3>
-      <p>A parcel delivery client in the UK wanted staff to ask questions of their MongoDB data in plain English. I built the conversational agent with retrieval, so answers come from their own records.</p>
-      <p>Then I added semantic caching. When a new question means the same as an earlier one, the stored answer comes back without calling the model.</p>
-      <p class="result"><strong>40%</strong> lower LLM API costs, with faster replies</p>
-      <p class="stack">Python, FastAPI, MongoDB, Pinecone, Claude Sonnet 3.7, Llama 3.2, LangChain, React, AWS Bedrock</p>
-    </div>
-    <div class="stage" id="agent">
+<dialog class="demo" id="demo-agent" aria-labelledby="demo-agent-t">
+<form method="dialog"><h2 id="demo-agent-t">Ask the agent</h2><button class="btn small">Close</button></form>
+<p class="hint">A simplified version of the system, running in your browser on made-up data.</p>
+<div class="stage" id="agent">
       <p class="stage-title">Ask something, then ask it another way</p>
       <div class="chips" id="agent-chips"></div>
       <svg class="flow" viewBox="0 0 440 216" aria-hidden="true">
@@ -122,12 +242,14 @@
         <div><dt>Answered from cache</dt><dd id="t-hit">0</dd></div>
         <div><dt>Model calls</dt><dd id="t-call">0</dd></div>
       </dl>
-      <p class="hint">Matching here uses a small word-overlap score. The real system compared embeddings.</p>
-    </div>
-  </article>
+<p class="hint">Matching here uses a small word-overlap score. The real system compared embeddings.</p>
+</div>
+</dialog>
 
-  <article class="case case-screen wrap">
-    <div class="stage" id="screen">
+<dialog class="demo" id="demo-screen" aria-labelledby="demo-screen-t">
+<form method="dialog"><h2 id="demo-screen-t">Rank the candidates</h2><button class="btn small">Close</button></form>
+<p class="hint">A simplified version of the system, running in your browser on made-up data.</p>
+<div class="stage" id="screen">
       <p class="stage-title">What matters most for this job?</p>
       <div class="weights" id="weights"></div>
       <ol class="ranks" id="ranks"></ol>
@@ -137,142 +259,17 @@
         <p id="screen-note" class="note" aria-live="polite"></p>
       </div>
     </div>
-    <div class="prose">
-      <h3>Shortlisting candidates in parallel</h3>
-      <p>Our in-house hiring team had stacks of résumés in PDF and Word. I built a workflow that reads them, falls back to OCR when a file is only a scan, and stores them for similarity search.</p>
-      <p>A language model then ranks candidates against the job description, scoring them in parallel instead of one after another. It also estimates salary from how each person’s skills match the role.</p>
-      <p>Access runs through Google sign-in and is limited to the company’s own domain.</p>
-      <p class="stack">Python, FastAPI, PostgreSQL, PGVector, Qwen 7B, LangChain, Tesseract, Google OAuth2, AWS Bedrock, EC2</p>
-    </div>
-  </article>
-
-  <div class="wrap more">
-    <h3>Other projects</h3>
-    <ul class="rows">
-      <li><a href="https://github.com/manojitht/arivom" target="_blank" rel="noopener"><b>Arivom</b><span>Office resources and IT tickets for multiple organisations, from request to completion. Django, PostgreSQL, AWS.</span><i>Source code</i></a></li>
-      <li><a href="https://github.com/manojitht/power-fuel" target="_blank" rel="noopener"><b>Power Fuel System</b><span>Fuel station management on web and mobile, with QR checks and live quota sync. Django, Flutter, MongoDB, Firebase.</span><i>Source code</i></a></li>
-      <li><a href="https://github.com/manojitht/MediApp--EFOSEYOUYES" target="_blank" rel="noopener"><b>Medi-App</b><span>Medical shopping on Android, with an admin panel and analytics. Java, Firebase, React, AWS Amplify.</span><i>Source code</i></a></li>
-      <li><div><b>Group therapy chat</b><span>Prototype for a therapist in Sweden: live couples’ sessions with an LLM taking part, guided by prompts the therapist controls. FastAPI, GPT-4, LangChain, Streamlit.</span><i>Client prototype</i></div></li>
-    </ul>
-  </div>
-</section>
-
-<section class="wrap" id="experience">
-  <h2>Experience</h2>
-  <ol class="jobs">
-    <li class="now">
-      <p class="when">July 2026 to present</p>
-      <div><h3>LSEG</h3><p class="title">AI Engineer, Applied Generative AI</p></div>
-      <p>My work here is confidential, so I keep the details off this page.</p>
-    </li>
-    <li>
-      <p class="when">November 2024 to March 2026</p>
-      <div><h3>EFutures</h3><p class="title">Senior Software Engineer</p></div>
-      <p>Built the three systems shown above for clients in the USA and UK and for our own hiring team, plus a therapy chat prototype for a client in Sweden.</p>
-    </li>
-    <li>
-      <p class="when">September 2023 to September 2024</p>
-      <div><h3>Innodata</h3><p class="title">Software Engineer</p></div>
-      <p>Built text summarisation for German XML documents of 10,000 to 30,000 words. Improved performance across an automated publishing platform and cut frontend bug density by 32%.</p>
-    </li>
-    <li>
-      <p class="when">June 2022 to September 2023</p>
-      <div><h3>Virtusa</h3><p class="title">Associate Software Engineer</p></div>
-      <p>Automated email flagging for a warehouse client in the USA and improved how their team handled cases, working mainly in Salesforce.</p>
-    </li>
-  </ol>
-</section>
-
-<section class="wrap" id="toolkit">
-  <h2>Toolkit</h2>
-  <dl class="tools">
-    <div><dt>Agents and retrieval</dt><dd>LangChain, LangGraph, CrewAI, Pinecone, PGVector, Chroma</dd></div>
-    <div><dt>Models and machine learning</dt><dd>GPT-4 and 5, Llama 3, Qwen 7B, TensorFlow, Keras, scikit-learn</dd></div>
-    <div><dt>Backend</dt><dd>Python, FastAPI, Django, Java, Laravel, REST, WebSockets</dd></div>
-    <div><dt>Cloud and delivery</dt><dd>AWS Bedrock, SageMaker, EC2, Docker, Kubernetes, GitHub Actions, SonarQube</dd></div>
-    <div><dt>Data</dt><dd>PostgreSQL, MongoDB, MySQL, Redis, Firebase</dd></div>
-    <div><dt>Interfaces</dt><dd>React, Streamlit, JavaScript, HTML, CSS</dd></div>
-  </dl>
-</section>
-
-<section class="wrap" id="recognition">
-  <h2>Recognition</h2>
-  <div class="awards">
-    <div><p class="medal">Gold</p><h3>SLASSCOM National Ingenuity Awards 2025</h3><p>Best project in transportation and logistics, won as a team.</p></div>
-    <div><p class="medal">Silver</p><h3>National ICT Awards (NBQSA) 2025</h3><p>Industrial transport category, won as a team.</p></div>
-  </div>
-  <div class="split">
-    <div>
-      <h3>Certificates and judging</h3>
-      <ul class="certs">
-        <li><button type="button" data-cert="adaptiq_judge">Technical judge, ADAPTIQ Hackathon <span>IEEE Student Branch at IIT, 2025</span></button></li>
-        <li><button type="button" data-cert="oci_generative_ai_professional_2025">OCI Generative AI Professional <span>Oracle, 2025</span></button></li>
-        <li><button type="button" data-cert="oci_ai_foundations_associate_2025">OCI AI Foundations Associate <span>Oracle, 2025</span></button></li>
-        <li><button type="button" data-cert="advanced_python">Advanced Python <span>2022</span></button></li>
-        <li><button type="button" data-cert="software_architecture_from_developer_to_architect">Software Architecture: From Developer to Architect <span>LinkedIn Learning, 2022</span></button></li>
-      </ul>
-    </div>
-    <div>
-      <h3>Education</h3>
-      <ul class="edu">
-        <li><b>MSc in Artificial Intelligence</b><span>Sri Lanka Institute of Information Technology, 2025 to 2027, in progress</span></li>
-        <li><b>BSc (Hons) Computer Science and Software Engineering</b><span>Kingston University London, completed 2023, GPA 3.5 out of 4.0</span></li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<section class="wrap" id="words">
-  <h2>What colleagues say</h2>
-  <div class="quotes">
-    <figure class="lead">
-      <blockquote>He’s the kind of engineer who makes every project better, not just through his technical contributions, but through the energy and curiosity he brings.</blockquote>
-      <figcaption><b>Chinthaka Fernando</b><span>Senior Manager, Process Improvement at EFutures</span></figcaption>
-      <details><summary>Read the full recommendation</summary><p>I had the pleasure of directly managing Manojith during our OMS project, and he was one of those team members who consistently exceeded expectations. Manojith played a key role in driving the AI/ML development on the project, bringing both technical depth and a genuine passion for the work. What stood out to me most was his enthusiasm for learning — he never shied away from stepping into unfamiliar domains or picking up new technologies, and he did so with a speed and confidence that made a real impact on the team. He's the kind of engineer who makes every project better, not just through his technical contributions, but through the energy and curiosity he brings. I'd highly recommend Manojith to any team looking for a driven, adaptable AI/ML engineer.</p></details>
-    </figure>
-    <figure>
-      <blockquote>I’ve seen him dive into complex topics, ask insightful questions, and apply new knowledge quickly and effectively.</blockquote>
-      <figcaption><b>Ganesh Nayanajith Lokugamage</b><span>Senior Software Engineer at Amused Group</span></figcaption>
-      <details><summary>Read the full recommendation</summary><p>I've had the pleasure of working with Manojith on multiple projects involving LLMs, Generative AI, Machine Learning, and Deep Learning. Manojith brings a rare combination of curiosity, dedication, and technical skill that makes him stand out, even early in his career. He's a fast learner with a genuine passion for AI and emerging technologies. I've seen him dive into complex topics, ask insightful questions, and apply new knowledge quickly and effectively. Beyond his technical abilities, Manojith is a trustworthy teammate, a strong collaborator, and a great friend. I'm excited to see how far he'll go, because he's already moving fast and in the right direction. Any team would be lucky to have him.</p></details>
-    </figure>
-    <figure>
-      <blockquote>He approaches every task with focus and integrity, ensuring high standards are maintained at all times.</blockquote>
-      <figcaption><b>Sanali Kaushalya</b><span>Country Director, Women in Tech Global (Sri Lanka)</span></figcaption>
-      <details><summary>Read the full recommendation</summary><p>I had the pleasure of working with Manojith, and I can confidently say he is a highly disciplined and ethical professional who consistently brings a strong sense of responsibility to his work. He approaches every task with focus and integrity, ensuring high standards are maintained at all times. What truly sets Manojith apart is his eagerness to learn and his willingness to experiment with new ideas. He is not someone who settles for the usual approach - instead, he actively looks for better, more efficient ways to get things done, which adds real value to the team. He also has a great attitude and is a supportive team player. During the time we worked together, he was always open to sharing his knowledge and insights, which made collaboration both productive and enjoyable. Manojith would be a valuable asset to any team, and I highly recommend him to anyone looking for a dedicated, curious, and dependable professional.</p></details>
-    </figure>
-    <figure>
-      <blockquote>He is always willing to experiment and push the boundaries to find the most efficient solution.</blockquote>
-      <figcaption><b>Adeesha Anjana</b><span>Senior R&amp;D Engineer at Frontwalker Sri Lanka</span></figcaption>
-      <details><summary>Read the full recommendation</summary><p>I had the pleasure of working closely with Manojith on the same team at EFUTURES, and he is an exceptional engineer. What immediately stands out about Manojith is his deep curiosity and technical capability, particularly when it comes to cutting-edge technologies like Generative AI and Machine Learning. He is a remarkably fast learner who doesn't just adapt to new concepts he masters them quickly and looks for ways to apply them practically to add real value to the project. He is always willing to experiment and push the boundaries to find the most efficient solution. Beyond his sharp technical skills, Manojith is a reliable, supportive, and highly collaborative teammate with a fantastic attitude. He brings great energy to the team and is always ready to share knowledge or jump in to solve complex challenges. He would be a massive asset to any forward-thinking engineering team, and I highly recommend him.</p></details>
-    </figure>
-  </div>
-</section>
-
-<section class="contact" id="contact">
-  <canvas id="contact-noise" aria-hidden="true"></canvas>
-  <div class="wrap">
-    <h2>I live in imagination, and bring it to existence.</h2>
-    <p>Have something you want to bring into existence? Write to me.</p>
-    <a class="mail" href="mailto:manojithtjmkm@gmail.com">manojithtjmkm@gmail.com</a>
-    <div class="actions">
-      <button type="button" class="btn invert" id="copy" data-copy="manojithtjmkm@gmail.com">Copy email</button>
-      <a class="btn invert-quiet" href="https://linkedin.com/in/manojith-thiyageswarakumar-25125b170" target="_blank" rel="noopener">LinkedIn</a>
-      <a class="btn invert-quiet" href="https://github.com/manojitht" target="_blank" rel="noopener">GitHub</a>
-    </div>
-    <footer><span>© 2026 Manojith Thiyageswarakumar</span><span>Colombo, Sri Lanka</span></footer>
-  </div>
-</section>
-</main>
+</dialog>
 
 <dialog id="viewer" aria-label="Certificate">
-  <form method="dialog"><button class="btn" autofocus>Close</button></form>
+  <form method="dialog"><button class="btn small">Close</button></form>
   <img id="viewer-img" alt="">
 </dialog>
 
-<script src="js/noise.js" defer></script>
 <script src="js/pack.js" defer></script>
 <script src="js/agent.js" defer></script>
 <script src="js/screen.js" defer></script>
+<script src="js/island.js" defer></script>
 <script src="js/main.js" defer></script>
 </body>
 </html>
