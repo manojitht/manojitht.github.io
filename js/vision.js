@@ -9,7 +9,8 @@ window.createVision = function (canvas, photo, slot, still) {
   precision highp float;
   uniform sampler2D uTex; uniform vec2 uRes, uMouse; uniform vec4 uRect; uniform float uScan, uTime, uDpr, uHuman, uCold; out vec4 o;
   float h(vec2 p){ return fract(sin(dot(p, vec2(41.3, 289.1))) * 43758.5); }
-  vec2 tap(vec2 uv){ if (uv.x < 0. || uv.x > 1. || uv.y < 0. || uv.y > 1.) return vec2(0); vec4 t = texture(uTex, uv); return vec2(t.r * t.a, t.a); }
+  // explicit level of detail: implicit derivatives are undefined next to the early return, and some GPUs draw the photo's edges as lines
+  vec2 tap(vec2 uv){ if (uv.x < 0. || uv.x > 1. || uv.y < 0. || uv.y > 1.) return vec2(0); vec4 t = textureLod(uTex, uv, max(0., log2(800. / uRect.z))); return vec2(t.r * t.a, t.a); }
   float mass(vec2 uv){ vec2 t = tap(uv); return t.x + t.y * .55; }
   float edge(vec2 uv, float w){
     vec2 e = vec2(w) / vec2(800., 658.);
