@@ -58,8 +58,8 @@
      Screen readers get the full text straight away. */
   if (root.classList.contains('typing')) {
     const el = (c, t = '') => { const s = document.createElement('i'); s.className = c; s.textContent = t; return s; };
-    const caret = el('caret'), pace = [60, 60, 32, 26];             // milliseconds per letter
-    const lines = [...$$('h1 span'), $('.role'), $('.lede')].map(box => {
+    const caret = el('caret'), pace = [32, 26];                     // milliseconds per letter
+    const lines = [$('.role'), $('.lede')].map(box => {
       const text = box.textContent, show = el('show'), typed = el('typed'), rest = el('rest', text);
       show.setAttribute('aria-hidden', 'true'); show.append(typed, rest); box.replaceChildren(el('sr', text), show);
       return { box, text, typed, rest };
@@ -84,14 +84,13 @@
     setTimeout(startTyping, 8000);                                  // a slow portrait must not hold the name back
   }
 
-  /* true readouts: Colombo time, pointer position, place on the page */
+  /* true readouts: Colombo time and place on the page; the gauge stays out of the opening */
   const clock = $('#clock'), fmt = new Intl.DateTimeFormat('en-GB', { timeZone: 'Asia/Colombo', hour: '2-digit', minute: '2-digit', second: '2-digit' });
   const tick = () => { clock.textContent = fmt.format(new Date()); }; tick(); setInterval(tick, 1000);
-  const aim = $('#aim'), pad = n => String(Math.round(n)).padStart(4, '0');
-  hero.addEventListener('pointermove', e => { if (e.pointerType === 'mouse') aim.textContent = `X ${pad(e.clientX)}  Y ${pad(e.clientY)}`; });
   const gauge = $('.gauge'), eye = $('.eye'), end = $('#contact'); let shut = 0;
   const move = () => {
     const p = Math.min(1, scrollY / Math.max(1, root.scrollHeight - innerHeight)); gauge.style.setProperty('--p', p.toFixed(4)); gauge.firstElementChild.textContent = Math.round(p * 100);
+    gauge.classList.toggle('off', scrollY < hero.offsetHeight * .6);
     const seen = innerHeight - end.getBoundingClientRect().top; eye.style.setProperty('--open', still || shut ? (shut ? .04 : 1) : Math.min(1, Math.max(.04, seen / innerHeight * 1.7 - .35)).toFixed(3));
   };
   addEventListener('scroll', move, { passive: true }); addEventListener('resize', move); move();
