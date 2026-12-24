@@ -1,575 +1,381 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Manojith | AI/ML Engineer</title>
-    <link rel="icon" type="image/png" href="assets/favicon.png">
-    <link rel="apple-touch-icon" href="assets/favicon.png">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    <link rel="stylesheet" href="style.css">
-    <script>
-        (function () {
-            var saved = localStorage.getItem('theme');
-            var theme = saved || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
-            document.documentElement.setAttribute('data-theme', theme);
-        })();
-    </script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manojith Thiyageswarakumar, AI Engineer</title>
+<meta name="description" content="Manojith Thiyageswarakumar is an AI Engineer in Colombo working on applied generative AI. See interactive case studies on agents, retrieval and optimisation.">
+<link rel="canonical" href="https://manojitht.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://manojitht.github.io/">
+<meta property="og:title" content="Manojith Thiyageswarakumar, AI Engineer">
+<meta property="og:description" content="Applied generative AI, agents and backend systems, seen through a machine’s eye.">
+<meta property="og:image" content="https://manojitht.github.io/assets/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="preload" href="assets/fonts/saira.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/img/portrait.webp" as="image">
+<link rel="stylesheet" href="style.css">
+<script>
+(function () {
+  var r = document.documentElement;
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) r.classList.add('typing');
+  try {
+    if (localStorage.getItem('view') !== 'dark') return;          // human vision until the visitor asks for the machine's
+    r.dataset.theme = 'dark';
+    if (!location.hash && !matchMedia('(prefers-reduced-motion: reduce)').matches) r.classList.add('hunter');
+    if (!sessionStorage.getItem('booted') && !location.hash && !matchMedia('(prefers-reduced-motion: reduce)').matches) r.classList.add('booting');
+  } catch (e) {}
+})();
+</script>
+<noscript><style>#file { display: block; position: static; width: auto; height: auto; } .file-bar { display: none; }</style></noscript>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
+<svg class="defs" width="0" height="0" aria-hidden="true"><defs>
+<symbol id="d-container" viewBox="0 0 320 160"><g transform="translate(29 21) scale(.82)"><path d="M98 53L274 115L222 147L46 85ZM98 53L274 115L274 47L98 -15ZM98 53L46 85L46 17L98 -15Z"/><path class="s" d="M99 21L152 40L105 70L53 51ZM53 85L105 104L105 70L53 51ZM152 74L105 104L105 70L152 40Z"/><path class="s b" d="M155 50L201 66L154 95L109 79ZM109 105L154 121L154 95L109 79ZM201 91L154 121L154 95L201 66Z"/><path class="s" d="M204 55L266 77L219 106L158 85ZM158 122L219 144L219 106L158 85ZM266 114L219 144L219 106L266 77Z"/><path class="s b" d="M99 -4L152 15L105 44L53 26ZM53 51L105 70L105 44L53 26ZM152 40L105 70L105 44L152 15Z"/><g class="x"><path class="s a" d="M155 16L201 32L154 61L109 45ZM109 79L154 95L154 61L109 45ZM201 66L154 95L154 61L201 32Z"/><path class="s b" d="M204 33L266 55L219 84L158 63ZM158 85L219 106L219 84L158 63ZM266 77L219 106L219 84L266 55Z"/></g></g></symbol>
+<symbol id="d-parcel-agent" viewBox="0 0 320 160"><g><path d="M22 58h66v38H50l-14 13V96H22Z"/><path d="M34 71h42M34 82h26"/><circle cx="160" cy="80" r="36"/><path class="a" d="M160 30a50 50 0 1 1-44 26M116 56l-1-17M116 56l17-3"/><path d="M88 78h34M198 80h34"/><path class="b" d="M232 58h66v38h-14v13l-14-13h-38Z"/><path d="M244 71h42M244 82h30"/><g class="x"><path class="a" d="M142 68c0-10 36-10 36 0v26c0 10-36 10-36 0ZM142 68c0 10 36 10 36 0M142 81c0 10 36 10 36 0"/></g></g></symbol>
+<symbol id="d-resume" viewBox="0 0 320 160"><g><g transform="translate(26 52) rotate(-9)"><path class="s" d="M0 0h52v68H0Z"/><circle cx="13" cy="14" r="6"/><path d="M25 11h19M25 18h12M8 32h36M8 41h36M8 50h22"/></g><g transform="translate(50 44) rotate(-3)"><path class="s" d="M0 0h52v68H0Z"/><circle cx="13" cy="14" r="6"/><path d="M25 11h19M25 18h12M8 32h36M8 41h36M8 50h22"/></g><g transform="translate(76 42) rotate(4)"><path class="s" d="M0 0h52v68H0Z"/><circle cx="13" cy="14" r="6"/><path d="M25 11h19M25 18h12M8 32h36M8 41h36M8 50h22"/></g><path class="a" d="M146 80h34M170 70l11 10-11 10"/><path class="s b" d="M200 26h94v20h-94Z"/><path class="s" d="M200 54h94v20h-94Z"/><path class="s" d="M200 82h94v20h-94Z"/><path class="s" d="M200 110h94v20h-94Z"/><path d="M210 36h30"/><path d="M210 64h30"/><path d="M210 92h30"/><path d="M210 120h30"/><g class="x"><path class="f" d="M248 32h40v8h-40Z"/><path class="f" d="M248 60h31v8h-31Z"/><path class="f" d="M248 88h22v8h-22Z"/><path class="f" d="M248 116h12v8h-12Z"/></g></g></symbol>
+<symbol id="d-therapy" viewBox="0 0 320 160"><g><path class="s" d="M34 26h96v50H72L56 92V76H34Z"/><path class="s" d="M190 26h96v50h-22v16l-16-16h-58Z"/><path class="s b" d="M106 88h108v48H106Z"/><path class="a" d="M160 88V76M160 70v.1M122 136l-10 12v-12"/><path d="M48 43h66M48 57h42M206 43h66M206 57h42"/><g class="x"><path class="a" d="M116 112h16l6-12 9 24 9-30 8 26 6-8h34"/></g></g></symbol>
+<symbol id="d-summary" viewBox="0 0 320 160"><g><path class="s" d="M40 10h84v140H40Z"/><path d="M52 24h60M52 33h60M52 42h36M52 51h60M52 60h60M52 69h36M52 78h60M52 87h60M52 96h36M52 105h60M52 114h60M52 123h36M52 132h60M52 141h60"/><path class="a" d="M142 80h40M172 70l11 10-11 10"/><path class="s b" d="M202 52h78v56h-78Z"/><path d="M214 68h54M214 80h54M214 92h30"/><g class="x"><path class="a" d="M66 60l-14 14 14 14M98 60l14 14-14 14M88 56L76 92"/></g></g></symbol>
+<symbol id="d-publishing" viewBox="0 0 320 160"><g><path d="M52 48L24 80l28 32M92 48l28 32-28 32M80 40L64 120"/><path class="a" d="M138 80h34M162 70l11 10-11 10"/><path class="s" d="M192 20h104v120H192ZM192 38h104"/><path class="b" d="M204 50h80v30h-80Z"/><path d="M204 94h34M204 106h34M204 118h24M250 94h34M250 106h34M250 118h20M200 29h.1M208 29h.1M216 29h.1"/><g class="x"><path class="a" d="M236 66l6 6 12-14"/><g class="a"><ellipse cx="72" cy="82" rx="8" ry="11"/><path d="M72 72v20M64 78l-8-5M64 84h-9M65 90l-8 5M80 78l8-5M80 84h9M79 90l8 5"/></g></g></g></symbol>
+<symbol id="d-email" viewBox="0 0 320 160"><g><path class="s" d="M70 40h136v92H70Z"/><path d="M70 40l68 52 68-52M70 132l50-54M206 132l-50-54"/><path class="a" d="M232 140V24"/><path class="b a" d="M232 26c18-12 30 10 50 0v38c-20 10-32-12-50 0Z"/><path d="M26 62h30M36 80h20M20 98h36"/><g class="x"><path class="a" d="M246 44l8 8 14-16M120 112h36M126 120h24"/></g></g></symbol>
+<symbol id="d-cases" viewBox="0 0 320 160"><g><path class="s" d="M36 34h46l10 12h84v94H36Z"/><path d="M36 60h140M52 78h64M52 92h84M52 106h48"/><g transform="rotate(-38 236 82)"><rect class="s" x="190" y="62" width="92" height="40" rx="20"/><path class="b" d="M236 62h26a20 20 0 0 1 0 40h-26Z"/><path d="M236 62v40"/></g><g class="x"><path class="a" d="M150 78l-10 18h20ZM150 84v6M150 93v.1"/><path class="a" d="M214 98h.1M222 106h.1M210 108h.1M222 94h.1"/></g></g></symbol>
+</defs></svg>
+<div id="boot" aria-hidden="true"><i></i><i></i><b></b></div>
 
-    <!-- THEME TOGGLE -->
-    <button id="themeToggle" class="theme-toggle" aria-label="Toggle dark mode">
-        <i class="fas fa-moon"></i>
-    </button>
+<header class="top">
+  <a class="mark" href="#home" aria-label="Manojith, back to top"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x=".75" y=".75" width="30.5" height="30.5" rx="5"/><path d="M8 24V8.500L16 18.500L24 8.500V24"/></svg></a>
+  <nav aria-label="Main">
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#awards">Awards</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="links">
+    <a href="https://github.com/manojitht" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.580 0 0 3.580 0 8c0 3.540 2.290 6.530 5.470 7.590.4.070.550-.170.550-.380 0-.190-.010-.820-.010-1.490-2.010.370-2.530-.490-2.690-.940-.090-.230-.480-.940-.820-1.130-.280-.150-.680-.520-.010-.530.630-.010 1.080.580 1.230.820.720 1.210 1.870.870 2.330.660.070-.520.280-.870.510-1.070-1.780-.2-3.640-.890-3.640-3.950 0-.870.310-1.590.820-2.150-.080-.2-.360-1.020.080-2.120 0 0 .670-.210 2.200.820.640-.180 1.320-.270 2-.270.680 0 1.360.090 2 .270 1.530-1.040 2.200-.820 2.200-.820.440 1.100.160 1.920.080 2.120.510.560.820 1.270.820 2.150 0 3.070-1.870 3.750-3.650 3.950.290.250.540.730.540 1.480 0 1.070-.010 1.930-.010 2.200 0 .210.150.460.550.380A8.013 8.013 0 0 0 16 8c0-4.420-3.580-8-8-8Z"/></svg></a>
+    <a href="https://linkedin.com/in/manojith-thiyageswarakumar-25125b170" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1.500 0h13A1.500 1.500 0 0 1 16 1.500v13a1.500 1.500 0 0 1-1.500 1.500h-13A1.500 1.500 0 0 1 0 14.500v-13A1.500 1.500 0 0 1 1.500 0Zm1 6v7.500h2.500V6Zm1.250-3.750a1.300 1.300 0 1 0 0 2.600 1.300 1.300 0 0 0 0-2.600ZM6.500 6v7.500H9V9.600c0-1 .4-1.700 1.300-1.700s1.200.700 1.200 1.700v3.900H14V9.100C14 7 12.900 5.800 11.200 5.800c-1 0-1.800.5-2.200 1.100V6Z"/></svg></a>
+    <a class="cv" href="assets/files/Manojith%20Thiyageswarakumar%20-%20Resume.pdf" download="Manojith Thiyageswarakumar - Resume.pdf" aria-label="Download my résumé (PDF)" title="Download my résumé (PDF)"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.500v9M4.250 6.750 8 10.500l3.750-3.750M2 14.250h12"/></svg><span>Résumé</span><span>CV</span></a>
+  </div>
+  <button type="button" id="mode">Human vision</button>
+</header>
+<div class="gauge" aria-hidden="true"><b>0</b></div>
 
-    <!-- SIDE NAV DOTS -->
-    <nav class="side-nav" id="sideNav">
-        <div class="side-dot" data-target="hero"><span class="dot-label">Home</span></div>
-        <div class="side-dot" data-target="skills"><span class="dot-label">Skills</span></div>
-        <div class="side-dot" data-target="experience"><span class="dot-label">Experience</span></div>
-        <div class="side-dot" data-target="projects"><span class="dot-label">Projects</span></div>
-        <div class="side-dot" data-target="achievements"><span class="dot-label">Trophy Case</span></div>
-        <div class="side-dot" data-target="education"><span class="dot-label">Education</span></div>
-        <div class="side-dot" data-target="testimonials"><span class="dot-label">Testimonials</span></div>
-    </nav>
+<main id="main">
 
-    <!-- TOP NAV -->
-    <nav class="hud-nav">
-        <div class="logo">MANOJITH</div>
-        <ul class="nav-links">
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#experience">Experience</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#achievements">Trophy Case</a></li>
-        </ul>
-    </nav>
+<section class="hero" id="home">
+  <canvas id="vision" aria-hidden="true"></canvas>
+  <div class="portrait" id="portrait">
+    <img src="assets/img/portrait.webp" width="800" height="658" alt="Portrait of Manojith Thiyageswarakumar">
+    <svg class="mesh" viewBox="0 0 800 658" aria-hidden="true">
+      <path pathLength="1" d="M327 296L467 299L394 379ZM394 379L352 438L394 452L442 438ZM327 296L262 330L286 452L352 438M467 299L536 332L508 452L442 438M286 452L352 530L436 530L508 452M352 530L394 452L436 530M327 296L300 214L394 176L496 214L467 299M394 176L327 296M394 176L467 299"/>
+      <g><circle cx="394" cy="379" r="4"/><circle cx="352" cy="438" r="4"/><circle cx="442" cy="438" r="4"/><circle cx="394" cy="452" r="4"/><circle cx="262" cy="330" r="4"/><circle cx="536" cy="332" r="4"/><circle cx="286" cy="452" r="4"/><circle cx="508" cy="452" r="4"/><circle cx="352" cy="530" r="4"/><circle cx="436" cy="530" r="4"/><circle cx="300" cy="214" r="4"/><circle cx="394" cy="176" r="4"/><circle cx="496" cy="214" r="4"/></g>
+      <g class="sights"><circle cx="327" cy="296" r="26"/><circle cx="467" cy="299" r="26"/><path d="M327 262V278M327 314V330M293 296H309M345 296H361M467 265V281M467 317V333M433 299H449M485 299H501"/></g>
+    </svg>
+    <div class="sight" aria-hidden="true"><span>Match confirmed</span></div>
+  </div>
+  <div class="hero-text">
+    <h1><span>Manojith</span> <span>Thiyageswarakumar</span></h1>
+    <p class="role">AI Engineer, Applied Generative AI at LSEG</p>
+    <p class="lede">I build scalable AI agents and the backend systems that keep them fast and dependable.</p>
+    <div class="actions"><a class="btn" href="#efutures">See my work</a><a class="btn quiet" href="#contact">Get in touch</a></div>
+  </div>
+  <dl class="readout">
+    <div><dt>Location</dt><dd>Colombo, Sri Lanka</dd></div>
+    <div><dt>Local time</dt><dd id="clock">--:--:--</dd></div>
+    <div><dt>Studying</dt><dd>MSc in Artificial Intelligence</dd></div>
+    <div><dt>National awards</dt><dd>Gold and Silver, 2025</dd></div>
+  </dl>
+</section>
 
-    <!-- HERO -->
-    <header class="hero" id="hero">
+<section class="wrap" id="experience">
+  <h2>Experience</h2>
+  <p class="intro">Choose a project to open its case file. The first three have a live demo that runs in your browser on made-up data.</p>
+  <ol class="jobs">
+    <li class="now"><div class="post"><p class="year">July 2026 to present</p><h3>LSEG</h3><p class="title">AI Engineer, Applied Generative AI</p></div>
+      <div class="sealed"><p class="stamp">Classified</p><p class="bars" aria-hidden="true"><i style="width:86%"></i><i style="width:64%"></i><i style="width:77%"></i></p><p>My work here is confidential, so I keep the details off this page.</p></div>
+    </li>
+    <li id="efutures"><div class="post"><p class="year">November 2024 to March 2026</p><h3>EFutures</h3><p class="title">Senior Software Engineer</p></div>
+      <div class="cards">
+        <article class="card">
+          <svg class="draw" viewBox="0 0 320 160" aria-hidden="true"><use href="#d-container"/></svg>
+          <div><p class="year">Nov 2024 to Feb 2025</p><h4><a href="#container">Container optimisation</a></h4><p>Fits more boxes into every shipping container, and shows the layout in 3D.</p><p class="fact">Silver, National ICT Awards 2025</p><p class="open" aria-hidden="true">Open case file</p></div>
+        </article>
+        <article class="card">
+          <svg class="draw" viewBox="0 0 320 160" aria-hidden="true"><use href="#d-parcel-agent"/></svg>
+          <div><p class="year">Feb to Aug 2025</p><h4><a href="#parcel-agent">Parcel delivery agent</a></h4><p>Answers questions about delivery data, and doesn’t pay twice for the same one.</p><p class="fact">Gold, SLASSCOM Ingenuity Awards 2025. 40% lower LLM costs</p><p class="open" aria-hidden="true">Open case file</p></div>
+        </article>
+        <article class="card">
+          <svg class="draw" viewBox="0 0 320 160" aria-hidden="true"><use href="#d-resume"/></svg>
+          <div><p class="year">Aug 2025 to Jan 2026</p><h4><a href="#resume">Résumé screening</a></h4><p>Reads stacks of résumés, scans included, and scores the candidates in parallel.</p><p class="fact">Ranked shortlist with salary estimates</p><p class="open" aria-hidden="true">Open case file</p></div>
+        </article>
+        <article class="card">
+          <svg class="draw" viewBox="0 0 320 160" aria-hidden="true"><use href="#d-therapy"/></svg>
+          <div><p class="year">Jan to Feb 2026</p><h4><a href="#therapy">Group therapy chat</a></h4><p>Brings a virtual therapist into live couples’ sessions.</p><p class="fact">Prototype for a therapist in Sweden</p><p class="open" aria-hidden="true">Open case file</p></div>
+        </article>
+      </div>
+    </li>
+    <li class="brief"><div class="post"><p class="year">September 2023 to September 2024</p><h3>Innodata</h3><p class="title">Software Engineer</p></div>
+      <div class="cards">
+        <article class="card">
+          <svg class="draw" viewBox="0 0 320 160" aria-hidden="true"><use href="#d-summary"/></svg>
+          <div><p class="year">Text summarisation</p><h4><a href="#summary">German document summariser</a></h4><p>Turns 10,000 to 30,000 words into one short abstract.</p><p class="fact">200 to 300 word abstracts</p><p class="open" aria-hidden="true">Open case file</p></div>
+        </article>
+        <article class="card">
+          <svg class="draw" viewBox="0 0 320 160" aria-hidden="true"><use href="#d-publishing"/></svg>
+          <div><p class="year">Code quality</p><h4><a href="#publishing">Publishing platform</a></h4><p>Cleaner, more reliable code for a platform used by global names in aviation, technology and retail.</p><p class="fact">32% lower frontend bug density</p><p class="open" aria-hidden="true">Open case file</p></div>
+        </article>
+      </div>
+    </li>
+    <li class="brief"><div class="post"><p class="year">June 2022 to September 2023</p><h3>Virtusa</h3><p class="title">Associate Software Engineer</p></div>
+      <div class="cards">
+        <article class="card">
+          <svg class="draw" viewBox="0 0 320 160" aria-hidden="true"><use href="#d-email"/></svg>
+          <div><p class="year">Automation</p><h4><a href="#email">Email flagging</a></h4><p>Spots customer quotation requests for a warehouse client.</p><p class="fact">Faster replies from sales</p><p class="open" aria-hidden="true">Open case file</p></div>
+        </article>
+        <article class="card">
+          <svg class="draw" viewBox="0 0 320 160" aria-hidden="true"><use href="#d-cases"/></svg>
+          <div><p class="year">Healthcare</p><h4><a href="#cases">Medication case handling</a></h4><p>A better workflow for cases of over-prescribed medication.</p><p class="fact">Faster case resolution</p><p class="open" aria-hidden="true">Open case file</p></div>
+        </article>
+      </div>
+    </li>
+  </ol>
+</section>
 
-        <div class="hero-left">
-            <p class="system-msg">Hey, I'm</p>
-            <h1 class="hero-title">MANOJITH THIYAGESWARAKUMAR</h1>
-            <h2 class="role">AI Engineer (Applied Generative AI) @ LSEG</h2>
-            <p class="tagline">"I live in imagination, and bring it to existence." by Manojith</p>
-            <p class="mission-text">I build scalable AI agents and robust backend systems.</p>
-            <div class="cta-group">
-                <a href="javascript:void(0)" class="btn btn-primary" onclick="openContactModal()">Say Hello</a>
-                <a href="javascript:void(0)" class="btn btn-secondary" onclick="openClassifiedModal()">Fun Facts</a>
-            </div>
-            <div class="awards-ticker">
-                <span><b>Team wins:</b> SLASSCOM Ingenuity Gold 2025 · NBQSA Silver 2025</span>
-            </div>
-        </div>
+<section class="wrap" id="projects">
+  <h2>Personal projects</h2>
+  <p class="intro">Built on my own time, at university or as a take-home exercise.</p>
+  <div class="field">
+    <div class="scan" aria-hidden="true"><canvas id="scan-canvas"></canvas><p id="scan-name"></p></div>
+    <ol id="targets">
+      <li><p class="year">2026</p><h3>3D pallet loading</h3><p>Loads a container for the most profit while respecting weight, fragility and stacking limits. MSc coursework.</p><p class="stack">Python, PuLP, genetic algorithms</p><a href="https://github.com/manojitht/conex-pallet-optimization" target="_blank" rel="noopener" aria-label="Source code: 3D pallet loading">Source code</a></li>
+      <li><p class="year">2026</p><h3>Fraud detection</h3><p>Flags fraudulent mobile money transfers. A random forest reached 0.985 PR-AUC on the test set. Take-home exercise.</p><p class="stack">Python, scikit-learn, XGBoost, FastAPI</p><a href="https://github.com/manojitht/fraud-transactions-ml" target="_blank" rel="noopener" aria-label="Source code: Fraud detection">Source code</a></li>
+      <li><p class="year">2022 to 2026</p><h3>Arivom</h3><p>Office resources and IT tickets for many companies, each with its own isolated data.</p><p class="stack">Django, PostgreSQL, Docker, AWS</p><a href="https://github.com/manojitht/arivom" target="_blank" rel="noopener" aria-label="Source code: Arivom">Source code</a></li>
+      <li><p class="year">2023</p><h3>Vast Eats</h3><p>Food ordering on Android, with separate sides for customers and merchants. Team project.</p><p class="stack">Java, Firebase</p><a href="https://github.com/manojitht/Vast-Eats" target="_blank" rel="noopener" aria-label="Source code: Vast Eats">Source code</a></li>
+      <li><p class="year">2022 to 2023</p><h3>Power Fuel</h3><p>Fuel station management on web and mobile, with QR checks and live quota sync.</p><p class="stack">Django, Flutter, MongoDB, Firebase</p><a href="https://github.com/manojitht/Powerfuel-consumer-mobileapp" target="_blank" rel="noopener" aria-label="Mobile app code: Power Fuel">Mobile app code</a></li>
+      <li><p class="year">2022</p><h3>Contacts Buddy</h3><p>Saves, searches and edits contacts on the phone. University coursework.</p><p class="stack">Java, Android, SQLite</p><a href="https://github.com/manojitht/Contacts-Buddy" target="_blank" rel="noopener" aria-label="Source code: Contacts Buddy">Source code</a></li>
+      <li><p class="year">2021</p><h3>Medi-App</h3><p>Medical shopping on Android, with an admin panel and analytics.</p><p class="stack">Java, Firebase, React, AWS Amplify</p><a href="https://github.com/manojitht/MediApp--EFOSEYOUYES" target="_blank" rel="noopener" aria-label="Source code: Medi-App">Source code</a></li>
+    </ol>
+  </div>
+</section>
 
-        <div class="hero-center">
-            <div class="profile-hud">
-                <div class="hud-corner tl"></div>
-                <div class="hud-corner tr"></div>
-                <div class="hud-corner bl"></div>
-                <div class="hud-corner br"></div>
-                <img src="assets/profile.png" alt="Manojith Thiyageswarakumar" class="profile-img">
-                <img src="assets/ai_engineer.png" alt="AI Core" class="ai-core-img">
-            </div>
-        </div>
+<section class="wrap" id="skills">
+  <h2>Skills</h2>
+  <div class="anatomy">
+    <dl>
+      <div data-skill="brain"><dt><span>Brain</span>Models and machine learning</dt><dd>GPT-4 and 5, Llama 3, Qwen 7B, deep learning, PyTorch, TensorFlow, Keras, scikit-learn</dd></div>
+      <div data-skill="memory"><dt><span>Memory</span>Data</dt><dd>PostgreSQL, MongoDB, MySQL, Redis, Firebase</dd></div>
+      <div data-skill="hands"><dt><span>Hands</span>Agents and retrieval</dt><dd>LangChain, LangGraph, CrewAI, Pinecone, PGVector, Chroma</dd></div>
+    </dl>
+    <svg class="cyborg" viewBox="0 0 520 760" role="img" aria-label="Blueprint of a cyborg. Each part stands for a group of skills.">
+      <g class="frame"><path d="M236 226H284V260H236ZM236 237H284M236 248H284"/><path d="M260 256L344 262L392 286L380 380L330 440H190L140 380L128 286L176 262Z"/><path d="M150 296L176 372L204 424M370 296L344 372L316 424M200 276L186 300M320 276L334 300"/><circle cx="112" cy="306" r="34"/><circle cx="112" cy="306" r="20"/><circle cx="112" cy="306" r="5"/><g transform="matrix(-1 0 0 1 520 0)"><circle cx="112" cy="306" r="34"/><circle cx="112" cy="306" r="20"/><circle cx="112" cy="306" r="5"/></g><path d="M186 140L192 180L214 212L240 226H280L306 212L328 180L334 140Z"/><path d="M232 200H288M236 208H284M242 216H278M260 168V188M200 184L216 204M320 184L304 204"/><circle cx="174" cy="146" r="14"/><circle cx="174" cy="146" r="5"/><g transform="matrix(-1 0 0 1 520 0)"><circle cx="174" cy="146" r="14"/><circle cx="174" cy="146" r="5"/></g><path d="M190 520H330L346 566L300 592H220L174 566Z"/><path d="M260 592V560M214 536H306"/></g>
+      <g data-part="brain"><path d="M260 28C204 28 177 68 180 112L186 140H334L340 112C343 68 316 28 260 28Z"/><path d="M260 44V126M260 60C240 50 224 60 226 74C208 72 200 90 210 100C202 112 214 126 230 120C240 130 254 126 260 118M260 60C280 50 296 60 294 74C312 72 320 90 310 100C318 112 306 126 290 120C280 130 266 126 260 118M226 74C234 74 240 80 240 88M294 74C286 74 280 80 280 88M210 100C222 96 230 102 230 110M310 100C298 96 290 102 290 110"/></g>
+      <g data-part="eyes"><circle cx="226" cy="158" r="17"/><circle class="hot" cx="226" cy="158" r="7"/><g transform="matrix(-1 0 0 1 520 0)"><circle cx="226" cy="158" r="17"/><circle class="hot" cx="226" cy="158" r="7"/></g></g>
+      <g data-part="memory"><circle cx="260" cy="340" r="46"/><path d="M236 322C236 312 284 312 284 322V358C284 368 236 368 236 358ZM236 322C236 332 284 332 284 322M236 334C236 344 284 344 284 334M236 346C236 356 284 356 284 346"/></g>
+      <g data-part="spine"><path d="M238 446H282L276 457H244Z"/><path d="M238 461H282L276 472H244Z"/><path d="M238 476H282L276 487H244Z"/><path d="M238 491H282L276 502H244Z"/><path d="M238 506H282L276 517H244Z"/><path d="M260 440V520"/></g>
+      <g data-part="hands"><path d="M92 338L84 430H122L130 338ZM100 350L96 420M116 350L112 420"/><circle cx="102" cy="446" r="16"/><circle cx="102" cy="446" r="6"/><path d="M84 460L76 548H116L121 460ZM98 466L94 542"/><path d="M74 556H118V586L110 598H82L74 586Z"/><path d="M80 598V628M91 600V636M102 600V634M112 596V624M118 566L130 584V604"/><path d="M80 612h.1M91 616h.1M102 615h.1" stroke-width="6"/><g transform="matrix(-1 0 0 1 520 0)"><path d="M92 338L84 430H122L130 338ZM100 350L96 420M116 350L112 420"/><circle cx="102" cy="446" r="16"/><circle cx="102" cy="446" r="6"/><path d="M84 460L76 548H116L121 460ZM98 466L94 542"/><path d="M74 556H118V586L110 598H82L74 586Z"/><path d="M80 598V628M91 600V636M102 600V634M112 596V624M118 566L130 584V604"/><path d="M80 612h.1M91 616h.1M102 615h.1" stroke-width="6"/></g></g>
+      <g data-part="legs"><path d="M190 586L182 690H232L244 598ZM200 602L196 680M224 604L220 680"/><circle cx="207" cy="706" r="17"/><circle cx="207" cy="706" r="6"/><path d="M188 722L182 790H230L226 722Z"/><g transform="matrix(-1 0 0 1 520 0)"><path d="M190 586L182 690H232L244 598ZM200 602L196 680M224 604L220 680"/><circle cx="207" cy="706" r="17"/><circle cx="207" cy="706" r="6"/><path d="M188 722L182 790H230L226 722Z"/></g></g>
+      <g class="lead"><path d="M0 127H96L212 84"/><circle cx="212" cy="84" r="4"/><path d="M0 380H52L236 340"/><circle cx="236" cy="340" r="4"/><path d="M0 633H40L82 580"/><circle cx="82" cy="580" r="4"/><path d="M520 127H424L300 156"/><circle cx="300" cy="156" r="4"/><path d="M520 380H440L282 476"/><circle cx="282" cy="476" r="4"/><path d="M520 633H410L322 648"/><circle cx="322" cy="648" r="4"/></g>
+    </svg>
+    <dl>
+      <div data-skill="eyes"><dt><span>Eyes</span>Interfaces</dt><dd>React, Streamlit, JavaScript, HTML, CSS, Android</dd></div>
+      <div data-skill="spine"><dt><span>Spine</span>Backend</dt><dd>Python, FastAPI, Flask, Django, Java, Laravel, REST, WebSockets</dd></div>
+      <div data-skill="legs"><dt><span>Legs</span>Cloud and delivery</dt><dd>AWS (Bedrock, SageMaker, EC2, ECR, EKS, Amplify, CodePipeline, Elastic Beanstalk), Google Cloud, Docker, Kubernetes, GitHub Actions, GitLab, Airflow, Datadog, SonarQube</dd></div>
+    </dl>
+  </div>
+</section>
 
-    </header>
-
-    <!-- STATS STRIP -->
-    <div class="stats-strip" id="statsStrip"></div>
-
-    <!-- SKILLS -->
-    <section id="skills" class="section section-alt">
-        <span class="issue-tag">Issue #01</span>
-        <h2 class="section-title">Skills</h2>
-        <div class="skills-grid">
-
-            <div class="skill-cluster" style="--cc: var(--cyan)">
-                <div class="skill-cluster-header">
-                    <i class="fas fa-brain"></i>
-                    <span class="skill-cluster-name">AI &amp; ML Engineering</span>
-                </div>
-                <div class="skill-tags">
-                    <span class="skill-tag tag-c">OpenAI GPT-4/5</span>
-                    <span class="skill-tag tag-c">Llama 3</span>
-                    <span class="skill-tag tag-c">Qwen 7B</span>
-                    <span class="skill-tag tag-c">LangChain</span>
-                    <span class="skill-tag tag-c">LangGraph</span>
-                    <span class="skill-tag tag-c">CrewAI</span>
-                    <span class="skill-tag tag-c">TensorFlow</span>
-                    <span class="skill-tag tag-c">Scikit-learn</span>
-                    <span class="skill-tag tag-c">Keras</span>
-                </div>
-            </div>
-
-            <div class="skill-cluster" style="--cc: var(--purple)">
-                <div class="skill-cluster-header">
-                    <i class="fas fa-server"></i>
-                    <span class="skill-cluster-name">Backend Engineering</span>
-                </div>
-                <div class="skill-tags">
-                    <span class="skill-tag tag-p">Python</span>
-                    <span class="skill-tag tag-p">FastAPI</span>
-                    <span class="skill-tag tag-p">Django</span>
-                    <span class="skill-tag tag-p">Java</span>
-                    <span class="skill-tag tag-p">Laravel</span>
-                    <span class="skill-tag tag-p">REST APIs</span>
-                    <span class="skill-tag tag-p">WebSockets</span>
-                </div>
-            </div>
-
-            <div class="skill-cluster" style="--cc: var(--neon-green)">
-                <div class="skill-cluster-header">
-                    <i class="fas fa-cloud"></i>
-                    <span class="skill-cluster-name">Cloud &amp; DevOps</span>
-                </div>
-                <div class="skill-tags">
-                    <span class="skill-tag tag-g">AWS Bedrock</span>
-                    <span class="skill-tag tag-g">AWS SageMaker</span>
-                    <span class="skill-tag tag-g">EC2</span>
-                    <span class="skill-tag tag-g">Docker</span>
-                    <span class="skill-tag tag-g">Kubernetes</span>
-                    <span class="skill-tag tag-g">GitHub Actions</span>
-                    <span class="skill-tag tag-g">SonarQube</span>
-                </div>
-            </div>
-
-            <div class="skill-cluster" style="--cc: var(--magenta)">
-                <div class="skill-cluster-header">
-                    <i class="fas fa-database"></i>
-                    <span class="skill-cluster-name">Database Systems</span>
-                </div>
-                <div class="skill-tags">
-                    <span class="skill-tag tag-m">PostgreSQL</span>
-                    <span class="skill-tag tag-m">PG Vector</span>
-                    <span class="skill-tag tag-m">MongoDB</span>
-                    <span class="skill-tag tag-m">MySQL</span>
-                    <span class="skill-tag tag-m">Redis</span>
-                    <span class="skill-tag tag-m">Pinecone</span>
-                    <span class="skill-tag tag-m">Chroma DB</span>
-                    <span class="skill-tag tag-m">Firebase</span>
-                </div>
-            </div>
-
-            <div class="skill-cluster" style="--cc: var(--yellow)">
-                <div class="skill-cluster-header">
-                    <i class="fas fa-laptop-code"></i>
-                    <span class="skill-cluster-name">Frontend &amp; Interface</span>
-                </div>
-                <div class="skill-tags">
-                    <span class="skill-tag tag-y">React.js</span>
-                    <span class="skill-tag tag-y">Streamlit</span>
-                    <span class="skill-tag tag-y">HTML5</span>
-                    <span class="skill-tag tag-y">CSS3</span>
-                    <span class="skill-tag tag-y">JavaScript ES6+</span>
-                </div>
-            </div>
-
-        </div>
-    </section>
-
-    <!-- EXPERIENCE -->
-    <section id="experience" class="section">
-        <span class="issue-tag">Issue #02</span>
-        <h2 class="section-title">Experience</h2>
-        <div class="timeline">
-
-            <!-- EFutures -->
-            <div class="timeline-item" data-tl="0">
-                <div class="tl-node"></div>
-                <div class="tl-card">
-                    <div class="tl-header">
-                        <div class="tl-meta">
-                            <span class="tl-date">NOV 2024 — MAR 2026</span>
-                            <h3 class="tl-role">Sr. Software Engineer</h3>
-                            <span class="tl-company">EFutures &nbsp;<span class="tl-badge current">Current</span></span>
-                        </div>
-                        <i class="fas fa-chevron-down tl-chevron"></i>
-                    </div>
-                    <div class="tl-body">
-                        <div class="tl-body-inner">
-                            <div class="job-project">
-                                <h5 class="project-name">Resume Screening &amp; Shortlisting (In-House)</h5>
-                                <ul>
-                                    <li><span class="bullet">·</span> Implemented Parallelization design pattern for LLM model to rank candidates by job relevance.</li>
-                                    <li><span class="bullet">·</span> Built RAG-based workflow storing unstructured PDF/DOCX resume data in vector store for similarity search.</li>
-                                    <li><span class="bullet">·</span> Integrated OCR fallback layers with Tesseract and optimized tasks with Python asyncio.</li>
-                                    <li><span class="bullet">·</span> Built secure Google OAuth2 auth with G-Drive upload and organization domain-restricted access.</li>
-                                    <li><span class="bullet">·</span> Implemented a salary estimator by analysing candidate skills relative to JD.</li>
-                                    <li><span class="bullet">·</span> <span class="tech-inline">Python · FastAPI · PostgreSQL · PG Vector · Qwen 7B · LangChain · Google OAuth2 · AWS Bedrock · EC2</span></li>
-                                </ul>
-                            </div>
-                            <div class="job-project">
-                                <h5 class="project-name">USA-Based Logistics Client</h5>
-                                <ul>
-                                    <li><span class="bullet">·</span> Designed container space optimization algorithm using Bin Packing / Knapsack approach.</li>
-                                    <li><span class="bullet">·</span> Integrated 3D visualization module for optimized layouts, improving load efficiency.</li>
-                                    <li><span class="bullet">·</span> <span class="tech-inline">Python · FastAPI · Matplotlib · React.js · Docker · AWS EC2</span></li>
-                                </ul>
-                            </div>
-                            <div class="job-project">
-                                <h5 class="project-name">UK-Based Parcel Delivery Client</h5>
-                                <ul>
-                                    <li><span class="bullet">·</span> Built conversational AI Agent with MongoDB integration, reducing LLM API costs by 40%.</li>
-                                    <li><span class="bullet">·</span> Enhanced performance through RAG and semantic caching, reducing query latency.</li>
-                                    <li><span class="bullet">·</span> <span class="tech-inline">Python · FastAPI · MongoDB · Pinecone · Sonnet 3.7 · Llama 3.2B · LangChain · React.js · AWS Bedrock</span></li>
-                                </ul>
-                            </div>
-                            <div class="job-project">
-                                <h5 class="project-name">Sweden-Based Therapist Client (Prototype)</h5>
-                                <ul>
-                                    <li><span class="bullet">·</span> Developed real-time group chat therapy prototype with LLM integration for couples.</li>
-                                    <li><span class="bullet">·</span> Implemented customizable session prompt feature for therapist control.</li>
-                                    <li><span class="bullet">·</span> <span class="tech-inline">Python · FastAPI · MongoDB · GPT-4 · LangChain · Streamlit · Docker · AWS EC2</span></li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Innodata -->
-            <div class="timeline-item" data-tl="1">
-                <div class="tl-node"></div>
-                <div class="tl-card">
-                    <div class="tl-header">
-                        <div class="tl-meta">
-                            <span class="tl-date">SEP 2023 — SEP 2024</span>
-                            <h3 class="tl-role">Software Engineer</h3>
-                            <span class="tl-company">Innodata &nbsp;<span class="tl-badge past">Completed</span></span>
-                        </div>
-                        <i class="fas fa-chevron-down tl-chevron"></i>
-                    </div>
-                    <div class="tl-body">
-                        <div class="tl-body-inner">
-                            <div class="job-project">
-                                <h5 class="project-name">Intelligent Automated Publishing Platform (Product)</h5>
-                                <ul>
-                                    <li><span class="bullet">·</span> Built NLP text summarization for German XML datasets (10K–30K words).</li>
-                                    <li><span class="bullet">·</span> Reduced frontend bug density by 32%.</li>
-                                    <li><span class="bullet">·</span> Optimized the Intelligent Automated Publishing Platform performance end-to-end.</li>
-                                    <li><span class="bullet">·</span> <span class="tech-inline">Python · FastAPI · PHP · Laravel · JavaScript · React.js · MySQL · GPT-3 · SonarQube</span></li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Virtusa -->
-            <div class="timeline-item" data-tl="2">
-                <div class="tl-node"></div>
-                <div class="tl-card">
-                    <div class="tl-header">
-                        <div class="tl-meta">
-                            <span class="tl-date">JUN 2022 — SEP 2023</span>
-                            <h3 class="tl-role">Associate Software Engineer</h3>
-                            <span class="tl-company">Virtusa &nbsp;<span class="tl-badge past">Completed</span></span>
-                        </div>
-                        <i class="fas fa-chevron-down tl-chevron"></i>
-                    </div>
-                    <div class="tl-body">
-                        <div class="tl-body-inner">
-                            <div class="job-project">
-                                <h5 class="project-name">USA-Based Warehouse Client</h5>
-                                <ul>
-                                    <li><span class="bullet">·</span> Implemented automated email flagging system for warehouse logistics.</li>
-                                    <li><span class="bullet">·</span> Optimized case management workflows for the client.</li>
-                                    <li><span class="bullet">·</span> <span class="tech-inline">SalesForce · Apex · Sales Cloud · CPQ · Python · JavaScript · SOQL · Lightning Web Component</span></li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-        </div>
-    </section>
-
-    <!-- PROJECTS -->
-    <section id="projects" class="section section-alt">
-        <span class="issue-tag">Issue #03</span>
-        <h2 class="section-title">Projects</h2>
-        <div class="project-grid">
-
-            <div class="dossier-card">
-                <h3 class="dossier-title"><i class="fas fa-user"></i> Arivom</h3>
-                <p class="dossier-brief">A Multi-tenant office resource & IT ticket management platform with a complete workflow, managing requests from creation to completion.</p>
-                <div class="tags">
-                    <span>Python</span><span>Django</span><span>PostgreSQL</span><span>JavaScript</span>
-                    <span>AWS ElasticBeanstalk</span><span>AWS CodePipeline</span><span>HTML</span><span>CSS</span><span>JQuery</span>
-                </div>
-                <div class="card-links">
-                    <a href="https://github.com/manojitht/arivom" target="_blank"><i class="fab fa-github"></i> Source Code</a>
-                </div>
-            </div>
-
-            <div class="dossier-card">
-                <h3 class="dossier-title"><i class="fas fa-gas-pump"></i> Power Fuel System</h3>
-                <p class="dossier-brief">Multi-platform fuel management system (Web &amp; Mobile) with QR verification and real-time quota synchronization.</p>
-                <div class="tags">
-                    <span>Python</span><span>Django</span><span>HTML</span><span>CSS</span><span>Bootstrap</span>
-                    <span>Dart</span><span>Flutter</span><span>MongoDB</span><span>Firebase</span><span>AWS ElasticBeanstalk</span>
-                </div>
-                <div class="card-links">
-                    <a href="https://github.com/manojitht/power-fuel" target="_blank"><i class="fab fa-github"></i> Source Code</a>
-                </div>
-            </div>
-
-            <div class="dossier-card">
-                <h3 class="dossier-title"><i class="fas fa-heartbeat"></i> Medi-App</h3>
-                <p class="dossier-brief">Android mobile-based medical e-commerce management system with admin panel, real-time data sync and analytics.</p>
-                <div class="tags">
-                    <span>Java</span><span>Android Studio</span><span>Firebase</span><span>Firestore</span>
-                    <span>XML</span><span>React.js</span><span>AWS Amplify</span><span>Firebase Analytics</span>
-                </div>
-                <div class="card-links">
-                    <a href="https://github.com/manojitht/MediApp--EFOSEYOUYES" target="_blank"><i class="fab fa-github"></i> Source Code</a>
-                </div>
-            </div>
-
-        </div>
-    </section>
-
-    <!-- ACHIEVEMENTS (certifications + awards, merged) -->
-    <section id="achievements" class="section section-alt">
-        <span class="issue-tag">Issue #04</span>
-        <h2 class="section-title">Trophy Case</h2>
-        <div class="achievements-grid">
-
-            <div class="achievement-card" onclick="openModal('assets/certs/oci_generative_ai_professional_2025.png')">
-                <div class="achievement-icon cyan-cert"><i class="fas fa-certificate"></i></div>
-                <span class="achievement-year">2025</span>
-                <span class="achievement-org">Oracle Cloud Infrastructure</span>
-                <h3 class="achievement-name">OCI Gen AI Professional</h3>
-                <span class="achievement-action">Tap to view →</span>
-            </div>
-
-            <div class="achievement-card" onclick="openModal('assets/certs/oci_ai_foundations_associate_2025.png')">
-                <div class="achievement-icon magenta-cert"><i class="fas fa-certificate"></i></div>
-                <span class="achievement-year">2025</span>
-                <span class="achievement-org">Oracle Cloud Infrastructure</span>
-                <h3 class="achievement-name">OCI AI Foundations Associate</h3>
-                <span class="achievement-action">Tap to view →</span>
-            </div>
-
-            <div class="achievement-card" onclick="openModal('assets/certs/advanced_python.png')">
-                <div class="achievement-icon purple-cert"><i class="fas fa-code"></i></div>
-                <span class="achievement-year">2022</span>
-                <span class="achievement-org">Programming Certification</span>
-                <h3 class="achievement-name">Advanced Python</h3>
-                <span class="achievement-action">Tap to view →</span>
-            </div>
-
-            <div class="achievement-card" onclick="openModal('assets/certs/software_architecture_from_developer_to_architect.png')">
-                <div class="achievement-icon green-cert"><i class="fas fa-layer-group"></i></div>
-                <span class="achievement-year">2022</span>
-                <span class="achievement-org">Architecture Certification</span>
-                <h3 class="achievement-name">Software Architecture</h3>
-                <span class="achievement-action">Tap to view →</span>
-            </div>
-
-            <div class="achievement-card">
-                <div class="achievement-icon silver-award"><i class="fas fa-medal"></i></div>
-                <span class="achievement-year">2025</span>
-                <span class="achievement-org">National ICT Awards (NBQSA)</span>
-                <h3 class="achievement-name">Silver Winner</h3>
-                <p class="achievement-desc">Recognized for excellence in Industrial Transport solutions. Competed against top national engineering teams.</p>
-                <div class="tags"><span>National Level</span><span>Innovation</span></div>
-            </div>
-
-            <div class="achievement-card" onclick="openModal('assets/certs/adaptiq_judge.jpeg')">
-                <div class="achievement-icon cyan-award"><i class="fas fa-gavel"></i></div>
-                <span class="achievement-year">2025</span>
-                <span class="achievement-org">ADAPTIQ Hackathon — IEEE IIT</span>
-                <h3 class="achievement-name">Technical Judge</h3>
-                <p class="achievement-desc">Invited as technical evaluator for the ADAPTIQ Innovation Competition (IEEE Student Branch at IIT). Assessed algorithmic efficiency, creative problem solving, and system adaptability.</p>
-                <div class="tags"><span>IEEE</span><span>System Evaluator</span></div>
-                <span class="achievement-action">Tap to view appreciation →</span>
-            </div>
-
-        </div>
-    </section>
-
-    <!-- EDUCATION -->
-    <section id="education" class="section">
-        <span class="issue-tag">Issue #05</span>
-        <h2 class="section-title">Education</h2>
-        <div class="education-grid">
-            <div class="edu-card">
-                <span class="edu-status-badge in-progress">In Progress</span>
-                <div class="edu-icon"><i class="fas fa-graduation-cap"></i></div>
-                <h3>MSc in Artificial Intelligence</h3>
-                <span class="edu-place">SriLanka Institute of Information Technology</span>
-                <p>2025 → 2027</p>
-            </div>
-            <div class="edu-card">
-                <span class="edu-status-badge completed">Completed</span>
-                <div class="edu-icon"><i class="fas fa-university"></i></div>
-                <h3>BSc (Hons) Computer Science &amp; Software Engineering</h3>
-                <span class="edu-place">Kingston University London &nbsp;·&nbsp; GPA: 3.5 / 4.0</span>
-                <p>Completed: 2023</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- TESTIMONIALS -->
-    <section id="testimonials" class="section">
-        <span class="issue-tag">Issue #06</span>
-        <h2 class="section-title">What People Say</h2>
-        <div class="comms-carousel">
-            <div class="comms-track" id="commsTrack">
-
-                <div class="comms-card">
-                    <div class="comms-header">
-                        <div class="comms-meta-left">
-                            <div class="comms-meta-row"><span class="comms-key">Name:</span> <span class="comms-val">Chinthaka Fernando</span></div>
-                            <div class="comms-meta-row"><span class="comms-key">Role:</span> <span class="comms-val">Senior Manager - Process Improvement @ EFutures</span></div>
-                        </div>
-                    </div>
-                    <p class="comms-message">
-                        "I had the pleasure of directly managing Manojith during our OMS project, and he was one of those team members who consistently exceeded expectations.
-                        Manojith played a key role in driving the AI/ML development on the project, bringing both technical depth and a genuine passion for the work.
-                        What stood out to me most was his enthusiasm for learning — he never shied away from stepping into unfamiliar domains or picking up new technologies,
-                        and he did so with a speed and confidence that made a real impact on the team.
-                        He's the kind of engineer who makes every project better, not just through his technical contributions, but through the energy and curiosity he brings.
-                        I'd highly recommend Manojith to any team looking for a driven, adaptable AI/ML engineer."
-                    </p>
-                </div>
-
-                <div class="comms-card">
-                    <div class="comms-header">
-                        <div class="comms-meta-left">
-                            <div class="comms-meta-row"><span class="comms-key">Name:</span> <span class="comms-val">Ganesh Nayanajith Lokugamage</span></div>
-                            <div class="comms-meta-row"><span class="comms-key">Role:</span> <span class="comms-val">Senior Software Engineer @ Amused Group</span></div>
-                        </div>
-                    </div>
-                    <p class="comms-message">
-                        "I've had the pleasure of working with Manojith on multiple projects involving LLMs, Generative AI, Machine Learning, and Deep Learning.
-                        Manojith brings a rare combination of curiosity, dedication, and technical skill that makes him stand out, even early in his career.
-                        He's a fast learner with a genuine passion for AI and emerging technologies. I've seen him dive into complex topics, ask insightful questions,
-                        and apply new knowledge quickly and effectively. Beyond his technical abilities, Manojith is a trustworthy teammate, a strong collaborator, and a great friend.
-                        I'm excited to see how far he'll go, because he's already moving fast and in the right direction. Any team would be lucky to have him."
-                    </p>
-                </div>
-
-                <div class="comms-card">
-                    <div class="comms-header">
-                        <div class="comms-meta-left">
-                            <div class="comms-meta-row"><span class="comms-key">Name:</span> <span class="comms-val">Sanali Kaushalya</span></div>
-                            <div class="comms-meta-row"><span class="comms-key">Role:</span> <span class="comms-val">Country Director - Women in Tech Global (Sri Lanka)</span></div>
-                        </div>
-                    </div>
-                    <p class="comms-message">
-                        "I had the pleasure of working with Manojith, and I can confidently say he is a highly disciplined and ethical professional who consistently brings a strong sense of responsibility to his work. 
-                        He approaches every task with focus and integrity, ensuring high standards are maintained at all times. What truly sets Manojith apart is his eagerness to learn and his willingness to experiment 
-                        with new ideas. He is not someone who settles for the usual approach - instead, he actively looks for better, more efficient ways to get things done, which adds real value to the team.
-                        He also has a great attitude and is a supportive team player. During the time we worked together, he was always open to sharing his knowledge and insights, which made collaboration both productive 
-                        and enjoyable. Manojith would be a valuable asset to any team, and I highly recommend him to anyone looking for a dedicated, curious, and dependable professional."
-                    </p>
-                </div>
-
-                <div class="comms-card">
-                    <div class="comms-header">
-                        <div class="comms-meta-left">
-                            <div class="comms-meta-row"><span class="comms-key">Name:</span> <span class="comms-val">Adeesha Anjana</span></div>
-                            <div class="comms-meta-row"><span class="comms-key">Role:</span> <span class="comms-val">Senior R&D Engineer @ Frontwalker Sri Lanka</span></div>
-                        </div>
-                    </div>
-                    <p class="comms-message">
-                        "I had the pleasure of working closely with Manojith on the same team at EFUTURES, and he is an exceptional engineer. What immediately stands out about Manojith is his deep curiosity and technical 
-                        capability, particularly when it comes to cutting-edge technologies like Generative AI and Machine Learning. He is a remarkably fast learner who doesn't just adapt to new concepts he masters them 
-                        quickly and looks for ways to apply them practically to add real value to the project. He is always willing to experiment and push the boundaries to find the most efficient solution.
-                        Beyond his sharp technical skills, Manojith is a reliable, supportive, and highly collaborative teammate with a fantastic attitude. He brings great energy to the team and is always ready to share 
-                        knowledge or jump in to solve complex challenges. He would be a massive asset to any forward-thinking engineering team, and I highly recommend him."
-                    </p>
-                </div>
-
-            </div>
-            <div class="comms-controls">
-                <button class="comms-btn" id="commsPrev" aria-label="Previous"><i class="fas fa-chevron-left"></i></button>
-                <div class="comms-dots" id="commsDots"></div>
-                <button class="comms-btn" id="commsNext" aria-label="Next"><i class="fas fa-chevron-right"></i></button>
-            </div>
-        </div>
-    </section>
-
-    <!-- REACH OUT -->
-    <section class="reach-out-section">
-        <div class="reach-out-inner">
-            <h2 class="reach-out-title">Let's Team Up!</h2>
-            <p class="reach-out-sub">Available 6AM – 11PM IST &nbsp;·&nbsp; Colombo, Sri Lanka</p>
-            <div class="contact-cards">
-                <a href="tel:+94777210098" class="contact-card">
-                    <div class="contact-card-icon"><i class="fas fa-phone-alt"></i></div>
-                    <div class="contact-card-body">
-                        <span class="contact-card-label">Phone</span>
-                        <span class="contact-card-value">+94 777 210 098</span>
-                    </div>
-                </a>
-                <a href="mailto:manojithtjmkm@gmail.com" class="contact-card">
-                    <div class="contact-card-icon"><i class="fas fa-envelope"></i></div>
-                    <div class="contact-card-body">
-                        <span class="contact-card-label">Email</span>
-                        <span class="contact-card-value">manojithtjmkm@gmail.com</span>
-                    </div>
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <!-- MODALS -->
-    <div id="classified-modal" class="modal">
-        <div class="modal-content dossier-box">
-            <span class="close-modal" onclick="closeClassifiedModal()">&times;</span>
-            <div id="dossier-content">
-                <h2 class="dossier-title">A Few Fun Facts</h2>
-                <div class="dossier-grid">
-                    <div class="fact-card"><i class="fas fa-coffee"></i><h3>Daily Fuel</h3><p>1–2 Cups of Coffee</p></div>
-                    <div class="fact-card"><i class="fas fa-gamepad"></i><h3>Downtime</h3><p>Day Dreaming</p></div>
-                    <div class="fact-card"><i class="fas fa-user"></i><h3>Age</h3><p id="humanoid-age">-- YRS</p></div>
-                    <div class="fact-card"><i class="fas fa-globe-asia"></i><h3>Based In</h3><p>Colombo, Sri Lanka</p></div>
-                </div>
-            </div>
-        </div>
+<section class="wrap" id="awards">
+  <h2>Awards and education</h2>
+  <div class="medals">
+    <div><p>Gold</p><h3>SLASSCOM National Ingenuity Awards 2025</h3><p>Best project in transportation and logistics, won as a team with the parcel agent.</p></div>
+    <div><p>Silver</p><h3>National ICT Awards (NBQSA) 2025</h3><p>Industrial transport category, won as a team with the container project.</p></div>
+  </div>
+  <div class="split">
+    <div>
+      <h3>Certificates and judging</h3>
+      <ul class="certs">
+        <li><button type="button" data-cert="adaptiq_judge">Technical judge, ADAPTIQ Hackathon <span>IEEE Student Branch at IIT, 2025</span></button></li>
+        <li><button type="button" data-cert="oci_generative_ai_professional_2025">OCI Generative AI Professional <span>Oracle, 2025</span></button></li>
+        <li><button type="button" data-cert="oci_ai_foundations_associate_2025">OCI AI Foundations Associate <span>Oracle, 2025</span></button></li>
+        <li><button type="button" data-cert="advanced_python">Advanced Python <span>2022</span></button></li>
+        <li><button type="button" data-cert="software_architecture_from_developer_to_architect">Software Architecture: From Developer to Architect <span>LinkedIn Learning, 2022</span></button></li>
+      </ul>
     </div>
-
-    <div id="cert-modal" class="modal">
-        <span class="close-modal" onclick="closeModal()">&times;</span>
-        <img class="modal-content" id="modal-img">
+    <div>
+      <h3>Education</h3>
+      <ul class="edu">
+        <li><b>MSc in Artificial Intelligence</b><span>Sri Lanka Institute of Information Technology, 2025 to 2027, in progress</span></li>
+        <li><b>BSc (Hons) Computer Science and Software Engineering</b><span>Kingston University London, 2018 to 2023, GPA 3.5 out of 4.0</span></li>
+      </ul>
     </div>
+  </div>
+</section>
 
-    <div id="contact-modal" class="modal">
-        <div class="modal-content contact-box">
-            <span class="close-modal" onclick="closeContactModal()">&times;</span>
-            <h2 class="comms-title">Get In Touch</h2>
-            <div class="contact-grid">
-                <a href="tel:+94777210098" class="contact-option">
-                    <i class="fas fa-phone-alt"></i><span>+94 777210098</span>
-                </a>
-                <a href="mailto:manojithtjmkm@gmail.com" class="contact-option">
-                    <i class="fas fa-envelope"></i><span>manojithtjmkm@gmail.com</span>
-                </a>
-            </div>
-            <p class="comms-status">Available 6:00 AM – 11:00 PM IST</p>
+<section class="wrap" id="words">
+  <h2>What humans say</h2>
+  <div class="quotes">
+    <figure class="lead">
+      <blockquote>He’s the kind of engineer who makes every project better, not just through his technical contributions, but through the energy and curiosity he brings.</blockquote>
+      <figcaption><b>Chinthaka Fernando</b><span>Senior Manager, Process Improvement at EFutures</span></figcaption>
+      <details><summary>Read the full recommendation</summary><p>I had the pleasure of directly managing Manojith during our OMS project, and he was one of those team members who consistently exceeded expectations. Manojith played a key role in driving the AI/ML development on the project, bringing both technical depth and a genuine passion for the work. What stood out to me most was his enthusiasm for learning — he never shied away from stepping into unfamiliar domains or picking up new technologies, and he did so with a speed and confidence that made a real impact on the team. He's the kind of engineer who makes every project better, not just through his technical contributions, but through the energy and curiosity he brings. I'd highly recommend Manojith to any team looking for a driven, adaptable AI/ML engineer.</p></details>
+    </figure>
+    <figure>
+      <blockquote>His knowledge of AI engineering, generative AI, and backend architecture, combined with his ability to turn complex ideas into practical solutions, is impressive.</blockquote>
+      <figcaption><b>Niwantha Gamage</b><span>Software Architect and Digital Transformation Consultant, EFutures</span></figcaption>
+      <details><summary>Read the full recommendation</summary><p>I recommend Manojith for his strong technical expertise, problem-solving mindset, and passion for building innovative technology solutions. His knowledge of AI engineering, generative AI, and backend architecture, combined with his ability to turn complex ideas into practical solutions, is impressive. He has a strong foundation in modern technologies and the potential to make a significant impact on any team or organization. I wish him continued success in his professional journey.</p></details>
+    </figure>
+    <figure>
+      <blockquote>I’ve seen him dive into complex topics, ask insightful questions, and apply new knowledge quickly and effectively.</blockquote>
+      <figcaption><b>Ganesh Nayanajith Lokugamage</b><span>Senior Software Engineer at Amused Group</span></figcaption>
+      <details><summary>Read the full recommendation</summary><p>I've had the pleasure of working with Manojith on multiple projects involving LLMs, Generative AI, Machine Learning, and Deep Learning. Manojith brings a rare combination of curiosity, dedication, and technical skill that makes him stand out, even early in his career. He's a fast learner with a genuine passion for AI and emerging technologies. I've seen him dive into complex topics, ask insightful questions, and apply new knowledge quickly and effectively. Beyond his technical abilities, Manojith is a trustworthy teammate, a strong collaborator, and a great friend. I'm excited to see how far he'll go, because he's already moving fast and in the right direction. Any team would be lucky to have him.</p></details>
+    </figure>
+    <figure>
+      <blockquote>He approaches every task with focus and integrity, ensuring high standards are maintained at all times.</blockquote>
+      <figcaption><b>Sanali Kaushalya</b><span>Country Director, Women in Tech Global (Sri Lanka)</span></figcaption>
+      <details><summary>Read the full recommendation</summary><p>I had the pleasure of working with Manojith, and I can confidently say he is a highly disciplined and ethical professional who consistently brings a strong sense of responsibility to his work. He approaches every task with focus and integrity, ensuring high standards are maintained at all times. What truly sets Manojith apart is his eagerness to learn and his willingness to experiment with new ideas. He is not someone who settles for the usual approach - instead, he actively looks for better, more efficient ways to get things done, which adds real value to the team. He also has a great attitude and is a supportive team player. During the time we worked together, he was always open to sharing his knowledge and insights, which made collaboration both productive and enjoyable. Manojith would be a valuable asset to any team, and I highly recommend him to anyone looking for a dedicated, curious, and dependable professional.</p></details>
+    </figure>
+    <figure>
+      <blockquote>He is always willing to experiment and push the boundaries to find the most efficient solution.</blockquote>
+      <figcaption><b>Adeesha Anjana</b><span>Senior R&amp;D Engineer at Frontwalker Sri Lanka</span></figcaption>
+      <details><summary>Read the full recommendation</summary><p>I had the pleasure of working closely with Manojith on the same team at EFUTURES, and he is an exceptional engineer. What immediately stands out about Manojith is his deep curiosity and technical capability, particularly when it comes to cutting-edge technologies like Generative AI and Machine Learning. He is a remarkably fast learner who doesn't just adapt to new concepts he masters them quickly and looks for ways to apply them practically to add real value to the project. He is always willing to experiment and push the boundaries to find the most efficient solution. Beyond his sharp technical skills, Manojith is a reliable, supportive, and highly collaborative teammate with a fantastic attitude. He brings great energy to the team and is always ready to share knowledge or jump in to solve complex challenges. He would be a massive asset to any forward-thinking engineering team, and I highly recommend him.</p></details>
+    </figure>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <svg class="eye" viewBox="0 0 600 600" aria-hidden="true"><defs><radialGradient id="glow"><stop offset="0" stop-color="#fff1e8"/><stop offset=".14" stop-color="#ff8a6a"/><stop offset=".42" stop-color="#ff2a1f"/><stop offset="1" stop-color="#5a0705" stop-opacity="0"/></radialGradient><radialGradient id="halo"><stop offset="0" stop-color="#ff2a1f" stop-opacity=".55"/><stop offset="1" stop-color="#ff2a1f" stop-opacity="0"/></radialGradient></defs>
+    <circle class="halo" cx="300" cy="300" r="300" fill="url(#halo)"/><g class="iris" fill="none" stroke="currentColor"><circle cx="300" cy="300" r="246" stroke-width="2"/><path d="M530.0 300.0L546.0 300.0M529.1 320.0L545.1 321.4M526.5 339.9L542.3 342.7M522.2 359.5L537.6 363.7M516.1 378.7L531.2 384.1M508.5 397.2L523.0 404.0M499.2 415.0L513.0 423.0M488.4 431.9L501.5 441.1M476.2 447.8L488.4 458.1M462.6 462.6L473.9 473.9M447.8 476.2L458.1 488.4M431.9 488.4L441.1 501.5M415.0 499.2L423.0 513.0M397.2 508.5L404.0 523.0M378.7 516.1L384.1 531.2M359.5 522.2L363.7 537.6M339.9 526.5L342.7 542.3M320.0 529.1L321.4 545.1M300.0 530.0L300.0 546.0M280.0 529.1L278.6 545.1M260.1 526.5L257.3 542.3M240.5 522.2L236.3 537.6M221.3 516.1L215.9 531.2M202.8 508.5L196.0 523.0M185.0 499.2L177.0 513.0M168.1 488.4L158.9 501.5M152.2 476.2L141.9 488.4M137.4 462.6L126.1 473.9M123.8 447.8L111.6 458.1M111.6 431.9L98.5 441.1M100.8 415.0L87.0 423.0M91.5 397.2L77.0 404.0M83.9 378.7L68.8 384.1M77.8 359.5L62.4 363.7M73.5 339.9L57.7 342.7M70.9 320.0L54.9 321.4M70.0 300.0L54.0 300.0M70.9 280.0L54.9 278.6M73.5 260.1L57.7 257.3M77.8 240.5L62.4 236.3M83.9 221.3L68.8 215.9M91.5 202.8L77.0 196.0M100.8 185.0L87.0 177.0M111.6 168.1L98.5 158.9M123.8 152.2L111.6 141.9M137.4 137.4L126.1 126.1M152.2 123.8L141.9 111.6M168.1 111.6L158.9 98.5M185.0 100.8L177.0 87.0M202.8 91.5L196.0 77.0M221.3 83.9L215.9 68.8M240.5 77.8L236.3 62.4M260.1 73.5L257.3 57.7M280.0 70.9L278.6 54.9M300.0 70.0L300.0 54.0M320.0 70.9L321.4 54.9M339.9 73.5L342.7 57.7M359.5 77.8L363.7 62.4M378.7 83.9L384.1 68.8M397.2 91.5L404.0 77.0M415.0 100.8L423.0 87.0M431.9 111.6L441.1 98.5M447.8 123.8L458.1 111.6M462.6 137.4L473.9 126.1M476.2 152.2L488.4 141.9M488.4 168.1L501.5 158.9M499.2 185.0L513.0 177.0M508.5 202.8L523.0 196.0M516.1 221.3L531.2 215.9M522.2 240.5L537.6 236.3M526.5 260.1L542.3 257.3M529.1 280.0L545.1 278.6" stroke-width="2"/><path d="M518.0 300.0L546.0 300.0M488.8 409.0L513.0 423.0M409.0 488.8L423.0 513.0M300.0 518.0L300.0 546.0M191.0 488.8L177.0 513.0M111.2 409.0L87.0 423.0M82.0 300.0L54.0 300.0M111.2 191.0L87.0 177.0M191.0 111.2L177.0 87.0M300.0 82.0L300.0 54.0M409.0 111.2L423.0 87.0M488.8 191.0L513.0 177.0" stroke-width="5"/><circle cx="300" cy="300" r="198" stroke-width="7"/><g stroke-width="2.500"><path d="M496.0 300.0Q435.1 365.2 351.2 371.6"/><path d="M450.1 426.0Q361.5 436.8 293.2 387.7"/><path d="M334.0 493.0Q259.2 444.3 238.4 362.8"/><path d="M202.0 469.7Q176.0 384.3 212.4 308.5"/><path d="M115.8 367.0Q150.8 284.9 227.4 250.2"/><path d="M115.8 233.0Q195.4 192.5 276.4 215.2"/><path d="M202.0 130.3Q289.0 150.4 336.4 219.9"/><path d="M334.0 107.0Q387.7 178.3 379.4 262.0"/><path d="M450.1 174.0Q445.4 263.2 385.2 321.9"/></g><circle cx="300" cy="300" r="86" stroke-width="3"/></g><circle class="pupil" cx="300" cy="300" r="104" fill="url(#glow)"/></svg>
+  <div class="contact-in">
+    <h2>Possible replies</h2>
+    <p class="intro">I live in imagination, and bring it to existence. If you have a question or something to build, write to me here.</p>
+    <!-- data-key: the Web3Forms access key. It is meant to be public. While it is empty, the form opens the visitor's email app instead. -->
+    <form id="query" data-key="4d577d87-2374-4043-a062-9de906fdf179">
+      <div class="pair">
+        <label>Your name<input name="name" type="text" autocomplete="name" maxlength="80" required></label>
+        <label>Your email<input name="email" type="email" autocomplete="email" maxlength="120" required></label>
+      </div>
+      <label>Your message<textarea name="message" rows="5" maxlength="3000" required></textarea></label>
+      <input class="trap" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <div class="send"><button class="btn">Send message</button><p id="query-note" role="status"></p></div>
+    </form>
+    <h3 class="or">My other social portfolio's</h3>
+    <ul id="replies">
+      <li><a href="https://linkedin.com/in/manojith-thiyageswarakumar-25125b170" target="_blank" rel="noopener">View my LinkedIn</a></li>
+      <li><a href="https://github.com/manojitht" target="_blank" rel="noopener">Open my GitHub</a></li>
+    </ul>
+    <div class="addr"><a href="mailto:manojithtjmkm@gmail.com">manojithtjmkm@gmail.com</a><button type="button" id="copy" data-copy="manojithtjmkm@gmail.com" aria-label="Copy my email address" title="Copy my email address"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="sheets" d="M9 9h11v11H9ZM15 9V4H4v11h5"/><path class="tick" d="M5 12.500l4.500 4.500L19 7.500"/></svg></button><span id="copied" role="status"></span></div>
+    <footer><span>© <span id="year">2026</span> Manojith Thiyageswarakumar</span><span>Colombo, Sri Lanka</span></footer>
+  </div>
+</section>
+</main>
+
+<dialog id="file">
+  <div class="file-bar"><p id="file-count" aria-live="polite"></p><button type="button" id="file-prev">Previous</button><button type="button" id="file-next">Next</button><button type="button" id="file-close">Close</button></div>
+  <div class="file-body" id="file-body" tabindex="-1">
+  <article class="case" id="container" aria-labelledby="t-container">
+    <header><p class="firm">EFutures</p><p class="year">Nov 2024 to Feb 2025</p><h3 id="t-container">Fitting more into every shipping container</h3></header>
+    <dl class="spec"><div><dt>Objective</dt><dd>A logistics client in the USA needed to load containers with less wasted space.</dd></div><div><dt>Method</dt><dd>I designed the optimisation service around bin packing and knapsack methods, and connected it to a 3D view of each layout.</dd></div></dl>
+    <div class="stage" id="pack">
+      <canvas id="pack-canvas" tabindex="0" role="img" aria-label="3D view of boxes loaded in a shipping container. Use the left and right arrow keys to rotate."></canvas>
+      <div class="pack-panel">
+        <p class="big"><span id="pack-fill">0</span>%</p>
+        <p class="big-label">of the container filled</p>
+        <p id="pack-note" class="note" aria-live="polite"></p>
+        <div class="seg" role="group" aria-label="Loading method">
+          <button type="button" data-mode="arrival" aria-pressed="false">Arrival order</button>
+          <button type="button" data-mode="best" aria-pressed="true">Optimised</button>
         </div>
+        <button type="button" class="btn quiet" id="pack-new">New shipment</button>
+        <p class="hint">Drag the container to rotate it.</p>
+      </div>
     </div>
+    <dl class="spec outcome"><div><dt>Result</dt><dd>Teams could see every layout in 3D before loading, and load more efficiently.</dd></div><div><dt>Award</dt><dd>Silver at the National ICT Awards 2025, won as a team.</dd></div><div><dt>Built with</dt><dd>Python, FastAPI, Matplotlib, React, Docker, AWS EC2</dd></div></dl>
+  </article>
+  <article class="case" id="parcel-agent" aria-labelledby="t-parcel-agent">
+    <header><p class="firm">EFutures</p><p class="year">Feb to Aug 2025</p><h3 id="t-parcel-agent">An AI agent that doesn’t pay twice for the same question</h3></header>
+    <dl class="spec"><div><dt>Objective</dt><dd>A parcel delivery client in the UK wanted staff to ask questions of their MongoDB data in plain English.</dd></div><div><dt>Method</dt><dd>I built the agent with retrieval, so answers and demographic charts come from the client’s own records. Claude Sonnet 3.7 and Llama 3.2 from AWS Bedrock write the answers. Semantic caching reuses a stored answer when a new question means the same as an earlier one.</dd></div></dl>
+    <div class="stage" id="agent">
+      <p class="stage-title">Ask something, then ask it another way</p>
+      <div class="chips" id="agent-chips"></div>
+      <svg class="flow" viewBox="0 0 440 216" aria-hidden="true">
+        <path class="wire" id="wire-in" d="M96 48H146"/>
+        <path class="wire" id="wire-hit" d="M214 48H350"/>
+        <path class="wire" id="wire-miss" d="M180 70V168H350Q384 168 384 134V70"/>
+        <g class="node" id="n-q"><rect x="8" y="26" width="88" height="44" rx="6"/><text x="52" y="53">Question</text></g>
+        <g class="node" id="n-c"><rect x="146" y="26" width="68" height="44" rx="6"/><text x="180" y="53">Cache</text></g>
+        <g class="node" id="n-r"><rect x="134" y="146" width="92" height="44" rx="6"/><text x="180" y="173">Retrieval</text></g>
+        <g class="node" id="n-m"><rect x="260" y="146" width="72" height="44" rx="6"/><text x="296" y="173">Model</text></g>
+        <g class="node" id="n-a"><rect x="350" y="26" width="76" height="44" rx="6"/><text x="388" y="53">Answer</text></g>
+        <circle id="packet" r="7" cx="52" cy="48"/>
+      </svg>
+      <div class="agent-out" aria-live="polite"><p id="agent-trace" class="note">Pick a question to send it through.</p><p id="agent-answer"></p></div>
+      <dl class="tally">
+        <div><dt>Questions asked</dt><dd id="t-asked">0</dd></div>
+        <div><dt>Answered from cache</dt><dd id="t-hit">0</dd></div>
+        <div><dt>Model calls</dt><dd id="t-call">0</dd></div>
+      </dl>
+      <p class="hint">Matching here uses a small word-overlap score. The real system compared embeddings.</p>
+    </div>
+    <dl class="spec outcome"><div><dt>Result</dt><dd><strong>40%</strong> lower LLM API costs, with faster replies.</dd></div><div><dt>Award</dt><dd>Gold at the SLASSCOM National Ingenuity Awards 2025, won as a team.</dd></div><div><dt>Built with</dt><dd>Claude Sonnet 3.7 and Llama 3.2 from AWS Bedrock, Python, FastAPI, MongoDB, Pinecone, LangChain, React</dd></div></dl>
+  </article>
+  <article class="case" id="resume" aria-labelledby="t-resume">
+    <header><p class="firm">EFutures</p><p class="year">Aug 2025 to Jan 2026</p><h3 id="t-resume">Shortlisting candidates in parallel</h3></header>
+    <dl class="spec"><div><dt>Objective</dt><dd>EFutures’ own hiring team had stacks of résumés in PDF and Word, and some were only scans.</dd></div><div><dt>Method</dt><dd>I built a workflow that reads every file, using OCR on scans, and stores it for similarity search. A language model then scores candidates in parallel.</dd></div></dl>
+    <div class="stage" id="screen">
+      <p class="stage-title">What matters most for this job?</p>
+      <div class="weights" id="weights"></div>
+      <ol class="ranks" id="ranks"></ol>
+      <div class="screen-actions">
+        <button type="button" class="btn" id="run-par">Score all at once</button>
+        <button type="button" class="btn quiet" id="run-seq">Score one by one</button>
+        <p id="screen-note" class="note" aria-live="polite"></p>
+      </div>
+    </div>
+    <dl class="spec outcome"><div><dt>Result</dt><dd>A shortlist ranked against the job description, with a salary estimate for each person.</dd></div><div><dt>Access</dt><dd>Google sign-in, limited to the company’s own domain.</dd></div><div><dt>Built with</dt><dd>Python, FastAPI, PostgreSQL, PGVector, Qwen 7B, LangChain, Tesseract, Google OAuth2, AWS Bedrock, EC2</dd></div></dl>
+  </article>
+  <article class="case" id="therapy" aria-labelledby="t-therapy">
+    <header><p class="firm">EFutures</p><p class="year">Jan to Feb 2026</p><h3 id="t-therapy">Group therapy chat</h3><svg class="draw big-draw" viewBox="0 0 320 160" aria-hidden="true"><use href="#d-therapy"/></svg></header>
+    <dl class="spec"><div><dt>Objective</dt><dd>A therapist in Sweden wanted to run live couples’ sessions with an LLM taking part.</dd></div><div><dt>Method</dt><dd>I built a real-time group chat with a virtual therapist that can mediate and analyse the conversation. The therapist controls it through prompts set for each session.</dd></div></dl>
+    <dl class="spec outcome"><div><dt>Result</dt><dd>A working prototype of an LLM taking part in a conversation between people.</dd></div><div><dt>Built with</dt><dd>FastAPI, GPT-4, LangChain, Streamlit</dd></div></dl>
+  </article>
+  <article class="case" id="summary" aria-labelledby="t-summary">
+    <header><p class="firm">Innodata</p><p class="year">Sep 2023 to Sep 2024</p><h3 id="t-summary">Long German documents, cut to one abstract</h3><svg class="draw big-draw" viewBox="0 0 320 160" aria-hidden="true"><use href="#d-summary"/></svg></header>
+    <dl class="spec"><div><dt>Objective</dt><dd>German XML documents ran from 10,000 to 30,000 words, and each one needed a short abstract.</dd></div><div><dt>Method</dt><dd>I designed and built a summarisation tool around GPT-3 that writes the abstract automatically.</dd></div></dl>
+    <dl class="spec outcome"><div><dt>Result</dt><dd>Abstracts of 200 to 300 words, generated from the full document.</dd></div><div><dt>Built with</dt><dd>Python, GPT-3, NLP, XML</dd></div></dl>
+  </article>
+  <article class="case" id="publishing" aria-labelledby="t-publishing">
+    <header><p class="firm">Innodata</p><p class="year">Sep 2023 to Sep 2024</p><h3 id="t-publishing">A steadier publishing platform</h3><svg class="draw big-draw" viewBox="0 0 320 160" aria-hidden="true"><use href="#d-publishing"/></svg></header>
+    <dl class="spec"><div><dt>Objective</dt><dd>The Intelligent Automated Publishing Platform turns XML into finished HTML. Its code needed to be cleaner and more reliable.</dd></div><div><dt>Method</dt><dd>I led the optimisation work, using SonarQube to find weak code and restructure it. I also fixed defects in the module that converts XML to HTML.</dd></div></dl>
+    <dl class="spec outcome"><div><dt>Result</dt><dd><strong>32%</strong> lower frontend bug density, and 27% of defects resolved in the conversion module.</dd></div><div><dt>Clients</dt><dd><span class="redact" aria-hidden="true"><i></i><i></i><i></i></span>Names withheld. Think global: one in aviation, one in consumer technology and one in online retail.</dd></div><div><dt>Built with</dt><dd>Python, FastAPI, PHP, Laravel, JavaScript, React, MySQL, SonarQube</dd></div></dl>
+  </article>
+  <article class="case" id="email" aria-labelledby="t-email">
+    <header><p class="firm">Virtusa</p><p class="year">June 2022 to Sep 2023</p><h3 id="t-email">Quotation requests that flag themselves</h3><svg class="draw big-draw" viewBox="0 0 320 160" aria-hidden="true"><use href="#d-email"/></svg></header>
+    <dl class="spec"><div><dt>Objective</dt><dd>A warehouse client in the USA received quotation requests by email, and its sales team needed to reach them sooner.</dd></div><div><dt>Method</dt><dd>I helped build a system that flags an email automatically when a customer asks for a quotation.</dd></div></dl>
+    <dl class="spec outcome"><div><dt>Result</dt><dd>Shorter response times, and a sales team that could engage potential clients faster.</dd></div><div><dt>Built with</dt><dd>Salesforce, Apex, Sales Cloud, CPQ, SOQL, Lightning Web Components</dd></div></dl>
+  </article>
+  <article class="case" id="cases" aria-labelledby="t-cases">
+    <header><p class="firm">Virtusa</p><p class="year">June 2022 to Sep 2023</p><h3 id="t-cases">Faster handling of medication cases</h3><svg class="draw big-draw" viewBox="0 0 320 160" aria-hidden="true"><use href="#d-cases"/></svg></header>
+    <dl class="spec"><div><dt>Objective</dt><dd>A healthcare client needed a better workflow for cases of over-prescribed medication.</dd></div><div><dt>Method</dt><dd>I refactored the case management system and improved its backend performance and data handling.</dd></div></dl>
+    <dl class="spec outcome"><div><dt>Result</dt><dd>Cases could be resolved faster.</dd></div><div><dt>Built with</dt><dd>Salesforce, Apex</dd></div></dl>
+  </article>
+  </div>
+</dialog>
 
-    <!-- FOOTER -->
-    <footer>
-        <div class="footer-inner">
-            <p class="copyright">© MANOJITH THIYAGESWARAKUMAR &nbsp;·&nbsp; 2026</p>
-            <div class="footer-socials">
-                <a href="https://github.com/manojitht" target="_blank" class="footer-social-link"><i class="fab fa-github"></i><span>GitHub</span></a>
-                <a href="https://linkedin.com/in/manojith-thiyageswarakumar-25125b170" target="_blank" class="footer-social-link"><i class="fab fa-linkedin"></i><span>LinkedIn</span></a>
-            </div>
-        </div>
-    </footer>
+<dialog id="viewer" aria-label="Certificate">
+  <form method="dialog"><button class="btn" autofocus>Close</button></form>
+  <img id="viewer-img" alt="">
+</dialog>
 
-    <script src="script.js"></script>
+<script src="js/vision.js" defer></script>
+<script src="js/pack.js" defer></script>
+<script src="js/agent.js" defer></script>
+<script src="js/screen.js" defer></script>
+<script src="js/objects.js" defer></script>
+<script src="js/files.js" defer></script>
+<script src="js/main.js" defer></script>
 </body>
 </html>
