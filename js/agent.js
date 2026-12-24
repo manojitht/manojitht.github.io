@@ -24,14 +24,15 @@
   const wait = ms => new Promise(r => setTimeout(r, still.matches ? 0 : ms));
 
   function travel(id, from, to, ms) {
-    const path = $(id), len = path.getTotalLength();
+    const path = $(id);
     path.classList.add('on');
-    if (still.matches) return Promise.resolve();
+    if (still.matches || !path.getClientRects().length) return Promise.resolve();   // window closed: just finish
     return new Promise(done => {
       let t0;
       (function f(now) {
+        if (!path.getClientRects().length) return done();
         t0 = t0 || now;
-        const t = Math.min(1, (now - t0) / ms || 0), p = path.getPointAtLength(len * (from + (to - from) * t));
+        const t = Math.min(1, (now - t0) / ms || 0), p = path.getPointAtLength(path.getTotalLength() * (from + (to - from) * t));
         packet.setAttribute('cx', p.x); packet.setAttribute('cy', p.y);
         t < 1 ? requestAnimationFrame(f) : done();
       })();
@@ -58,7 +59,7 @@
       await travel('wire-hit', 0, 1, 350);
     } else {
       $('agent-trace').textContent = 'Nothing similar yet. Fetching records and calling the model.';
-      const len = $('wire-miss').getTotalLength();
+      const len = 387;                                            // length of the long wire, in drawing units
       await travel('wire-miss', 0, 98 / len, 450); light('n-r'); await wait(450);
       await travel('wire-miss', 98 / len, 214 / len, 450); light('n-m'); await wait(800);
       await travel('wire-miss', 214 / len, 1, 550);

@@ -110,9 +110,9 @@
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.clearRect(0, 0, cw, ch);
 
     const dark = document.documentElement.dataset.theme === 'dark';
-    const ink = dark ? [176, 222, 248] : [18, 24, 29];
-    const tones = dark ? [[64, 176, 245], [22, 92, 150], [214, 234, 246], [70, 102, 124]] : [[7, 92, 148], [92, 160, 204], [58, 68, 82], [172, 184, 194]];
-    const edge = dark ? 'rgb(5,12,20)' : 'rgb(246,248,250)';
+    const ink = dark ? [240, 216, 152] : [18, 24, 29];
+    const tones = dark ? [[232, 176, 46], [142, 100, 20], [246, 236, 210], [112, 104, 88]] : [[222, 166, 40], [242, 212, 138], [58, 62, 70], [172, 180, 188]];
+    const edge = dark ? 'rgb(18,14,8)' : 'rgb(246,248,250)';
 
     const c = Math.cos(yaw), s = Math.sin(yaw), P = .52, sp = Math.sin(P), cp = Math.cos(P);
     // fixed scale: the longest diagonal always fits
@@ -123,7 +123,7 @@
 
     const nx = s > 0 ? L : 0, ny = c > 0 ? W : 0, fx = L - nx, fy = W - ny;
     ctx.lineJoin = 'round'; ctx.lineWidth = 1.5;
-    const line = css(mix(ink, dark ? [10, 20, 32] : [246, 248, 250], .55));
+    const line = css(mix(ink, dark ? [22, 18, 10] : [246, 248, 250], .55));
     poly([pt(0, 0, 0), pt(L, 0, 0), pt(L, W, 0), pt(0, W, 0)], `rgba(${ink},.08)`, line);
     poly([pt(fx, 0, 0), pt(fx, W, 0), pt(fx, W, H), pt(fx, 0, H)], `rgba(${ink},.05)`, line);
     poly([pt(0, fy, 0), pt(L, fy, 0), pt(L, fy, H), pt(0, fy, H)], `rgba(${ink},.03)`, line);

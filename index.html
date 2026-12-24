@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -21,22 +21,34 @@
 <script>
 (function () {
   var r = document.documentElement;
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) r.classList.add('typing');
   try {
-    if (localStorage.getItem('vision') === 'light') r.dataset.theme = 'light';
+    if (localStorage.getItem('view') !== 'dark') return;          // human vision until the visitor asks for the machine's
+    r.dataset.theme = 'dark';
     if (!location.hash && !matchMedia('(prefers-reduced-motion: reduce)').matches) r.classList.add('hunter');
     if (!sessionStorage.getItem('booted') && !location.hash && !matchMedia('(prefers-reduced-motion: reduce)').matches) r.classList.add('booting');
   } catch (e) {}
 })();
 </script>
+<noscript><style>#file { display: block; position: static; width: auto; height: auto; } .file-bar { display: none; }</style></noscript>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
+<svg class="defs" width="0" height="0" aria-hidden="true"><defs>
+<symbol id="d-container" viewBox="0 0 320 160"><g transform="translate(29 21) scale(.82)"><path d="M98 53L274 115L222 147L46 85ZM98 53L274 115L274 47L98 -15ZM98 53L46 85L46 17L98 -15Z"/><path class="s" d="M99 21L152 40L105 70L53 51ZM53 85L105 104L105 70L53 51ZM152 74L105 104L105 70L152 40Z"/><path class="s b" d="M155 50L201 66L154 95L109 79ZM109 105L154 121L154 95L109 79ZM201 91L154 121L154 95L201 66Z"/><path class="s" d="M204 55L266 77L219 106L158 85ZM158 122L219 144L219 106L158 85ZM266 114L219 144L219 106L266 77Z"/><path class="s b" d="M99 -4L152 15L105 44L53 26ZM53 51L105 70L105 44L53 26ZM152 40L105 70L105 44L152 15Z"/><g class="x"><path class="s a" d="M155 16L201 32L154 61L109 45ZM109 79L154 95L154 61L109 45ZM201 66L154 95L154 61L201 32Z"/><path class="s b" d="M204 33L266 55L219 84L158 63ZM158 85L219 106L219 84L158 63ZM266 77L219 106L219 84L266 55Z"/></g></g></symbol>
+<symbol id="d-parcel-agent" viewBox="0 0 320 160"><g><path d="M22 58h66v38H50l-14 13V96H22Z"/><path d="M34 71h42M34 82h26"/><circle cx="160" cy="80" r="36"/><path class="a" d="M160 30a50 50 0 1 1-44 26M116 56l-1-17M116 56l17-3"/><path d="M88 78h34M198 80h34"/><path class="b" d="M232 58h66v38h-14v13l-14-13h-38Z"/><path d="M244 71h42M244 82h30"/><g class="x"><path class="a" d="M142 68c0-10 36-10 36 0v26c0 10-36 10-36 0ZM142 68c0 10 36 10 36 0M142 81c0 10 36 10 36 0"/></g></g></symbol>
+<symbol id="d-resume" viewBox="0 0 320 160"><g><g transform="translate(26 52) rotate(-9)"><path class="s" d="M0 0h52v68H0Z"/><circle cx="13" cy="14" r="6"/><path d="M25 11h19M25 18h12M8 32h36M8 41h36M8 50h22"/></g><g transform="translate(50 44) rotate(-3)"><path class="s" d="M0 0h52v68H0Z"/><circle cx="13" cy="14" r="6"/><path d="M25 11h19M25 18h12M8 32h36M8 41h36M8 50h22"/></g><g transform="translate(76 42) rotate(4)"><path class="s" d="M0 0h52v68H0Z"/><circle cx="13" cy="14" r="6"/><path d="M25 11h19M25 18h12M8 32h36M8 41h36M8 50h22"/></g><path class="a" d="M146 80h34M170 70l11 10-11 10"/><path class="s b" d="M200 26h94v20h-94Z"/><path class="s" d="M200 54h94v20h-94Z"/><path class="s" d="M200 82h94v20h-94Z"/><path class="s" d="M200 110h94v20h-94Z"/><path d="M210 36h30"/><path d="M210 64h30"/><path d="M210 92h30"/><path d="M210 120h30"/><g class="x"><path class="f" d="M248 32h40v8h-40Z"/><path class="f" d="M248 60h31v8h-31Z"/><path class="f" d="M248 88h22v8h-22Z"/><path class="f" d="M248 116h12v8h-12Z"/></g></g></symbol>
+<symbol id="d-therapy" viewBox="0 0 320 160"><g><path class="s" d="M34 26h96v50H72L56 92V76H34Z"/><path class="s" d="M190 26h96v50h-22v16l-16-16h-58Z"/><path class="s b" d="M106 88h108v48H106Z"/><path class="a" d="M160 88V76M160 70v.1M122 136l-10 12v-12"/><path d="M48 43h66M48 57h42M206 43h66M206 57h42"/><g class="x"><path class="a" d="M116 112h16l6-12 9 24 9-30 8 26 6-8h34"/></g></g></symbol>
+<symbol id="d-summary" viewBox="0 0 320 160"><g><path class="s" d="M40 10h84v140H40Z"/><path d="M52 24h60M52 33h60M52 42h36M52 51h60M52 60h60M52 69h36M52 78h60M52 87h60M52 96h36M52 105h60M52 114h60M52 123h36M52 132h60M52 141h60"/><path class="a" d="M142 80h40M172 70l11 10-11 10"/><path class="s b" d="M202 52h78v56h-78Z"/><path d="M214 68h54M214 80h54M214 92h30"/><g class="x"><path class="a" d="M66 60l-14 14 14 14M98 60l14 14-14 14M88 56L76 92"/></g></g></symbol>
+<symbol id="d-publishing" viewBox="0 0 320 160"><g><path d="M52 48L24 80l28 32M92 48l28 32-28 32M80 40L64 120"/><path class="a" d="M138 80h34M162 70l11 10-11 10"/><path class="s" d="M192 20h104v120H192ZM192 38h104"/><path class="b" d="M204 50h80v30h-80Z"/><path d="M204 94h34M204 106h34M204 118h24M250 94h34M250 106h34M250 118h20M200 29h.1M208 29h.1M216 29h.1"/><g class="x"><path class="a" d="M236 66l6 6 12-14"/><g class="a"><ellipse cx="72" cy="82" rx="8" ry="11"/><path d="M72 72v20M64 78l-8-5M64 84h-9M65 90l-8 5M80 78l8-5M80 84h9M79 90l8 5"/></g></g></g></symbol>
+<symbol id="d-email" viewBox="0 0 320 160"><g><path class="s" d="M70 40h136v92H70Z"/><path d="M70 40l68 52 68-52M70 132l50-54M206 132l-50-54"/><path class="a" d="M232 140V24"/><path class="b a" d="M232 26c18-12 30 10 50 0v38c-20 10-32-12-50 0Z"/><path d="M26 62h30M36 80h20M20 98h36"/><g class="x"><path class="a" d="M246 44l8 8 14-16M120 112h36M126 120h24"/></g></g></symbol>
+<symbol id="d-cases" viewBox="0 0 320 160"><g><path class="s" d="M36 34h46l10 12h84v94H36Z"/><path d="M36 60h140M52 78h64M52 92h84M52 106h48"/><g transform="rotate(-38 236 82)"><rect class="s" x="190" y="62" width="92" height="40" rx="20"/><path class="b" d="M236 62h26a20 20 0 0 1 0 40h-26Z"/><path d="M236 62v40"/></g><g class="x"><path class="a" d="M150 78l-10 18h20ZM150 84v6M150 93v.1"/><path class="a" d="M214 98h.1M222 106h.1M210 108h.1M222 94h.1"/></g></g></symbol>
+</defs></svg>
 <div id="boot" aria-hidden="true"><i></i><i></i><b></b></div>
 
 <header class="top">
-  <a class="mark" href="#home">Manojith</a>
+  <a class="mark" href="#home" aria-label="Manojith, back to top"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x=".75" y=".75" width="30.5" height="30.5" rx="5"/><path d="M8 24V8.500L16 18.500L24 8.500V24"/></svg></a>
   <nav aria-label="Main">
-    <a href="#work">Work</a>
     <a href="#experience">Experience</a>
     <a href="#projects">Projects</a>
     <a href="#skills">Skills</a>
@@ -64,7 +76,7 @@
     <h1><span>Manojith</span> <span>Thiyageswarakumar</span></h1>
     <p class="role">AI Engineer, Applied Generative AI at LSEG</p>
     <p class="lede">I build scalable AI agents and the backend systems that keep them fast and dependable.</p>
-    <div class="actions"><a class="btn" href="#work">See my work</a><a class="btn quiet" href="#contact">Get in touch</a></div>
+    <div class="actions"><a class="btn" href="#efutures">See my work</a><a class="btn quiet" href="#contact">Get in touch</a></div>
   </div>
   <dl class="readout">
     <div><dt>Location</dt><dd>Colombo, Sri Lanka</dd></div>
@@ -75,84 +87,57 @@
   <p class="aim" id="aim" aria-hidden="true">X 0000  Y 0000</p>
 </section>
 
-<section class="wrap" id="work">
-  <h2>Work</h2>
-  <p class="intro">Systems I built at EFutures between 2024 and 2026, for clients and its own hiring team. Each demo is a simplified version running in your browser on made-up data.</p>
-  <article class="case " id="container">
-    <header><p class="year">Nov 2024 to Feb 2025</p><h3>Fitting more into every shipping container</h3></header>
-    <dl class="spec"><div><dt>Objective</dt><dd>A logistics client in the USA needed to load containers with less wasted space.</dd></div><div><dt>Method</dt><dd>I designed the optimisation service around bin packing and knapsack methods.</dd></div><div><dt>Result</dt><dd>A 3D view, so teams could see each layout before loading.</dd></div><div><dt>Award</dt><dd>Silver at the National ICT Awards 2025, won as a team.</dd></div></dl>
-    <p class="stack">Python, FastAPI, Matplotlib, React, Docker, AWS EC2</p>
-    <div class="stage" id="pack">
-      <canvas id="pack-canvas" tabindex="0" role="img" aria-label="3D view of boxes loaded in a shipping container. Use the left and right arrow keys to rotate."></canvas>
-      <div class="pack-panel">
-        <p class="big"><span id="pack-fill">0</span>%</p>
-        <p class="big-label">of the container filled</p>
-        <p id="pack-note" class="note" aria-live="polite"></p>
-        <div class="seg" role="group" aria-label="Loading method">
-          <button type="button" data-mode="arrival" aria-pressed="false">Arrival order</button>
-          <button type="button" data-mode="best" aria-pressed="true">Optimised</button>
-        </div>
-        <button type="button" class="btn quiet" id="pack-new">New shipment</button>
-        <p class="hint">Drag the container to rotate it.</p>
-      </div>
-    </div>
-  </article>
-  <article class="case " id="parcel-agent">
-    <header><p class="year">Feb to Aug 2025</p><h3>An AI agent that doesn’t pay twice for the same question</h3></header>
-    <dl class="spec"><div><dt>Objective</dt><dd>A parcel delivery client in the UK wanted staff to ask questions of their MongoDB data in plain English.</dd></div><div><dt>Method</dt><dd>I built the agent with retrieval, so answers come from their own records. Semantic caching reuses a stored answer when a new question means the same as an earlier one.</dd></div><div><dt>Result</dt><dd><strong>40%</strong> lower LLM API costs, with faster replies.</dd></div><div><dt>Award</dt><dd>Gold at the SLASSCOM National Ingenuity Awards 2025, won as a team.</dd></div></dl>
-    <p class="stack">Python, FastAPI, MongoDB, Pinecone, Claude Sonnet 3.7, Llama 3.2, LangChain, React, AWS Bedrock</p>
-    <div class="stage" id="agent">
-      <p class="stage-title">Ask something, then ask it another way</p>
-      <div class="chips" id="agent-chips"></div>
-      <svg class="flow" viewBox="0 0 440 216" aria-hidden="true">
-        <path class="wire" id="wire-in" d="M96 48H146"/>
-        <path class="wire" id="wire-hit" d="M214 48H350"/>
-        <path class="wire" id="wire-miss" d="M180 70V168H350Q384 168 384 134V70"/>
-        <g class="node" id="n-q"><rect x="8" y="26" width="88" height="44" rx="6"/><text x="52" y="53">Question</text></g>
-        <g class="node" id="n-c"><rect x="146" y="26" width="68" height="44" rx="6"/><text x="180" y="53">Cache</text></g>
-        <g class="node" id="n-r"><rect x="134" y="146" width="92" height="44" rx="6"/><text x="180" y="173">Retrieval</text></g>
-        <g class="node" id="n-m"><rect x="260" y="146" width="72" height="44" rx="6"/><text x="296" y="173">Model</text></g>
-        <g class="node" id="n-a"><rect x="350" y="26" width="76" height="44" rx="6"/><text x="388" y="53">Answer</text></g>
-        <circle id="packet" r="7" cx="52" cy="48"/>
-      </svg>
-      <div class="agent-out" aria-live="polite"><p id="agent-trace" class="note">Pick a question to send it through.</p><p id="agent-answer"></p></div>
-      <dl class="tally">
-        <div><dt>Questions asked</dt><dd id="t-asked">0</dd></div>
-        <div><dt>Answered from cache</dt><dd id="t-hit">0</dd></div>
-        <div><dt>Model calls</dt><dd id="t-call">0</dd></div>
-      </dl>
-      <p class="hint">Matching here uses a small word-overlap score. The real system compared embeddings.</p>
-    </div>
-  </article>
-  <article class="case " id="resume">
-    <header><p class="year">Aug 2025 to Jan 2026</p><h3>Shortlisting candidates in parallel</h3></header>
-    <dl class="spec"><div><dt>Objective</dt><dd>EFutures’ own hiring team had stacks of résumés in PDF and Word, and some were only scans.</dd></div><div><dt>Method</dt><dd>I built a workflow that reads every file, using OCR on scans, and stores it for similarity search. A language model then scores candidates in parallel.</dd></div><div><dt>Result</dt><dd>A shortlist ranked against the job description, with a salary estimate for each person.</dd></div><div><dt>Access</dt><dd>Google sign-in, limited to the company’s own domain.</dd></div></dl>
-    <p class="stack">Python, FastAPI, PostgreSQL, PGVector, Qwen 7B, LangChain, Tesseract, Google OAuth2, AWS Bedrock, EC2</p>
-    <div class="stage" id="screen">
-      <p class="stage-title">What matters most for this job?</p>
-      <div class="weights" id="weights"></div>
-      <ol class="ranks" id="ranks"></ol>
-      <div class="screen-actions">
-        <button type="button" class="btn" id="run-par">Score all at once</button>
-        <button type="button" class="btn quiet" id="run-seq">Score one by one</button>
-        <p id="screen-note" class="note" aria-live="polite"></p>
-      </div>
-    </div>
-  </article>
-  <article class="case small" id="therapy">
-    <header><p class="year">Jan to Feb 2026</p><h3>Group therapy chat</h3></header>
-    <dl class="spec"><div><dt>Objective</dt><dd>A therapist in Sweden wanted to run live couples’ sessions with an LLM taking part.</dd></div><div><dt>Method</dt><dd>I built a prototype chat, guided by prompts the therapist controls.</dd></div></dl>
-    <p class="stack">FastAPI, GPT-4, LangChain, Streamlit</p>
-  </article>
-</section>
-
 <section class="wrap" id="experience">
-  <h2>Service record</h2>
+  <h2>Experience</h2>
+  <p class="intro">Choose a project to open its case file. The first three have a live demo that runs in your browser on made-up data.</p>
   <ol class="jobs">
-    <li class="now"><p class="year">July 2026 to present</p><div><h3>LSEG</h3><p class="title">AI Engineer, Applied Generative AI</p></div><div class="sealed"><p class="stamp">Classified</p><p class="bars" aria-hidden="true"><i style="width:86%"></i><i style="width:64%"></i><i style="width:77%"></i></p><p>My work here is confidential, so I keep the details off this page.</p></div></li>
-    <li><p class="year">November 2024 to March 2026</p><div><h3>EFutures</h3><p class="title">Senior Software Engineer</p></div><p>Built the systems shown above for clients in the USA, the UK and Sweden, and for its own hiring team.</p></li>
-    <li><p class="year">September 2023 to September 2024</p><div><h3>Innodata</h3><p class="title">Software Engineer</p></div><p>Built text summarisation for German XML documents of 10,000 to 30,000 words. Improved performance across an automated publishing platform and cut frontend bug density by 32%.</p></li>
-    <li><p class="year">June 2022 to September 2023</p><div><h3>Virtusa</h3><p class="title">Associate Software Engineer</p></div><p>Automated email flagging for a warehouse client in the USA and improved how their team handled cases, working mainly in Salesforce.</p></li>
+    <li class="now"><div class="post"><p class="year">July 2026 to present</p><h3>LSEG</h3><p class="title">AI Engineer, Applied Generative AI</p></div>
+      <div class="sealed"><p class="stamp">Classified</p><p class="bars" aria-hidden="true"><i style="width:86%"></i><i style="width:64%"></i><i style="width:77%"></i></p><p>My work here is confidential, so I keep the details off this page.</p></div>
+    </li>
+    <li id="efutures"><div class="post"><p class="year">November 2024 to March 2026</p><h3>EFutures</h3><p class="title">Senior Software Engineer</p></div>
+      <div class="cards">
+        <article class="card">
+          <svg class="draw" viewBox="0 0 320 160" aria-hidden="true"><use href="#d-container"/></svg>
+          <div><p class="year">Nov 2024 to Feb 2025</p><h4><a href="#container">Container optimisation</a></h4><p>Fits more boxes into every shipping container, and shows the layout in 3D.</p><p class="fact">Silver, National ICT Awards 2025</p><p class="open" aria-hidden="true">Open case file</p></div>
+        </article>
+        <article class="card">
+          <svg class="draw" viewBox="0 0 320 160" aria-hidden="true"><use href="#d-parcel-agent"/></svg>
+          <div><p class="year">Feb to Aug 2025</p><h4><a href="#parcel-agent">Parcel delivery agent</a></h4><p>Answers questions about delivery data, and doesn’t pay twice for the same one.</p><p class="fact">Gold, SLASSCOM Ingenuity Awards 2025. 40% lower LLM costs</p><p class="open" aria-hidden="true">Open case file</p></div>
+        </article>
+        <article class="card">
+          <svg class="draw" viewBox="0 0 320 160" aria-hidden="true"><use href="#d-resume"/></svg>
+          <div><p class="year">Aug 2025 to Jan 2026</p><h4><a href="#resume">Résumé screening</a></h4><p>Reads stacks of résumés, scans included, and scores the candidates in parallel.</p><p class="fact">Ranked shortlist with salary estimates</p><p class="open" aria-hidden="true">Open case file</p></div>
+        </article>
+        <article class="card">
+          <svg class="draw" viewBox="0 0 320 160" aria-hidden="true"><use href="#d-therapy"/></svg>
+          <div><p class="year">Jan to Feb 2026</p><h4><a href="#therapy">Group therapy chat</a></h4><p>Brings a virtual therapist into live couples’ sessions.</p><p class="fact">Prototype for a therapist in Sweden</p><p class="open" aria-hidden="true">Open case file</p></div>
+        </article>
+      </div>
+    </li>
+    <li class="brief"><div class="post"><p class="year">September 2023 to September 2024</p><h3>Innodata</h3><p class="title">Software Engineer</p></div>
+      <div class="cards">
+        <article class="card">
+          <svg class="draw" viewBox="0 0 320 160" aria-hidden="true"><use href="#d-summary"/></svg>
+          <div><p class="year">Text summarisation</p><h4><a href="#summary">German document summariser</a></h4><p>Turns 10,000 to 30,000 words into one short abstract.</p><p class="fact">200 to 300 word abstracts</p><p class="open" aria-hidden="true">Open case file</p></div>
+        </article>
+        <article class="card">
+          <svg class="draw" viewBox="0 0 320 160" aria-hidden="true"><use href="#d-publishing"/></svg>
+          <div><p class="year">Code quality</p><h4><a href="#publishing">Publishing platform</a></h4><p>Cleaner, more reliable code for a platform used by global names in aviation, technology and retail.</p><p class="fact">32% lower frontend bug density</p><p class="open" aria-hidden="true">Open case file</p></div>
+        </article>
+      </div>
+    </li>
+    <li class="brief"><div class="post"><p class="year">June 2022 to September 2023</p><h3>Virtusa</h3><p class="title">Associate Software Engineer</p></div>
+      <div class="cards">
+        <article class="card">
+          <svg class="draw" viewBox="0 0 320 160" aria-hidden="true"><use href="#d-email"/></svg>
+          <div><p class="year">Automation</p><h4><a href="#email">Email flagging</a></h4><p>Spots customer quotation requests for a warehouse client.</p><p class="fact">Faster replies from sales</p><p class="open" aria-hidden="true">Open case file</p></div>
+        </article>
+        <article class="card">
+          <svg class="draw" viewBox="0 0 320 160" aria-hidden="true"><use href="#d-cases"/></svg>
+          <div><p class="year">Healthcare</p><h4><a href="#cases">Medication case handling</a></h4><p>A better workflow for cases of over-prescribed medication.</p><p class="fact">Faster case resolution</p><p class="open" aria-hidden="true">Open case file</p></div>
+        </article>
+      </div>
+    </li>
   </ol>
 </section>
 
@@ -177,7 +162,7 @@
   <h2>Skills</h2>
   <div class="anatomy">
     <dl>
-      <div data-skill="brain"><dt><span>Brain</span>Models and machine learning</dt><dd>GPT-4 and 5, Llama 3, Qwen 7B, deep learning, TensorFlow, Keras, scikit-learn</dd></div>
+      <div data-skill="brain"><dt><span>Brain</span>Models and machine learning</dt><dd>GPT-4 and 5, Llama 3, Qwen 7B, deep learning, PyTorch, TensorFlow, Keras, scikit-learn</dd></div>
       <div data-skill="memory"><dt><span>Memory</span>Data</dt><dd>PostgreSQL, MongoDB, MySQL, Redis, Firebase</dd></div>
       <div data-skill="hands"><dt><span>Hands</span>Agents and retrieval</dt><dd>LangChain, LangGraph, CrewAI, Pinecone, PGVector, Chroma</dd></div>
     </dl>
@@ -192,9 +177,9 @@
       <g class="lead"><path d="M0 127H96L212 84"/><circle cx="212" cy="84" r="4"/><path d="M0 380H52L236 340"/><circle cx="236" cy="340" r="4"/><path d="M0 633H40L82 580"/><circle cx="82" cy="580" r="4"/><path d="M520 127H424L300 156"/><circle cx="300" cy="156" r="4"/><path d="M520 380H440L282 476"/><circle cx="282" cy="476" r="4"/><path d="M520 633H410L322 648"/><circle cx="322" cy="648" r="4"/></g>
     </svg>
     <dl>
-      <div data-skill="eyes"><dt><span>Eyes</span>Interfaces</dt><dd>React, Streamlit, JavaScript, HTML, CSS</dd></div>
-      <div data-skill="spine"><dt><span>Spine</span>Backend</dt><dd>Python, FastAPI, Django, Java, Laravel, REST, WebSockets</dd></div>
-      <div data-skill="legs"><dt><span>Legs</span>Cloud and delivery</dt><dd>AWS Bedrock, SageMaker, EC2, Docker, Kubernetes, GitHub Actions, Datadog, SonarQube</dd></div>
+      <div data-skill="eyes"><dt><span>Eyes</span>Interfaces</dt><dd>React, Streamlit, JavaScript, HTML, CSS, Android</dd></div>
+      <div data-skill="spine"><dt><span>Spine</span>Backend</dt><dd>Python, FastAPI, Flask, Django, Java, Laravel, REST, WebSockets</dd></div>
+      <div data-skill="legs"><dt><span>Legs</span>Cloud and delivery</dt><dd>AWS (Bedrock, SageMaker, EC2, ECR, EKS, Amplify, CodePipeline, Elastic Beanstalk), Google Cloud, Docker, Kubernetes, GitHub Actions, GitLab, Airflow, Datadog, SonarQube</dd></div>
     </dl>
   </div>
 </section>
@@ -235,6 +220,11 @@
       <details><summary>Read the full recommendation</summary><p>I had the pleasure of directly managing Manojith during our OMS project, and he was one of those team members who consistently exceeded expectations. Manojith played a key role in driving the AI/ML development on the project, bringing both technical depth and a genuine passion for the work. What stood out to me most was his enthusiasm for learning — he never shied away from stepping into unfamiliar domains or picking up new technologies, and he did so with a speed and confidence that made a real impact on the team. He's the kind of engineer who makes every project better, not just through his technical contributions, but through the energy and curiosity he brings. I'd highly recommend Manojith to any team looking for a driven, adaptable AI/ML engineer.</p></details>
     </figure>
     <figure>
+      <blockquote>His knowledge of AI engineering, generative AI, and backend architecture, combined with his ability to turn complex ideas into practical solutions, is impressive.</blockquote>
+      <figcaption><b>Niwantha Gamage</b><span>Software Architect and Digital Transformation Consultant, EFutures</span></figcaption>
+      <details><summary>Read the full recommendation</summary><p>I recommend Manojith for his strong technical expertise, problem-solving mindset, and passion for building innovative technology solutions. His knowledge of AI engineering, generative AI, and backend architecture, combined with his ability to turn complex ideas into practical solutions, is impressive. He has a strong foundation in modern technologies and the potential to make a significant impact on any team or organization. I wish him continued success in his professional journey.</p></details>
+    </figure>
+    <figure>
       <blockquote>I’ve seen him dive into complex topics, ask insightful questions, and apply new knowledge quickly and effectively.</blockquote>
       <figcaption><b>Ganesh Nayanajith Lokugamage</b><span>Senior Software Engineer at Amused Group</span></figcaption>
       <details><summary>Read the full recommendation</summary><p>I've had the pleasure of working with Manojith on multiple projects involving LLMs, Generative AI, Machine Learning, and Deep Learning. Manojith brings a rare combination of curiosity, dedication, and technical skill that makes him stand out, even early in his career. He's a fast learner with a genuine passion for AI and emerging technologies. I've seen him dive into complex topics, ask insightful questions, and apply new knowledge quickly and effectively. Beyond his technical abilities, Manojith is a trustworthy teammate, a strong collaborator, and a great friend. I'm excited to see how far he'll go, because he's already moving fast and in the right direction. Any team would be lucky to have him.</p></details>
@@ -257,18 +247,119 @@
     <circle class="halo" cx="300" cy="300" r="300" fill="url(#halo)"/><g class="iris" fill="none" stroke="currentColor"><circle cx="300" cy="300" r="246" stroke-width="2"/><path d="M530.0 300.0L546.0 300.0M529.1 320.0L545.1 321.4M526.5 339.9L542.3 342.7M522.2 359.5L537.6 363.7M516.1 378.7L531.2 384.1M508.5 397.2L523.0 404.0M499.2 415.0L513.0 423.0M488.4 431.9L501.5 441.1M476.2 447.8L488.4 458.1M462.6 462.6L473.9 473.9M447.8 476.2L458.1 488.4M431.9 488.4L441.1 501.5M415.0 499.2L423.0 513.0M397.2 508.5L404.0 523.0M378.7 516.1L384.1 531.2M359.5 522.2L363.7 537.6M339.9 526.5L342.7 542.3M320.0 529.1L321.4 545.1M300.0 530.0L300.0 546.0M280.0 529.1L278.6 545.1M260.1 526.5L257.3 542.3M240.5 522.2L236.3 537.6M221.3 516.1L215.9 531.2M202.8 508.5L196.0 523.0M185.0 499.2L177.0 513.0M168.1 488.4L158.9 501.5M152.2 476.2L141.9 488.4M137.4 462.6L126.1 473.9M123.8 447.8L111.6 458.1M111.6 431.9L98.5 441.1M100.8 415.0L87.0 423.0M91.5 397.2L77.0 404.0M83.9 378.7L68.8 384.1M77.8 359.5L62.4 363.7M73.5 339.9L57.7 342.7M70.9 320.0L54.9 321.4M70.0 300.0L54.0 300.0M70.9 280.0L54.9 278.6M73.5 260.1L57.7 257.3M77.8 240.5L62.4 236.3M83.9 221.3L68.8 215.9M91.5 202.8L77.0 196.0M100.8 185.0L87.0 177.0M111.6 168.1L98.5 158.9M123.8 152.2L111.6 141.9M137.4 137.4L126.1 126.1M152.2 123.8L141.9 111.6M168.1 111.6L158.9 98.5M185.0 100.8L177.0 87.0M202.8 91.5L196.0 77.0M221.3 83.9L215.9 68.8M240.5 77.8L236.3 62.4M260.1 73.5L257.3 57.7M280.0 70.9L278.6 54.9M300.0 70.0L300.0 54.0M320.0 70.9L321.4 54.9M339.9 73.5L342.7 57.7M359.5 77.8L363.7 62.4M378.7 83.9L384.1 68.8M397.2 91.5L404.0 77.0M415.0 100.8L423.0 87.0M431.9 111.6L441.1 98.5M447.8 123.8L458.1 111.6M462.6 137.4L473.9 126.1M476.2 152.2L488.4 141.9M488.4 168.1L501.5 158.9M499.2 185.0L513.0 177.0M508.5 202.8L523.0 196.0M516.1 221.3L531.2 215.9M522.2 240.5L537.6 236.3M526.5 260.1L542.3 257.3M529.1 280.0L545.1 278.6" stroke-width="2"/><path d="M518.0 300.0L546.0 300.0M488.8 409.0L513.0 423.0M409.0 488.8L423.0 513.0M300.0 518.0L300.0 546.0M191.0 488.8L177.0 513.0M111.2 409.0L87.0 423.0M82.0 300.0L54.0 300.0M111.2 191.0L87.0 177.0M191.0 111.2L177.0 87.0M300.0 82.0L300.0 54.0M409.0 111.2L423.0 87.0M488.8 191.0L513.0 177.0" stroke-width="5"/><circle cx="300" cy="300" r="198" stroke-width="7"/><g stroke-width="2.500"><path d="M496.0 300.0Q435.1 365.2 351.2 371.6"/><path d="M450.1 426.0Q361.5 436.8 293.2 387.7"/><path d="M334.0 493.0Q259.2 444.3 238.4 362.8"/><path d="M202.0 469.7Q176.0 384.3 212.4 308.5"/><path d="M115.8 367.0Q150.8 284.9 227.4 250.2"/><path d="M115.8 233.0Q195.4 192.5 276.4 215.2"/><path d="M202.0 130.3Q289.0 150.4 336.4 219.9"/><path d="M334.0 107.0Q387.7 178.3 379.4 262.0"/><path d="M450.1 174.0Q445.4 263.2 385.2 321.9"/></g><circle cx="300" cy="300" r="86" stroke-width="3"/></g><circle class="pupil" cx="300" cy="300" r="104" fill="url(#glow)"/></svg>
   <div class="contact-in">
     <h2>Possible replies</h2>
-    <p class="intro">I live in imagination, and bring it to existence. If you have something to build, choose one.</p>
+    <p class="intro">I live in imagination, and bring it to existence. If you have a question or something to build, write to me here.</p>
+    <!-- data-key: the Web3Forms access key. It is meant to be public. While it is empty, the form opens the visitor's email app instead. -->
+    <form id="query" data-key="4d577d87-2374-4043-a062-9de906fdf179">
+      <div class="pair">
+        <label>Your name<input name="name" type="text" autocomplete="name" maxlength="80" required></label>
+        <label>Your email<input name="email" type="email" autocomplete="email" maxlength="120" required></label>
+      </div>
+      <label>Your message<textarea name="message" rows="5" maxlength="3000" required></textarea></label>
+      <input class="trap" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <div class="send"><button class="btn">Send message</button><p id="query-note" role="status"></p></div>
+    </form>
+    <h3 class="or">My other social portfolio's</h3>
     <ul id="replies">
-      <li><a href="mailto:manojithtjmkm@gmail.com">Send me an email</a></li>
-      <li><button type="button" id="copy" data-copy="manojithtjmkm@gmail.com">Copy my email address</button></li>
       <li><a href="https://linkedin.com/in/manojith-thiyageswarakumar-25125b170" target="_blank" rel="noopener">View my LinkedIn</a></li>
       <li><a href="https://github.com/manojitht" target="_blank" rel="noopener">Open my GitHub</a></li>
     </ul>
-    <p class="addr">manojithtjmkm@gmail.com</p>
-    <footer><span>© 2026 Manojith Thiyageswarakumar</span><span>Colombo, Sri Lanka</span></footer>
+    <div class="addr"><a href="mailto:manojithtjmkm@gmail.com">manojithtjmkm@gmail.com</a><button type="button" id="copy" data-copy="manojithtjmkm@gmail.com" aria-label="Copy my email address" title="Copy my email address"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="sheets" d="M9 9h11v11H9ZM15 9V4H4v11h5"/><path class="tick" d="M5 12.500l4.500 4.500L19 7.500"/></svg></button><span id="copied" role="status"></span></div>
+    <footer><span>© <span id="year">2026</span> Manojith Thiyageswarakumar</span><span>Colombo, Sri Lanka</span></footer>
   </div>
 </section>
 </main>
+
+<dialog id="file">
+  <div class="file-bar"><p id="file-count" aria-live="polite"></p><button type="button" id="file-prev">Previous</button><button type="button" id="file-next">Next</button><button type="button" id="file-close">Close</button></div>
+  <div class="file-body" id="file-body" tabindex="-1">
+  <article class="case" id="container" aria-labelledby="t-container">
+    <header><p class="firm">EFutures</p><p class="year">Nov 2024 to Feb 2025</p><h3 id="t-container">Fitting more into every shipping container</h3></header>
+    <dl class="spec"><div><dt>Objective</dt><dd>A logistics client in the USA needed to load containers with less wasted space.</dd></div><div><dt>Method</dt><dd>I designed the optimisation service around bin packing and knapsack methods, and connected it to a 3D view of each layout.</dd></div></dl>
+    <div class="stage" id="pack">
+      <canvas id="pack-canvas" tabindex="0" role="img" aria-label="3D view of boxes loaded in a shipping container. Use the left and right arrow keys to rotate."></canvas>
+      <div class="pack-panel">
+        <p class="big"><span id="pack-fill">0</span>%</p>
+        <p class="big-label">of the container filled</p>
+        <p id="pack-note" class="note" aria-live="polite"></p>
+        <div class="seg" role="group" aria-label="Loading method">
+          <button type="button" data-mode="arrival" aria-pressed="false">Arrival order</button>
+          <button type="button" data-mode="best" aria-pressed="true">Optimised</button>
+        </div>
+        <button type="button" class="btn quiet" id="pack-new">New shipment</button>
+        <p class="hint">Drag the container to rotate it.</p>
+      </div>
+    </div>
+    <dl class="spec outcome"><div><dt>Result</dt><dd>Teams could see every layout in 3D before loading, and load more efficiently.</dd></div><div><dt>Award</dt><dd>Silver at the National ICT Awards 2025, won as a team.</dd></div><div><dt>Built with</dt><dd>Python, FastAPI, Matplotlib, React, Docker, AWS EC2</dd></div></dl>
+  </article>
+  <article class="case" id="parcel-agent" aria-labelledby="t-parcel-agent">
+    <header><p class="firm">EFutures</p><p class="year">Feb to Aug 2025</p><h3 id="t-parcel-agent">An AI agent that doesn’t pay twice for the same question</h3></header>
+    <dl class="spec"><div><dt>Objective</dt><dd>A parcel delivery client in the UK wanted staff to ask questions of their MongoDB data in plain English.</dd></div><div><dt>Method</dt><dd>I built the agent with retrieval, so answers and demographic charts come from the client’s own records. Claude Sonnet 3.7 and Llama 3.2 from AWS Bedrock write the answers. Semantic caching reuses a stored answer when a new question means the same as an earlier one.</dd></div></dl>
+    <div class="stage" id="agent">
+      <p class="stage-title">Ask something, then ask it another way</p>
+      <div class="chips" id="agent-chips"></div>
+      <svg class="flow" viewBox="0 0 440 216" aria-hidden="true">
+        <path class="wire" id="wire-in" d="M96 48H146"/>
+        <path class="wire" id="wire-hit" d="M214 48H350"/>
+        <path class="wire" id="wire-miss" d="M180 70V168H350Q384 168 384 134V70"/>
+        <g class="node" id="n-q"><rect x="8" y="26" width="88" height="44" rx="6"/><text x="52" y="53">Question</text></g>
+        <g class="node" id="n-c"><rect x="146" y="26" width="68" height="44" rx="6"/><text x="180" y="53">Cache</text></g>
+        <g class="node" id="n-r"><rect x="134" y="146" width="92" height="44" rx="6"/><text x="180" y="173">Retrieval</text></g>
+        <g class="node" id="n-m"><rect x="260" y="146" width="72" height="44" rx="6"/><text x="296" y="173">Model</text></g>
+        <g class="node" id="n-a"><rect x="350" y="26" width="76" height="44" rx="6"/><text x="388" y="53">Answer</text></g>
+        <circle id="packet" r="7" cx="52" cy="48"/>
+      </svg>
+      <div class="agent-out" aria-live="polite"><p id="agent-trace" class="note">Pick a question to send it through.</p><p id="agent-answer"></p></div>
+      <dl class="tally">
+        <div><dt>Questions asked</dt><dd id="t-asked">0</dd></div>
+        <div><dt>Answered from cache</dt><dd id="t-hit">0</dd></div>
+        <div><dt>Model calls</dt><dd id="t-call">0</dd></div>
+      </dl>
+      <p class="hint">Matching here uses a small word-overlap score. The real system compared embeddings.</p>
+    </div>
+    <dl class="spec outcome"><div><dt>Result</dt><dd><strong>40%</strong> lower LLM API costs, with faster replies.</dd></div><div><dt>Award</dt><dd>Gold at the SLASSCOM National Ingenuity Awards 2025, won as a team.</dd></div><div><dt>Built with</dt><dd>Claude Sonnet 3.7 and Llama 3.2 from AWS Bedrock, Python, FastAPI, MongoDB, Pinecone, LangChain, React</dd></div></dl>
+  </article>
+  <article class="case" id="resume" aria-labelledby="t-resume">
+    <header><p class="firm">EFutures</p><p class="year">Aug 2025 to Jan 2026</p><h3 id="t-resume">Shortlisting candidates in parallel</h3></header>
+    <dl class="spec"><div><dt>Objective</dt><dd>EFutures’ own hiring team had stacks of résumés in PDF and Word, and some were only scans.</dd></div><div><dt>Method</dt><dd>I built a workflow that reads every file, using OCR on scans, and stores it for similarity search. A language model then scores candidates in parallel.</dd></div></dl>
+    <div class="stage" id="screen">
+      <p class="stage-title">What matters most for this job?</p>
+      <div class="weights" id="weights"></div>
+      <ol class="ranks" id="ranks"></ol>
+      <div class="screen-actions">
+        <button type="button" class="btn" id="run-par">Score all at once</button>
+        <button type="button" class="btn quiet" id="run-seq">Score one by one</button>
+        <p id="screen-note" class="note" aria-live="polite"></p>
+      </div>
+    </div>
+    <dl class="spec outcome"><div><dt>Result</dt><dd>A shortlist ranked against the job description, with a salary estimate for each person.</dd></div><div><dt>Access</dt><dd>Google sign-in, limited to the company’s own domain.</dd></div><div><dt>Built with</dt><dd>Python, FastAPI, PostgreSQL, PGVector, Qwen 7B, LangChain, Tesseract, Google OAuth2, AWS Bedrock, EC2</dd></div></dl>
+  </article>
+  <article class="case" id="therapy" aria-labelledby="t-therapy">
+    <header><p class="firm">EFutures</p><p class="year">Jan to Feb 2026</p><h3 id="t-therapy">Group therapy chat</h3><svg class="draw big-draw" viewBox="0 0 320 160" aria-hidden="true"><use href="#d-therapy"/></svg></header>
+    <dl class="spec"><div><dt>Objective</dt><dd>A therapist in Sweden wanted to run live couples’ sessions with an LLM taking part.</dd></div><div><dt>Method</dt><dd>I built a real-time group chat with a virtual therapist that can mediate and analyse the conversation. The therapist controls it through prompts set for each session.</dd></div></dl>
+    <dl class="spec outcome"><div><dt>Result</dt><dd>A working prototype of an LLM taking part in a conversation between people.</dd></div><div><dt>Built with</dt><dd>FastAPI, GPT-4, LangChain, Streamlit</dd></div></dl>
+  </article>
+  <article class="case" id="summary" aria-labelledby="t-summary">
+    <header><p class="firm">Innodata</p><p class="year">Sep 2023 to Sep 2024</p><h3 id="t-summary">Long German documents, cut to one abstract</h3><svg class="draw big-draw" viewBox="0 0 320 160" aria-hidden="true"><use href="#d-summary"/></svg></header>
+    <dl class="spec"><div><dt>Objective</dt><dd>German XML documents ran from 10,000 to 30,000 words, and each one needed a short abstract.</dd></div><div><dt>Method</dt><dd>I designed and built a summarisation tool around GPT-3 that writes the abstract automatically.</dd></div></dl>
+    <dl class="spec outcome"><div><dt>Result</dt><dd>Abstracts of 200 to 300 words, generated from the full document.</dd></div><div><dt>Built with</dt><dd>Python, GPT-3, NLP, XML</dd></div></dl>
+  </article>
+  <article class="case" id="publishing" aria-labelledby="t-publishing">
+    <header><p class="firm">Innodata</p><p class="year">Sep 2023 to Sep 2024</p><h3 id="t-publishing">A steadier publishing platform</h3><svg class="draw big-draw" viewBox="0 0 320 160" aria-hidden="true"><use href="#d-publishing"/></svg></header>
+    <dl class="spec"><div><dt>Objective</dt><dd>The Intelligent Automated Publishing Platform turns XML into finished HTML. Its code needed to be cleaner and more reliable.</dd></div><div><dt>Method</dt><dd>I led the optimisation work, using SonarQube to find weak code and restructure it. I also fixed defects in the module that converts XML to HTML.</dd></div></dl>
+    <dl class="spec outcome"><div><dt>Result</dt><dd><strong>32%</strong> lower frontend bug density, and 27% of defects resolved in the conversion module.</dd></div><div><dt>Clients</dt><dd><span class="redact" aria-hidden="true"><i></i><i></i><i></i></span>Names withheld. Think global: one in aviation, one in consumer technology and one in online retail.</dd></div><div><dt>Built with</dt><dd>Python, FastAPI, PHP, Laravel, JavaScript, React, MySQL, SonarQube</dd></div></dl>
+  </article>
+  <article class="case" id="email" aria-labelledby="t-email">
+    <header><p class="firm">Virtusa</p><p class="year">June 2022 to Sep 2023</p><h3 id="t-email">Quotation requests that flag themselves</h3><svg class="draw big-draw" viewBox="0 0 320 160" aria-hidden="true"><use href="#d-email"/></svg></header>
+    <dl class="spec"><div><dt>Objective</dt><dd>A warehouse client in the USA received quotation requests by email, and its sales team needed to reach them sooner.</dd></div><div><dt>Method</dt><dd>I helped build a system that flags an email automatically when a customer asks for a quotation.</dd></div></dl>
+    <dl class="spec outcome"><div><dt>Result</dt><dd>Shorter response times, and a sales team that could engage potential clients faster.</dd></div><div><dt>Built with</dt><dd>Salesforce, Apex, Sales Cloud, CPQ, SOQL, Lightning Web Components</dd></div></dl>
+  </article>
+  <article class="case" id="cases" aria-labelledby="t-cases">
+    <header><p class="firm">Virtusa</p><p class="year">June 2022 to Sep 2023</p><h3 id="t-cases">Faster handling of medication cases</h3><svg class="draw big-draw" viewBox="0 0 320 160" aria-hidden="true"><use href="#d-cases"/></svg></header>
+    <dl class="spec"><div><dt>Objective</dt><dd>A healthcare client needed a better workflow for cases of over-prescribed medication.</dd></div><div><dt>Method</dt><dd>I refactored the case management system and improved its backend performance and data handling.</dd></div></dl>
+    <dl class="spec outcome"><div><dt>Result</dt><dd>Cases could be resolved faster.</dd></div><div><dt>Built with</dt><dd>Salesforce, Apex</dd></div></dl>
+  </article>
+  </div>
+</dialog>
 
 <dialog id="viewer" aria-label="Certificate">
   <form method="dialog"><button class="btn" autofocus>Close</button></form>
@@ -280,6 +371,7 @@
 <script src="js/agent.js" defer></script>
 <script src="js/screen.js" defer></script>
 <script src="js/objects.js" defer></script>
+<script src="js/files.js" defer></script>
 <script src="js/main.js" defer></script>
 </body>
 </html>
